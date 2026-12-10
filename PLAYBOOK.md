@@ -24,6 +24,17 @@ Meta: videos de más de 1.000.000 de vistas y una comunidad que conecte con Prin
 - **Personaje secundario:** el dueño de Extrategyx (avatar amable, sin look de gánster), solo cuando la historia necesite dos personajes.
 - **Paleta base (A):** azul noche #0B1E3F / #1E4FA3, acentos amarillo #FFD23F y rojo #E63946; escenas de tienda en tonos cálidos con sombra superior para el subtítulo.
 
+## 2b. Coherencia de marca en el perfil (grid)
+- Fondo SIEMPRE en la paleta azul noche de la marca (nada de fondos beige o claros). Los cálidos solo como acentos.
+- **Plantilla única de portada:** fondo azul, titular de 2 líneas (línea 1 amarilla, línea 2 blanca), Princesa abajo a la izquierda y el objeto del tema a la derecha. Todo el texto dentro de la zona central segura, porque el grid recorta las portadas.
+- **Ritmo por filas de 3:** cada serie tiene un color de acento (Psicología del consumidor = amarillo, Marcas por dentro = rosado, Errores de negocio = rojo, Trucos = verde), siempre sobre la misma base azul.
+- **Las pruebas de color van como reels de prueba** (solo los ven no seguidores), para no ensuciar el grid.
+
+## 2c. Temas basados en búsquedas reales
+- Fuente: Answer Socrates (answersocrates.com; gratis, 3 búsquedas al día; usa Google Suggest, People Also Ask y Trends), AlsoAsked, autocompletado de YouTube y "Otras preguntas de los usuarios" de Google. País Colombia, idioma español.
+- **Título de YouTube = la pregunta exacta que la gente busca** (por ejemplo "¿Por qué el supermercado pone la leche al fondo?"), y en la descripción, variantes de la pregunta.
+- **Instagram:** gancho emocional en la línea 1 + la palabra clave buscada en el texto (Instagram también funciona como buscador).
+
 ## 3. Cierre de comunidad (desde el video #3)
 Los últimos 3–5 s piden una interacción concreta y repetible:
 - **Ritual de marca:** "Si aprendiste algo, comenta 🐾 y Princesa te responde."
@@ -52,6 +63,7 @@ Modelo eleven_v4, 1 sola toma (generations_count 1). Números escritos en letras
 |---|---|---|---|---|---|---|---|---|---|---|
 | 001 | ¿Por qué $9.900? | 54 s | Daniela | Azul | 10 dic, 3:20 p. m. (IG + YT) | | | | | Primer video, portada sin titular |
 | 002 | Leche al fondo | 40 s | Daniela | Azul | 11 dic, 7:50 p. m. (programado) | | | | | Prueba de duración; portada con titular |
+| 003 | Café mediano (efecto señuelo) | 37 s | Daniela | Azul | pendiente | | | | | Primer cierre de comunidad: patita + pregunta |
 
 ## 7. Pruebas A/B (una variable a la vez)
 | Prueba | A | B | Estado | Ganador |

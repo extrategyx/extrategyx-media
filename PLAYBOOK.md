@@ -1,0 +1,71 @@
+# Playbook viral de Princesa – Extrategyx 🐶
+
+Manual vivo: se actualiza después de cada video y de cada prueba A/B.
+Regla de oro: **mantener la fórmula viral y cambiar UNA sola variable por prueba.** Calidad antes que cantidad.
+
+Meta: videos de más de 1.000.000 de vistas y una comunidad que conecte con Princesa, con el aprendizaje de negocios y con Extrategyx.
+
+---
+
+## 1. Fórmula base (no negociable)
+1. **Gancho en el primer fotograma:** titular grande y fijo + movimiento (también sirve de portada).
+2. **Pregunta cotidiana + respuesta que va contra lo esperado** ("No es casualidad", "No es por los $100").
+3. **Giro a la mitad:** "Y lo PEOR…" / "Pero al fondo…".
+4. **Explicación visual:** escena nueva cada 2–4 s, cámara siempre en movimiento.
+5. **Aplicación para negocios:** "¿Tienes un negocio? Haz esto…".
+6. **Cierre de comunidad** (ver sección 3) + "Dato…" que conecte con el inicio (loop).
+7. **Subtítulos** en el tercio superior, 2–4 palabras, palabra clave en blanco y en negrita, la del gancho en amarillo.
+8. **Duración objetivo:** 35–45 s (en prueba). Guion de ~100–110 palabras.
+
+## 2. Personaje y estilo
+- **Princesa:** pitbull gris azulada, pecho y patas blancas, ojitos tiernos color miel, collar rosado con "CEO". Archivos: `princesa_svg.py` → PNG.
+- **Sin movimiento de boca** al hablar (distrae). Comportamiento de perrita: parpadeo, cabeza ladeada al "pensar", orejas paradas en el giro, saltito en el cierre.
+- **Cola:** se mueve solo a ratos (~1,5 s cada 7 s) y en el cierre. Nunca todo el tiempo.
+- **Personaje secundario:** el dueño de Extrategyx (avatar amable, sin look de gánster), solo cuando la historia necesite dos personajes.
+- **Paleta base (A):** azul noche #0B1E3F / #1E4FA3, acentos amarillo #FFD23F y rojo #E63946; escenas de tienda en tonos cálidos con sombra superior para el subtítulo.
+
+## 3. Cierre de comunidad (desde el video #3)
+Los últimos 3–5 s piden una interacción concreta y repetible:
+- **Ritual de marca:** "Si aprendiste algo, comenta 🐾 y Princesa te responde."
+- **Pregunta personal:** "¿Cuántas cosas compraste la última vez que fuiste por leche?"
+- **Votación de la serie:** "¿Qué analizo mañana: A o B?" (con un comentario fijado que tenga la encuesta).
+- **Responder comentarios** como Princesa en las primeras 1–2 horas (el engagement temprano empuja el alcance).
+
+## 4. Voz
+| Uso | Voz (ElevenLabs) | voice_id |
+|---|---|---|
+| Actual (Princesa) | Daniela – Friendly Host | ajOR9IDAaubDK5qtLUqQ |
+| Prueba B pendiente | Nathalia (acento colombiano) | tTQzD8U9VSnJgfwC6HbY |
+| Prueba C pendiente | Kate 4 – Bright, Friendly | qWWAqFomnJ99VwQLREfT |
+| Prueba D pendiente | Valeria (juvenil, reels) | 9oPKasc15pfAbMr7N6Gs |
+Modelo eleven_v4, 1 sola toma (generations_count 1). Números escritos en letras. Si queda lenta, acelerar con ffmpeg `atempo` (gratis) en lugar de regenerar.
+
+## 5. Publicación
+- **Alojamiento:** este repositorio → `https://raw.githubusercontent.com/extrategyx/extrategyx-media/main/videos/<archivo>.mp4`
+- **Windsor.ai:** Instagram (cuenta 17841437049227790) y YouTube (cuenta 180050). Plan gratis: **1 subida a YouTube por día**.
+- **TikTok:** Windsor no acepta enlaces de GitHub (dominio no verificado) → subir a mano o usar Metricool/Buffer.
+- **Facebook:** pendiente (cuenta bloqueada).
+- **Horarios iniciales (hipótesis a probar, hora Colombia):** Lun 1–2 p. m. · Mar 8 p. m. · Mié 11 a. m.–1 p. m. · Jue 12–2 p. m. · Vie 7:50–9 p. m. · Sáb tarde · Dom 6–8 p. m. Ajustar con "Horas activas de seguidores" en las estadísticas de Instagram.
+
+## 6. Registro de videos
+| # | Tema | Duración | Voz | Fondo | Publicado | Vistas | % visto | Compartidos | Guardados | Notas |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 001 | ¿Por qué $9.900? | 54 s | Daniela | Azul | 10 dic, 3:20 p. m. (IG + YT) | | | | | Primer video, portada sin titular |
+| 002 | Leche al fondo | 40 s | Daniela | Azul | 11 dic, 7:50 p. m. (programado) | | | | | Prueba de duración; portada con titular |
+
+## 7. Pruebas A/B (una variable a la vez)
+| Prueba | A | B | Estado | Ganador |
+|---|---|---|---|---|
+| Duración | 54 s (#1) | 40 s (#2) | En curso | |
+| Gancho | Pregunta | Afirmación impactante | Pendiente | |
+| Color de fondo | Azul noche | Cálido (naranja/amarillo) | Pendiente | |
+| Voz | Daniela | Nathalia / Kate / Valeria | Pendiente | |
+| Protagonismo de Princesa | Esquina en los datos | Grande en todo | Pendiente | |
+| Portada | Titular grande | Cara de Princesa sorprendida | Pendiente | |
+| Cierre | "Dato…" + Seguir | Pregunta de comunidad + 🐾 | Desde el #3 | |
+| Estilo de dibujo | Plano 2D | 2D con más textura/luces | Pendiente | |
+Método: la versión B se publica como **reel de prueba** de Instagram (solo para no seguidores) cuando sea posible.
+
+## 8. Costos de referencia
+- Voz: ~300–430 créditos de ElevenLabs por video (Starter: 40.000/mes). Transcripción: 0.
+- Animación por código: 0 créditos.

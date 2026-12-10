@@ -82,11 +82,12 @@ from PIL import ImageDraw as _ID
 _sd = _ID.Draw(STRONG)
 for y in range(0, 700):
     _sd.line((0, y, W, y), fill=(10, 20, 45, int(215 * (1 - y / 700) ** 0.9)))
+STRONG_SHADE = set()
 MAIN = {"tag", "think", "peor", "pacho1", "pacho2", "end"}
 _orig_frame = R.frame
 def frame(name, t, D, chunks, ctimes):
     EXPR["seg"], EXPR["t"] = name, t
-    R.TOPSHADE = STRONG if name in ("pacho1", "pacho2") else BASESHADE
+    R.TOPSHADE = STRONG if (name in ("pacho1", "pacho2", "tip") or name in STRONG_SHADE) else BASESHADE
     img_rgb = _orig_frame(name, t, D, chunks, ctimes)
     if name in MAIN: return img_rgb
     img = img_rgb.convert("RGBA")

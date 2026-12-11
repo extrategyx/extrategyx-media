@@ -104,3 +104,8 @@ Método: la versión B se publica como **reel de prueba** de Instagram (solo par
 - Primer video de la serie "trae clientes" (servicio de páginas web). Voz Daniela, 334 créditos, 42,2 s.
 - Fuente: Google Search Central (3 etapas: rastreo, indexación, publicación; rastrear tarda de días a semanas; Google no acepta pagos para posicionar).
 - Medir vs curiosidades: ¿menos vistas pero más mensajes/clientes?
+
+## Biblioteca en Google Sheets
+- Archivo: "Princesa - Biblioteca de contenido" (ID 1eKs8FdewpStJ4mac1z7ob3sGt-jcHxD_zFpCn3jROoA).
+- Pestaña "Videos": una fila por video (fechas por red, estado, vistas, aprendizajes A/B). Pestaña "Banco de temas": ideas con fuente y estado.
+- Actualizar con el conector Google Sheets cada vez que se produce un video o llegan estadísticas.

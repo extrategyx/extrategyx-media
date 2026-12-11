@@ -99,3 +99,8 @@ Método: la versión B se publica como **reel de prueba** de Instagram (solo par
 - Voz Daniela, 334 créditos, 41,3 s (atempo 1.06). Fuentes: meta-análisis Journal of Marketing (aroma: +3 % a +15 %), Samsung (tiempo percibido −26 %), Spangenberg 1996.
 - Mejoras de animación: ondas de aroma animadas, reloj que se desacelera, íconos que aparecen uno a uno.
 - Encuesta: página web en Google vs IA para videos (prueba de interés de temas de servicio).
+
+### 009 – ¿Por qué mi página web no aparece en Google? (11 dic)
+- Primer video de la serie "trae clientes" (servicio de páginas web). Voz Daniela, 334 créditos, 42,2 s.
+- Fuente: Google Search Central (3 etapas: rastreo, indexación, publicación; rastrear tarda de días a semanas; Google no acepta pagos para posicionar).
+- Medir vs curiosidades: ¿menos vistas pero más mensajes/clientes?

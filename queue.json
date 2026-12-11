@@ -111,6 +111,25 @@
         "Shorts"
       ],
       "tiktok_caption": "¿Por qué las tiendas huelen tan rico? 👃 Es para que te QUEDES más tiempo 👀 ¿Qué tienda te encanta cómo huele? Comenta 🐾 #marketing #emprendimiento #ventas #psicologia #negocios #colombia #parati"
+    },
+    "009": {
+      "file": "princesa-009-pagina-web-google.mp4",
+      "ig_caption": "¿Por qué tu página web no aparece en Google? 🌐🐶\n\nNo es que Google te odie… es que ni sabe que existes 👀\n\n✅ Truco: busca en Google  site:tudominio.com\n📌 Guárdalo para cuando lo necesites\n📤 Envíaselo a ese amigo que tiene web pero nadie la encuentra 😅\n\n👇 ¿Tu negocio ya sale en Google?\n\n#marketingdigital #paginaweb #seo #emprendimiento #Extrategyx",
+      "ig_comment": "¿Qué analiza Princesa en el próximo? 🐶\nA) ¿Página web o landing page? ¿Cuál necesito? 💻\nB) ¿Por qué Apple casi nunca baja sus precios? 🍏\n¡Vota aquí abajo! 👇",
+      "yt_title": "¿Por qué mi página web no aparece en Google? 🌐 #Shorts",
+      "yt_description": "Si tu página web no aparece en Google, casi siempre es porque Google todavía no la ha encontrado ni indexado. Princesa, CEO de Extrategyx 🐶, te explica los 3 pasos de Google y cómo revisarlo gratis con site:tudominio.com y Google Search Console.\n\n👇 ¿Tu negocio ya sale en Google?\n👉 Suscríbete para más secretos de marketing.\n\n#seo #paginaweb #marketingdigital #Shorts",
+      "yt_tags": [
+        "pagina web no aparece en google",
+        "seo",
+        "google search console",
+        "indexar pagina web",
+        "pagina web",
+        "marketing digital",
+        "emprendimiento",
+        "Colombia",
+        "Shorts"
+      ],
+      "tiktok_caption": "¿Por qué tu página web no aparece en Google? 🌐 Google ni sabe que existes 👀 Truco: busca site:tudominio.com ¿Tu negocio ya sale? Comenta 🐾 #seo #paginaweb #marketingdigital #emprendimiento #negocios #colombia #parati"
     }
   },
   "schedule": [
@@ -163,6 +182,18 @@
       "slot": "mediodia",
       "ig": null,
       "youtube": "008"
+    },
+    {
+      "date": "2026-12-14",
+      "slot": "noche",
+      "ig": "009",
+      "youtube": null
+    },
+    {
+      "date": "2026-12-16",
+      "slot": "mediodia",
+      "ig": null,
+      "youtube": "009"
     }
   ],
   "horarios": {
@@ -229,6 +260,13 @@
         "red": "tiktok",
         "video": "008",
         "cuando": "2026-12-14 18:18"
+      }
+    ],
+    "pendientes_por_cupo": [
+      {
+        "red": "tiktok",
+        "video": "009",
+        "cuando": "2026-12-15 12:12"
       }
     ]
   }

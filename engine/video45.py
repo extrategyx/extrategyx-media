@@ -11,8 +11,12 @@ PINK = (236, 72, 140)
 
 def headline(img, l1, l2, t, y=660):
     sc = 1 + 0.03 * math.sin(t * 5)
-    text_c(img, l1, W / 2, y, int(140 * sc), YELLOW, 10, NAVY)
-    text_c(img, l2, W / 2, y + 150, int(140 * sc), WHITE, 10, NAVY)
+    d = ImageDraw.Draw(img)
+    base = 140
+    for txt in (l1, l2):
+        while base > 60 and d.textlength(txt, font=font(int(base * 1.03))) > 960: base -= 4
+    text_c(img, l1, W / 2, y, int(base * sc), YELLOW, 10, NAVY)
+    text_c(img, l2, W / 2, y + int(base * 1.07), int(base * sc), WHITE, 10, NAVY)
 
 def brand_bg(img, t, rays_on=True, col=(80, 140, 255)):
     if rays_on: rays(img, W / 2, 1150, 16, t * 0.15, (60, 120, 230), 45)

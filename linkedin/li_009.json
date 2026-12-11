@@ -1,0 +1,9 @@
+[
+ {"k":"cover","tag":"GUÍA RÁPIDA · SEO","title":"¿Por qué tu *página web* no aparece en Google?","sub":"Lo que casi nadie le explica a los dueños de negocio."},
+ {"k":"big","title":"Google no te odia. *Ni siquiera sabe que existes.*","body":"Tener una web publicada no significa que Google ya la conozca. Si no la ha encontrado ni guardado, para Google tu negocio es invisible."},
+ {"k":"steps","title":"Google trabaja en *3 pasos*","steps":[["Encuentra","Sus robots descubren tu página (rastreo)."],["Guarda","La analiza y la mete en su índice (indexación)."],["Muestra","Solo entonces puede salir en los resultados."]],"src":"Google Search Central"},
+ {"k":"big","title":"¿Cuánto *tarda*?","body":"Que Google rastree una página nueva no es inmediato.","stat":"días a semanas","statlab":"tiempo típico de rastreo","src":"Google Search Central"},
+ {"k":"alert","tag":"OJO CON LAS PROMESAS","title":"Google *no acepta pagos* para ponerte primero en los resultados normales.","body":"Ni para rastrearte más seguido. Si alguien te garantiza el puesto #1 en orgánico a cambio de dinero, desconfía.","src":"Google Search Central"},
+ {"k":"steps","title":"Revísalo en *2 minutos*","steps":[["site:tudominio.com","Búscalo en Google. ¿Sale tu web? Ya estás indexado."],["Search Console","Si no sale, verifica tu sitio gratis en Google Search Console."],["Pide indexación","Usa “Inspección de URL” y luego “Solicitar indexación” y envía tu sitemap."]]},
+ {"k":"cta","title":"¿Tu web sigue *sin aparecer*?","body":"En Extrategyx diseñamos páginas web pensadas para que Google y tus clientes te encuentren.","btn":"extrategyx.com","swipe":false}
+]

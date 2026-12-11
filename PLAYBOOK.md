@@ -56,7 +56,7 @@ Modelo eleven_v4, 1 sola toma (generations_count 1). Números escritos en letras
 - **Windsor.ai:** Instagram (cuenta 17841437049227790) y YouTube (cuenta 180050). Plan gratis: **1 subida a YouTube por día**.
 - **TikTok:** Windsor no acepta enlaces de GitHub (dominio no verificado) → subir a mano o usar Metricool/Buffer.
 - **Facebook:** pendiente (cuenta bloqueada).
-- **Frecuencia (decisión del dueño):** 2 videos PRINCIPALES al día (mediodía 12:13 p. m. y noche 7:13 p. m.). Publicadora automática + Princesa responde comentarios a la 1:41 p. m. y 9:41 p. m.
+- **Frecuencia (decisión del dueño):** 2 videos PRINCIPALES al día (mediodía 12:12 p. m. y noche 7:13 p. m.). Publicadora automática + Princesa responde comentarios a la 1:41 p. m. y 9:41 p. m.
 - **Cambios de color de fondo:** solo por bloques de 9 videos (una cuadrícula completa) y de forma sutil (por ejemplo azul noche → morado profundo).
 - **Horarios iniciales (hipótesis a probar, hora Colombia):** Lun 1–2 p. m. · Mar 8 p. m. · Mié 11 a. m.–1 p. m. · Jue 12–2 p. m. · Vie 7:50–9 p. m. · Sáb tarde · Dom 6–8 p. m. Ajustar con "Horas activas de seguidores" en las estadísticas de Instagram.
 
@@ -89,3 +89,8 @@ Método: la versión B se publica como **reel de prueba** de Instagram (solo par
 ## 8. Costos de referencia
 - Voz: ~300–430 créditos de ElevenLabs por video (Starter: 40.000/mes). Transcripción: 0.
 - Animación por código: 0 créditos.
+
+## Horarios (actualizado 10 dic 2026)
+- Publicación: **12:12** y **18:18** (horas espejo, elegidas por el usuario). Metricool (TikTok) marca picos a las 10 h, 12 h y 18 h todos los días; las 19 h caen. Si algún día se agrega un 3er video: **10:10**.
+- Respuestas de Princesa: **13:31** y **21:21**.
+- Instagram + 1 YouTube/día → Windsor. TikTok + 2a subida YouTube → Buffer (gratis: máx 10 programados; reponer a medida que se publican).

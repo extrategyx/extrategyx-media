@@ -1,0 +1,19 @@
+{
+  "info": "Cola de publicación de Princesa / Extrategyx. 2 videos principales al día (mediodía y noche, hora de Bogotá). YouTube gratis permite 1 subida al día: cada horario indica qué video sube a YouTube (o null). La publicadora diaria lee este archivo; no se modifica desde las tareas.",
+  "base_url": "https://raw.githubusercontent.com/extrategyx/extrategyx-media/main/videos/",
+  "videos": {
+    "003": {
+      "file": "princesa-003-cafe-mediano.mp4",
+      "ig_caption": "¿Por qué existe el café mediano? ☕🐶\n\nCasi nadie lo pide… y NO está ahí por error 👀 Se llama efecto señuelo y lo usan en todos lados.\n\n📌 Guárdalo para cuando armes tus precios\n📤 Envíaselo a ese amigo que siempre pide el grande 😂\n\n👇 ¿Tú cuál pides: mediano o grande? Si aprendiste algo, comenta 🐾 y Princesa te responde\n\n#marketing #emprendimiento #ventas #negociosColombia #Extrategyx",
+      "ig_comment": "¿Qué analiza Princesa en el próximo? 🐶\nA) Por qué Netflix te muestra otra portada 🎬\nB) Por qué \"quedan solo 2\" te hace comprar 🛒\n¡Vota aquí abajo! 👇",
+      "yt_title": "¿Por qué existe el café mediano? (El efecto señuelo) ☕ #Shorts",
+      "yt_description": "Por qué existe el tamaño mediano en el café, qué es el efecto señuelo y cómo usarlo para vender más en tu negocio. Princesa, CEO de Extrategyx 🐶, te lo explica en 37 segundos.\n\n👇 ¿Tú cuál pides: mediano o grande? Comenta 🐾\n👉 Suscríbete para más secretos de marketing.\n\n#marketing #efectoseñuelo #precios #emprendimiento #Shorts",
+      "yt_tags": ["efecto señuelo", "café mediano", "precios", "psicología del consumidor", "marketing", "emprendimiento", "ventas", "Colombia", "Shorts"],
+      "tiktok_caption": "¿Por qué existe el café mediano? ☕ No está ahí por error 👀 Efecto señuelo. ¿Tú cuál pides? Comenta 🐾 #marketing #emprendimiento #ventas #psicologia #negocios #colombia #parati"
+    }
+  },
+  "schedule": [
+    {"date": "2026-12-11", "slot": "mediodia", "ig": "003", "youtube": null},
+    {"date": "2026-12-11", "slot": "noche", "ig": "002", "youtube": "002", "skip": true, "skip_reason": "El video 002 ya lo publica una tarea programada aparte a las 7:50 p. m."}
+  ]
+}

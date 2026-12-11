@@ -92,6 +92,25 @@
         "Shorts"
       ],
       "tiktok_caption": "¿Por qué el menú no tiene el signo $? 🍝 Pagar DUELE 👀 ¿Te habías dado cuenta? Comenta 🐾 #marketing #restaurantes #emprendimiento #negocios #colombia #parati"
+    },
+    "008": {
+      "file": "princesa-008-tiendas-huelen-rico.mp4",
+      "ig_caption": "¿Por qué las tiendas huelen tan rico? 👃🐶\n\nNo es para que te sientas bien… es para que te QUEDES más tiempo 👀\n\n📌 Guárdalo: te sirve para tu negocio\n📤 Envíaselo a quien siempre se queda horas en el centro comercial 😂\n\n👇 ¿Qué tienda te encanta cómo huele?\n\n#marketing #emprendimiento #ventas #marketingolfativo #Extrategyx",
+      "ig_comment": "¿Qué analiza Princesa en el próximo? 🐶\nA) ¿Por qué mi página web no aparece en Google? 🌐\nB) ¿Con qué IA se hacen videos como este? 🤖\n¡Vota aquí abajo! 👇",
+      "yt_title": "¿Por qué las tiendas huelen tan rico? (Marketing olfativo) 👃 #Shorts",
+      "yt_description": "No es casualidad: el aroma de una tienda está pensado para que te quedes más tiempo y compres más. Princesa, CEO de Extrategyx 🐶, te explica qué dicen los estudios y cómo usarlo en tu negocio.\n\n👇 ¿Qué tienda te encanta cómo huele?\n👉 Suscríbete para más secretos de marketing.\n\n#marketing #emprendimiento #ventas #Shorts",
+      "yt_tags": [
+        "marketing olfativo",
+        "marketing sensorial",
+        "tiendas",
+        "psicologia del consumidor",
+        "emprendimiento",
+        "ventas",
+        "negocios",
+        "Colombia",
+        "Shorts"
+      ],
+      "tiktok_caption": "¿Por qué las tiendas huelen tan rico? 👃 Es para que te QUEDES más tiempo 👀 ¿Qué tienda te encanta cómo huele? Comenta 🐾 #marketing #emprendimiento #ventas #psicologia #negocios #colombia #parati"
     }
   },
   "schedule": [
@@ -136,8 +155,14 @@
     {
       "date": "2026-12-14",
       "slot": "mediodia",
-      "ig": null,
+      "ig": "008",
       "youtube": "007"
+    },
+    {
+      "date": "2026-12-15",
+      "slot": "mediodia",
+      "ig": null,
+      "youtube": "008"
     }
   ],
   "horarios": {
@@ -199,6 +224,11 @@
         "red": "tiktok",
         "video": "007",
         "cuando": "2026-12-14 12:12"
+      },
+      {
+        "red": "tiktok",
+        "video": "008",
+        "cuando": "2026-12-14 18:18"
       }
     ]
   }

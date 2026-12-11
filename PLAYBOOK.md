@@ -94,3 +94,8 @@ Método: la versión B se publica como **reel de prueba** de Instagram (solo par
 - Publicación: **12:12** y **18:18** (horas espejo, elegidas por el usuario). Metricool (TikTok) marca picos a las 10 h, 12 h y 18 h todos los días; las 19 h caen. Si algún día se agrega un 3er video: **10:10**.
 - Respuestas de Princesa: **13:31** y **21:21**.
 - Instagram + 1 YouTube/día → Windsor. TikTok + 2a subida YouTube → Buffer (gratis: máx 10 programados; reponer a medida que se publican).
+
+### 008 – ¿Por qué las tiendas huelen tan rico? (11 dic)
+- Voz Daniela, 334 créditos, 41,3 s (atempo 1.06). Fuentes: meta-análisis Journal of Marketing (aroma: +3 % a +15 %), Samsung (tiempo percibido −26 %), Spangenberg 1996.
+- Mejoras de animación: ondas de aroma animadas, reloj que se desacelera, íconos que aparecen uno a uno.
+- Encuesta: página web en Google vs IA para videos (prueba de interés de temas de servicio).

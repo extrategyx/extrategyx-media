@@ -56,6 +56,8 @@ Modelo eleven_v4, 1 sola toma (generations_count 1). Números escritos en letras
 - **Windsor.ai:** Instagram (cuenta 17841437049227790) y YouTube (cuenta 180050). Plan gratis: **1 subida a YouTube por día**.
 - **TikTok:** Windsor no acepta enlaces de GitHub (dominio no verificado) → subir a mano o usar Metricool/Buffer.
 - **Facebook:** pendiente (cuenta bloqueada).
+- **Frecuencia (decisión del dueño):** 2 videos PRINCIPALES al día (mediodía 12:13 p. m. y noche 7:13 p. m.). Publicadora automática + Princesa responde comentarios a la 1:41 p. m. y 9:41 p. m.
+- **Cambios de color de fondo:** solo por bloques de 9 videos (una cuadrícula completa) y de forma sutil (por ejemplo azul noche → morado profundo).
 - **Horarios iniciales (hipótesis a probar, hora Colombia):** Lun 1–2 p. m. · Mar 8 p. m. · Mié 11 a. m.–1 p. m. · Jue 12–2 p. m. · Vie 7:50–9 p. m. · Sáb tarde · Dom 6–8 p. m. Ajustar con "Horas activas de seguidores" en las estadísticas de Instagram.
 
 ## 6. Registro de videos
@@ -63,7 +65,9 @@ Modelo eleven_v4, 1 sola toma (generations_count 1). Números escritos en letras
 |---|---|---|---|---|---|---|---|---|---|---|
 | 001 | ¿Por qué $9.900? | 54 s | Daniela | Azul | 10 dic, 3:20 p. m. (IG + YT) | | | | | Primer video, portada sin titular |
 | 002 | Leche al fondo | 40 s | Daniela | Azul | 11 dic, 7:50 p. m. (programado) | | | | | Prueba de duración; portada con titular |
-| 003 | Café mediano (efecto señuelo) | 37 s | Daniela | Azul | pendiente | | | | | Primer cierre de comunidad: patita + pregunta |
+| 003 | Café mediano (efecto señuelo) | 37 s | Daniela | Azul | 11 dic mediodía (cola) | | | | | Primer cierre de comunidad. FAVORITO del dueño: objetos concretos + números en pantalla + votación |
+| 004 | Netflix portadas (personalización) | 35 s | **Nathalia** | Azul | 12 dic mediodía (cola) | | | | | PRUEBA DE VOZ B (Nathalia vs Daniela) |
+| 005 | Quedan solo 2 (escasez) | 40 s | Daniela | Azul | 12 dic noche (cola) | | | | | Control de voz para comparar con el #4 |
 
 ## 7. Pruebas A/B (una variable a la vez)
 | Prueba | A | B | Estado | Ganador |

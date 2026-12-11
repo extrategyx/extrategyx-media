@@ -1,19 +1,101 @@
 {
-  "info": "Cola de publicación de Princesa / Extrategyx. 2 videos principales al día (mediodía y noche, hora de Bogotá). YouTube gratis permite 1 subida al día: cada horario indica qué video sube a YouTube (o null). La publicadora diaria lee este archivo; no se modifica desde las tareas.",
-  "base_url": "https://raw.githubusercontent.com/extrategyx/extrategyx-media/main/videos/",
-  "videos": {
-    "003": {
-      "file": "princesa-003-cafe-mediano.mp4",
-      "ig_caption": "¿Por qué existe el café mediano? ☕🐶\n\nCasi nadie lo pide… y NO está ahí por error 👀 Se llama efecto señuelo y lo usan en todos lados.\n\n📌 Guárdalo para cuando armes tus precios\n📤 Envíaselo a ese amigo que siempre pide el grande 😂\n\n👇 ¿Tú cuál pides: mediano o grande? Si aprendiste algo, comenta 🐾 y Princesa te responde\n\n#marketing #emprendimiento #ventas #negociosColombia #Extrategyx",
-      "ig_comment": "¿Qué analiza Princesa en el próximo? 🐶\nA) Por qué Netflix te muestra otra portada 🎬\nB) Por qué \"quedan solo 2\" te hace comprar 🛒\n¡Vota aquí abajo! 👇",
-      "yt_title": "¿Por qué existe el café mediano? (El efecto señuelo) ☕ #Shorts",
-      "yt_description": "Por qué existe el tamaño mediano en el café, qué es el efecto señuelo y cómo usarlo para vender más en tu negocio. Princesa, CEO de Extrategyx 🐶, te lo explica en 37 segundos.\n\n👇 ¿Tú cuál pides: mediano o grande? Comenta 🐾\n👉 Suscríbete para más secretos de marketing.\n\n#marketing #efectoseñuelo #precios #emprendimiento #Shorts",
-      "yt_tags": ["efecto señuelo", "café mediano", "precios", "psicología del consumidor", "marketing", "emprendimiento", "ventas", "Colombia", "Shorts"],
-      "tiktok_caption": "¿Por qué existe el café mediano? ☕ No está ahí por error 👀 Efecto señuelo. ¿Tú cuál pides? Comenta 🐾 #marketing #emprendimiento #ventas #psicologia #negocios #colombia #parati"
-    }
+ "info": "Cola de publicación de Princesa / Extrategyx. 2 videos principales al día (mediodía y noche, hora de Bogotá). YouTube gratis permite 1 subida al día: cada horario indica qué video sube a YouTube (o null). La publicadora diaria lee este archivo; no se modifica desde las tareas. Si 'ig' es null, ese horario no publica en Instagram (solo YouTube, si lo indica).",
+ "base_url": "https://raw.githubusercontent.com/extrategyx/extrategyx-media/main/videos/",
+ "videos": {
+  "003": {
+   "file": "princesa-003-cafe-mediano.mp4",
+   "ig_caption": "¿Por qué existe el café mediano? ☕🐶\n\nCasi nadie lo pide… y NO está ahí por error 👀 Se llama efecto señuelo y lo usan en todos lados.\n\n📌 Guárdalo para cuando armes tus precios\n📤 Envíaselo a ese amigo que siempre pide el grande 😂\n\n👇 ¿Tú cuál pides: mediano o grande? Si aprendiste algo, comenta 🐾 y Princesa te responde\n\n#marketing #emprendimiento #ventas #negociosColombia #Extrategyx",
+   "ig_comment": "¿Qué analiza Princesa en el próximo? 🐶\nA) Por qué Netflix te muestra otra portada 🎬\nB) Por qué \"quedan solo 2\" te hace comprar 🛒\n¡Vota aquí abajo! 👇",
+   "yt_title": "¿Por qué existe el café mediano? (El efecto señuelo) ☕ #Shorts",
+   "yt_description": "Por qué existe el tamaño mediano en el café, qué es el efecto señuelo y cómo usarlo para vender más en tu negocio. Princesa, CEO de Extrategyx 🐶, te lo explica en 37 segundos.\n\n👇 ¿Tú cuál pides: mediano o grande? Comenta 🐾\n👉 Suscríbete para más secretos de marketing.\n\n#marketing #efectoseñuelo #precios #emprendimiento #Shorts",
+   "yt_tags": [
+    "efecto señuelo",
+    "café mediano",
+    "precios",
+    "psicología del consumidor",
+    "marketing",
+    "emprendimiento",
+    "ventas",
+    "Colombia",
+    "Shorts"
+   ],
+   "tiktok_caption": "¿Por qué existe el café mediano? ☕ No está ahí por error 👀 Efecto señuelo. ¿Tú cuál pides? Comenta 🐾 #marketing #emprendimiento #ventas #psicologia #negocios #colombia #parati"
   },
-  "schedule": [
-    {"date": "2026-12-11", "slot": "mediodia", "ig": "003", "youtube": null},
-    {"date": "2026-12-11", "slot": "noche", "ig": "002", "youtube": "002", "skip": true, "skip_reason": "El video 002 ya lo publica una tarea programada aparte a las 7:50 p. m."}
-  ]
+  "004": {
+   "file": "princesa-004-netflix-portadas.mp4",
+   "ig_caption": "¿Por qué Netflix te muestra una portada diferente a la de tu amigo? 🎬🐶\n\nNo es un error 👀 Es personalización, y tu negocio puede usar el mismo truco.\n\n📌 Guárdalo para tu próxima campaña\n📤 Envíaselo a ese amigo con el que siempre discutes qué ver 😂\n\n👇 ¿Qué portada te salió a ti? Si aprendiste algo, comenta 🐾 y Princesa te responde\n\n#marketing #emprendimiento #personalizacion #negociosColombia #Extrategyx",
+   "ig_comment": "¿Qué analiza Princesa en el próximo? 🐶\nA) Por qué Juan Valdez es un personaje inventado ☕\nB) Por qué el ruido de las papas de paquete es a propósito 🥔\n¡Vota aquí abajo! 👇",
+   "yt_title": "¿Por qué Netflix me muestra una portada diferente? 🎬 #Shorts",
+   "yt_description": "Por qué Netflix cambia la portada de las películas según cada persona y cómo usar la personalización para vender más en tu negocio. Princesa, CEO de Extrategyx 🐶, te lo explica en 35 segundos.\n\n👇 ¿Qué portada te salió a ti? Comenta 🐾\n👉 Suscríbete para más secretos de marketing.\n\n#marketing #netflix #personalizacion #emprendimiento #Shorts",
+   "yt_tags": [
+    "netflix portadas",
+    "personalización",
+    "marketing",
+    "psicología del consumidor",
+    "emprendimiento",
+    "ventas",
+    "Colombia",
+    "Shorts"
+   ],
+   "tiktok_caption": "¿Por qué Netflix te muestra otra portada? 🎬 No es un error 👀 ¿Cuál te salió? Comenta 🐾 #marketing #emprendimiento #netflix #negocios #colombia #parati"
+  },
+  "005": {
+   "file": "princesa-005-quedan-solo-2.mp4",
+   "ig_caption": "¿Por qué \"quedan solo 2\" te hace comprar YA? 🛒🐶\n\nTu cerebro odia perder 👀 Se llama escasez… y bien usada, vende sin engañar.\n\n📌 Guárdalo para tus promociones\n📤 Envíaselo a quien siempre cae en \"últimas unidades\" 😂\n\n👇 ¿Qué compraste por un \"últimas unidades\"? Si aprendiste algo, comenta 🐾 y Princesa te responde\n\n#marketing #emprendimiento #ventas #negociosColombia #Extrategyx",
+   "ig_comment": "¿Qué analiza Princesa en el próximo? 🐶\nA) Por qué Crepes & Waffles casi no hace publicidad 🧇\nB) Por qué Apple casi nunca baja sus precios 🍎\n¡Vota aquí abajo! 👇",
+   "yt_title": "¿Por qué \"quedan pocas unidades\" te hace comprar? (Escasez) 🛒 #Shorts",
+   "yt_description": "Qué es el principio de escasez, por qué \"quedan solo 2\" te hace comprar y cómo usarlo en tu negocio sin perder la confianza de tus clientes. Princesa, CEO de Extrategyx 🐶, te lo explica en 40 segundos.\n\n👇 ¿Qué compraste por un \"últimas unidades\"? Comenta 🐾\n👉 Suscríbete para más secretos de marketing.\n\n#marketing #escasez #ventas #emprendimiento #Shorts",
+   "yt_tags": [
+    "escasez",
+    "últimas unidades",
+    "psicología del consumidor",
+    "marketing",
+    "emprendimiento",
+    "ventas",
+    "Colombia",
+    "Shorts"
+   ],
+   "tiktok_caption": "¿Por qué \"quedan solo 2\" te hace comprar YA? 🛒 Tu cerebro odia perder 👀 ¿Qué compraste así? Comenta 🐾 #marketing #emprendimiento #ventas #psicologia #colombia #parati"
+  }
+ },
+ "schedule": [
+  {
+   "date": "2026-12-11",
+   "slot": "mediodia",
+   "ig": "003",
+   "youtube": null
+  },
+  {
+   "date": "2026-12-11",
+   "slot": "noche",
+   "ig": "002",
+   "youtube": "002",
+   "skip": true,
+   "skip_reason": "El video 002 ya lo publica una tarea programada aparte a las 7:50 p. m."
+  },
+  {
+   "date": "2026-12-12",
+   "slot": "mediodia",
+   "ig": "004",
+   "youtube": "003"
+  },
+  {
+   "date": "2026-12-12",
+   "slot": "noche",
+   "ig": "005",
+   "youtube": null
+  },
+  {
+   "date": "2026-12-13",
+   "slot": "mediodia",
+   "ig": null,
+   "youtube": "004"
+  },
+  {
+   "date": "2026-12-14",
+   "slot": "mediodia",
+   "ig": null,
+   "youtube": "005"
+  }
+ ]
 }

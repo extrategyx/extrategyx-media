@@ -130,6 +130,24 @@
         "Shorts"
       ],
       "tiktok_caption": "¿Por qué tu página web no aparece en Google? 🌐 Google ni sabe que existes 👀 Truco: busca site:tudominio.com ¿Tu negocio ya sale? Comenta 🐾 #seo #paginaweb #marketingdigital #emprendimiento #negocios #colombia #parati"
+    },
+    "010": {
+      "file": "princesa-010-musica-lenta.mp4",
+      "ig_caption": "¿Por qué en el súper ponen música lenta? 🎵🐶\n\nNo es para relajarte… es para que camines más DESPACIO 👀 (y compres más)\n\n📌 Guárdalo: la música de tu negocio también vende\n📤 Envíaselo a quien siempre se demora horas en el súper 😂\n\n👇 ¿Qué música pondrías en tu negocio?\n\n#marketing #emprendimiento #ventas #marketingsensorial #Extrategyx",
+      "ig_comment": "¿Qué analiza Princesa en el próximo? 🐶\nA) ¿Página web o landing page? ¿Cuál necesito? 💻\nB) ¿Por qué las marcas de comida usan rojo y amarillo? 🍔\n¡Vota aquí abajo! 👇",
+      "yt_title": "¿Por qué en el supermercado ponen música lenta? 🎵 #Shorts",
+      "yt_description": "Un estudio en un supermercado encontró que con música lenta la gente caminaba más despacio y las ventas subieron 38% frente a los días de música rápida (Milliman, Journal of Marketing). Princesa, CEO de Extrategyx 🐶, te explica cómo usarlo en tu negocio.\n\n👇 ¿Qué música pondrías en tu negocio?\n👉 Suscríbete para más secretos de marketing.\n\n#marketing #supermercado #emprendimiento #Shorts",
+      "yt_tags": [
+        "musica en supermercados",
+        "marketing sensorial",
+        "psicologia del consumidor",
+        "emprendimiento",
+        "ventas",
+        "negocios",
+        "Colombia",
+        "Shorts"
+      ],
+      "tiktok_caption": "¿Por qué en el súper ponen música lenta? 🎵 Para que camines más despacio… y compres más 👀 ¿Qué música pondrías en tu negocio? Comenta 🐾 #marketing #emprendimiento #ventas #psicologia #negocios #colombia #parati"
     }
   },
   "schedule": [
@@ -194,6 +212,18 @@
       "slot": "mediodia",
       "ig": null,
       "youtube": "009"
+    },
+    {
+      "date": "2026-12-15",
+      "slot": "mediodia",
+      "ig": "010",
+      "youtube": null
+    },
+    {
+      "date": "2026-12-17",
+      "slot": "mediodia",
+      "ig": null,
+      "youtube": "010"
     }
   ],
   "horarios": {

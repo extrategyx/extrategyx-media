@@ -112,3 +112,7 @@ Método: la versión B se publica como **reel de prueba** de Instagram (solo par
 
 ## Canales (11 dic 2026)
 - Facebook: Reels vía Metricool, 12:12 y 18:18 (orden 001→). Threads: 1 texto/día 13:13 vía Metricool (tip del video, sin link). Pinterest: conectado, falta crear tablero. LinkedIn personal: Buffer. Google Business: Windsor (tarea mar/vie 10:10).
+
+### 010 – ¿Por qué en el súper ponen música lenta? (11 dic)
+- Voz Daniela, 349 créditos, 43,4 s (atempo 1.08). Fuentes: Milliman 1982 (J. of Marketing, +38 % ventas con música lenta vs rápida, 9 semanas, 1 súper); estudio de vinos franceses/alemanes (North et al.).
+- Animación nueva: notas musicales flotando, metrónomo, carriles de velocidad de compradores, botellas con banderas.

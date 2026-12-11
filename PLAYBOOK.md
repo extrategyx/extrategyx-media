@@ -60,6 +60,8 @@ Modelo eleven_v4, 1 sola toma (generations_count 1). Números escritos en letras
 - **Cambios de color de fondo:** solo por bloques de 9 videos (una cuadrícula completa) y de forma sutil (por ejemplo azul noche → morado profundo).
 - **Horarios iniciales (hipótesis a probar, hora Colombia):** Lun 1–2 p. m. · Mar 8 p. m. · Mié 11 a. m.–1 p. m. · Jue 12–2 p. m. · Vie 7:50–9 p. m. · Sáb tarde · Dom 6–8 p. m. Ajustar con "Horas activas de seguidores" en las estadísticas de Instagram.
 
+- **Buffer** (plan gratis: 3 canales, 10 publicaciones programadas): pensado para TikTok automático y YouTube extra. Pendiente conectar canales.
+
 ## 6. Registro de videos
 | # | Tema | Duración | Voz | Fondo | Publicado | Vistas | % visto | Compartidos | Guardados | Notas |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -68,6 +70,8 @@ Modelo eleven_v4, 1 sola toma (generations_count 1). Números escritos en letras
 | 003 | Café mediano (efecto señuelo) | 37 s | Daniela | Azul | 11 dic mediodía (cola) | | | | | Primer cierre de comunidad. FAVORITO del dueño: objetos concretos + números en pantalla + votación |
 | 004 | Netflix portadas (personalización) | 35 s | **Nathalia** | Azul | 12 dic mediodía (cola) | | | | | PRUEBA DE VOZ B (Nathalia vs Daniela) |
 | 005 | Quedan solo 2 (escasez) | 40 s | Daniela | Azul | 12 dic noche (cola) | | | | | Control de voz para comparar con el #4 |
+| 006 | Juan Valdez inventado (cara de marca) | 38 s | Daniela | Azul | 13 dic mediodía (cola) | | | | | No se dibuja al personaje (marca registrada); cierre: Princesa = cara de Extrategyx |
+| 007 | Menú sin signo $ (Cornell, +8%) | 36 s | Daniela | Azul | 13 dic noche (cola) | | | | | Dato con estudio citado |
 
 ## 7. Pruebas A/B (una variable a la vez)
 | Prueba | A | B | Estado | Ganador |

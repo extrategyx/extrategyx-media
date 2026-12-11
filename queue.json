@@ -56,6 +56,42 @@
     "Shorts"
    ],
    "tiktok_caption": "¿Por qué \"quedan solo 2\" te hace comprar YA? 🛒 Tu cerebro odia perder 👀 ¿Qué compraste así? Comenta 🐾 #marketing #emprendimiento #ventas #psicologia #colombia #parati"
+  },
+  "006": {
+   "file": "princesa-006-juan-valdez.mp4",
+   "ig_caption": "¿Juan Valdez existe? ☕🐶\n\nSpoiler: es un personaje INVENTADO… y es una de las mejores ideas de marketing de la historia de Colombia 👀\n\n📌 Guárdalo: tu marca también necesita una cara\n📤 Envíaselo a alguien que no lo sabía 😱\n\n👇 ¿Tú sabías que era inventado? Si aprendiste algo, comenta 🐾 y Princesa te responde\n\n#marketing #branding #emprendimiento #negociosColombia #Extrategyx",
+   "ig_comment": "¿Qué analiza Princesa en el próximo? 🐶\nA) Por qué los colores de las marcas no son casualidad 🎨\nB) Por qué las tiendas huelen tan rico 👃\n¡Vota aquí abajo! 👇",
+   "yt_title": "¿Juan Valdez existe o es un personaje inventado? ☕ #Shorts",
+   "yt_description": "La historia de Juan Valdez: un personaje creado por una agencia de publicidad de Nueva York para la Federación Nacional de Cafeteros. Qué aprendemos para darle una cara a tu marca. Princesa, CEO de Extrategyx 🐶, te lo cuenta en 38 segundos.\n\n👇 ¿Sabías que era inventado? Comenta 🐾\n👉 Suscríbete para más secretos de marketing.\n\n#marketing #branding #JuanValdez #emprendimiento #Shorts",
+   "yt_tags": [
+    "Juan Valdez",
+    "branding",
+    "personaje de marca",
+    "café de Colombia",
+    "marketing",
+    "emprendimiento",
+    "Colombia",
+    "Shorts"
+   ],
+   "tiktok_caption": "¿Juan Valdez existe? ☕ Es un personaje INVENTADO 👀 ¿Lo sabías? Comenta 🐾 #marketing #branding #colombia #cafe #emprendimiento #parati"
+  },
+  "007": {
+   "file": "princesa-007-menu-sin-signo.mp4",
+   "ig_caption": "¿Por qué los restaurantes elegantes no ponen el signo $ en el menú? 🍝🐶\n\nNo es por diseño… es porque pagar DUELE 👀 Un estudio de Cornell lo comprobó.\n\n📌 Guárdalo para tu carta o tu catálogo\n📤 Envíaselo a tu amigo que tiene restaurante\n\n👇 ¿Te habías dado cuenta? Si aprendiste algo, comenta 🐾 y Princesa te responde\n\n#marketing #restaurantes #emprendimiento #negociosColombia #Extrategyx",
+   "ig_comment": "¿Qué analiza Princesa en el próximo? 🐶\nA) Por qué los menús ponen el plato más caro primero 💸\nB) Por qué la música del súper es lenta 🎵\n¡Vota aquí abajo! 👇",
+   "yt_title": "¿Por qué los restaurantes no ponen el signo $ en el menú? 🍝 #Shorts",
+   "yt_description": "Por qué los menús de restaurantes elegantes no usan el signo pesos: un estudio de Cornell encontró que la gente gasta cerca de un 8% más sin el signo. Cómo aplicarlo en tu negocio. Princesa, CEO de Extrategyx 🐶, te lo explica en 36 segundos.\n\n👇 ¿Te habías dado cuenta? Comenta 🐾\n👉 Suscríbete para más secretos de marketing.\n\n#marketing #restaurantes #precios #emprendimiento #Shorts",
+   "yt_tags": [
+    "menú sin signo pesos",
+    "psicología de precios",
+    "restaurantes",
+    "marketing",
+    "emprendimiento",
+    "ventas",
+    "Colombia",
+    "Shorts"
+   ],
+   "tiktok_caption": "¿Por qué el menú no tiene el signo $? 🍝 Pagar DUELE 👀 ¿Te habías dado cuenta? Comenta 🐾 #marketing #restaurantes #emprendimiento #negocios #colombia #parati"
   }
  },
  "schedule": [
@@ -88,8 +124,14 @@
   {
    "date": "2026-12-13",
    "slot": "mediodia",
-   "ig": null,
+   "ig": "006",
    "youtube": "004"
+  },
+  {
+   "date": "2026-12-13",
+   "slot": "noche",
+   "ig": "007",
+   "youtube": null
   },
   {
    "date": "2026-12-14",

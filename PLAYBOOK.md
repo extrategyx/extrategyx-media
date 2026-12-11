@@ -109,3 +109,6 @@ Método: la versión B se publica como **reel de prueba** de Instagram (solo par
 - Archivo: "Princesa - Biblioteca de contenido" (ID 1eKs8FdewpStJ4mac1z7ob3sGt-jcHxD_zFpCn3jROoA).
 - Pestaña "Videos": una fila por video (fechas por red, estado, vistas, aprendizajes A/B). Pestaña "Banco de temas": ideas con fuente y estado.
 - Actualizar con el conector Google Sheets cada vez que se produce un video o llegan estadísticas.
+
+## Canales (11 dic 2026)
+- Facebook: Reels vía Metricool, 12:12 y 18:18 (orden 001→). Threads: 1 texto/día 13:13 vía Metricool (tip del video, sin link). Pinterest: conectado, falta crear tablero. LinkedIn personal: Buffer. Google Business: Windsor (tarea mar/vie 10:10).

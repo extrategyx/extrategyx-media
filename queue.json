@@ -261,12 +261,17 @@
         "video": "008",
         "cuando": "2026-12-14 18:18"
       }
-    ],
-    "pendientes_por_cupo": [
+    ]
+  },
+  "metricool": {
+    "brandId": "8759457",
+    "nota": "TikTok/YouTube de respaldo cuando Buffer está lleno (10/10).",
+    "programados": [
       {
         "red": "tiktok",
         "video": "009",
-        "cuando": "2026-12-15 12:12"
+        "cuando": "2026-12-15 12:12",
+        "id": 463928119
       }
     ]
   }

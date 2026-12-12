@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-12T18:50:00-05:00",
+  "actualizado": "2026-12-12T18:55:00-05:00",
   "empresa": "Extrategyx",
   "meta": {
     "texto": "30 días de contenido programado por adelantado",
@@ -17,32 +17,32 @@
           "nombre": "Guionista",
           "rol": "Elige tema, verifica datos y escribe el guion",
           "horario": "2:22 y 4:44",
-          "estado": "en espera",
-          "tarea": ""
+          "estado": "listo",
+          "tarea": "Video #14: efecto IKEA"
         },
         {
           "id": "voz",
           "nombre": "Voz",
           "rol": "Graba la voz de Princesa (prueba A/B de voces)",
           "horario": "2:22 y 4:44",
-          "estado": "en espera",
-          "tarea": ""
+          "estado": "listo",
+          "tarea": "Kate, 1 toma"
         },
         {
           "id": "animador",
           "nombre": "Animador",
           "rol": "Anima el video (menos de 40 s) y aplica la lista de mejoras",
           "horario": "2:22 y 4:44",
-          "estado": "en espera",
-          "tarea": ""
+          "estado": "listo",
+          "tarea": "#14: 31,0 s"
         },
         {
           "id": "programador",
           "nombre": "Programador de redes",
           "rol": "Deja cada video programado en todas las redes",
           "horario": "2:22 y 4:44",
-          "estado": "en espera",
-          "tarea": ""
+          "estado": "trabajando",
+          "tarea": "Programando #14"
         },
         {
           "id": "publicador",
@@ -116,6 +116,21 @@
     }
   ],
   "actividad": [
+    {
+      "hora": "2026-12-12T18:55:00-05:00",
+      "agente": "animador",
+      "texto": "Video #14 listo: efecto IKEA, 31,0 s, voz Kate"
+    },
+    {
+      "hora": "2026-12-12T18:50:00-05:00",
+      "agente": "voz",
+      "texto": "Grabando #14 con Kate (A/B de voces)"
+    },
+    {
+      "hora": "2026-12-12T18:50:00-05:00",
+      "agente": "guionista",
+      "texto": "Guion #14 (efecto IKEA) con fuente: Norton, Mochon y Ariely 2012"
+    },
     {
       "hora": "2026-12-12T18:50:00-05:00",
       "agente": "programador",

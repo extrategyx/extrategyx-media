@@ -191,6 +191,23 @@
         "Shorts"
       ],
       "tiktok_caption": "¿Por qué las papas de paquete suenan tan crujientes? 🥔🔊 El crujido también vende 👀 ¿Qué sonido te da antojo? Comenta 🐾 #marketing #marketingsensorial #curiosidades #emprendimiento #negocios #colombia #parati"
+    },
+    "014": {
+      "file": "princesa-014-efecto-ikea.mp4",
+      "ig_caption": "¿Por qué quieres más lo que armas tú mismo? 🛠️🐶\n\nNo es nostalgia: se llama EFECTO IKEA 👀 En un estudio de Harvard, quienes armaron su propia caja estaban dispuestos a pagar 63% más que quienes la recibieron armada. Y hasta sus figuritas de papel mal dobladas las valoraban casi como las de un experto 😂\n\n🎨 En tu negocio: deja que tu cliente elija, personalice o arme.\n\n📌 Guárdalo para tu próxima idea de producto\n📤 Envíaselo a quien ama su mueble torcido 😅\n\n👇 ¿Qué has armado tú? Comenta 🐾 y Princesa te responde\n\n#marketing #efectoikea #emprendimiento #negociosColombia #Extrategyx",
+      "ig_comment": "¿Qué analiza Princesa en el próximo? 🐶\nA) ¿Se puede crear una página web con IA? 💻\nB) ¿Por qué el plato más caro va primero en el menú? 🍽️\n¡Vota aquí abajo! 👇",
+      "yt_title": "¿Qué es el efecto IKEA? Por qué valoras más lo que armas tú mismo #Shorts",
+      "yt_description": "¿Qué es el efecto IKEA? Es la tendencia a valorar más lo que armamos nosotros mismos. En un estudio de Norton, Mochon y Ariely, quienes armaron su propia caja de IKEA estaban dispuestos a pagar 63% más que quienes la recibieron armada, y quienes doblaron figuras de origami valoraban sus figuras de aficionado casi como otras personas valoraban las de un experto. Para tu negocio: deja que el cliente elija, personalice o arme.\n\nFuente: Norton, M. I., Mochon, D. y Ariely, D. (2012). The IKEA effect: When labor leads to love. Journal of Consumer Psychology, 22(3), 453–460.\n\n👉 Suscríbete: Princesa, CEO de Extrategyx 🐶, explica un secreto de marketing en menos de 1 minuto.\n🌐 Marketing y páginas web para negocios: extrategyx.com\n\n#efectoikea #marketing #psicologia",
+      "yt_tags": [
+        "efecto ikea",
+        "que es el efecto ikea",
+        "por que valoramos mas lo que hacemos",
+        "psicologia del consumidor",
+        "sesgos cognitivos",
+        "personalizacion marketing",
+        "Shorts"
+      ],
+      "tiktok_caption": "¿Por qué quieres más lo que armas tú mismo? 🛠️ Se llama efecto IKEA 👀 ¿Qué has armado tú? Comenta 🐾 #marketing #efectoikea #psicologia #emprendimiento #negocios #colombia #parati"
     }
   },
   "schedule": [
@@ -291,6 +308,18 @@
       "slot": "mediodia",
       "ig": null,
       "youtube": "013"
+    },
+    {
+      "date": "2026-12-17",
+      "slot": "noche",
+      "ig": "014",
+      "youtube": null
+    },
+    {
+      "date": "2026-12-20",
+      "slot": "mediodia",
+      "ig": null,
+      "youtube": "014"
     }
   ],
   "horarios": {

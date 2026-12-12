@@ -1,0 +1,54 @@
+# Proceso: producir y programar un video de Princesa (Extrategyx)
+
+Responder siempre en español. Cliente: Santiago, fundador de Extrategyx (agencia B2B de marketing digital en Colombia).
+Repo: github.com/extrategyx/extrategyx-media (público). Commits con `-c user.name="Extrategyx Bot" -c user.email=bot@users.noreply.github.com`; push con `git -c push.negotiate=true push -q origin main`.
+Lee también `PLAYBOOK.md` (fórmula, checklist de mejora continua, voces, copys por red).
+
+## 0. Preparar
+```
+git clone https://github.com/extrategyx/extrategyx-media && cd extrategyx-media/engine && ./setup.sh
+```
+Mira `queue.json`: el siguiente número de video y los espacios marcados "pendiente de producir". Produce primero el que tenga el espacio más cercano.
+
+## 1. Tema y guion
+- Tema del "Banco de temas" (Sheets) o `research/temas-banco.md`. Mezcla 2 curiosidad : 1 servicio (web, SEO, IA, marketing). Nada que revele cómo se hacen los videos (el #12 está reservado).
+- Fórmula: pregunta gancho → respuesta contraintuitiva → "Y lo PEOR…" → aplicación para negocios → cierre "¿…? Comenta una patita 🐾 y te respondo".
+- **Máximo ~85 palabras → video de menos de 40 s.** Datos verificados con fuente (WebSearch) y la fuente en la descripción de YouTube.
+
+## 2. Voz (ElevenLabs, ~350 créditos)
+- `creative_generate_speech`, model `eleven_v4`, `generations_count` 1, flow `nUJFFLYSpK2c2MoQpBbG`, texto que empieza con "[curiosa]".
+- A/B de voces (cambiar UNA variable por video): #13 Valeria `9oPKasc15pfAbMr7N6Gs`, #14 Kate `qWWAqFomnJ99VwQLREfT`, #15 voz diseñada para Princesa (creative_design_voice + creative_save_designed_voice; anota el id en PLAYBOOK), control Daniela `ajOR9IDAaubDK5qtLUqQ`. Después, la ganadora según el reporte semanal.
+- Nunca repetir una llamada de generación para "reintentar".
+- `creative_get_flow_run_status` trae la URL del audio y los timestamps por palabra: descarga el audio a `engine/in/vozN.mp3` y escribe los timestamps compactos en `engine/in/wordsN.json` (lista de {"text","start","end"}).
+- Acelerar: `ffmpeg -i in/vozN.mp3 -af atempo=1.08 in/vozN_fast.wav` (1.06–1.10, hasta quedar < 40 s).
+
+## 3. Animación
+- Copia la plantilla más parecida (`video12.py`, `video11.py`, `video9.py`…) a `videoN.py`. Define:
+  - `SEGS`: [(escena, ["chunk", ...]), ...]; en los chunks `*palabra*` = blanco/negrita, `^palabra^` = amarillo (gancho).
+  - `FIRST`: primera palabra de cada chunk, en orden, coincidencia exacta con la transcripción (incluida la puntuación). Si un token se repite y es ambiguo, usa uno posterior que sea único.
+  - `SCN` (escena → función de dibujo) y `setup()` (R.SCENES, R.BGS, R.IMPACT, V.MAIN, V.SEGS). Escenas en `V.MAIN` no muestran la Princesa pequeña de la esquina (880,1640).
+  - Expresiones por nombre de escena: "think" = cabeza ladeada, "peor" = sorpresa, "end" = saltito.
+- Comandos (desde `engine/`):
+```
+python3 videoN.py plan in/wordsN.json <atempo> planN.json
+python3 videoN.py sheet planN.json /tmp/sheet.jpg     # MIRAR la hoja de contacto con Read antes de renderizar
+python3 videoN.py render planN.json outN 0,2,4 & python3 videoN.py render planN.json outN 1,3,5; wait
+python3 make_sfx.py planN.json outN/sfx.wav
+```
+- Unir: concat demuxer `-c copy` de las escenas de `outN/`, luego audio:
+  `-filter_complex "[1:a]volume=1.0[v];[2:a]volume=0.6[s];[v][s]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5" -c:v copy -c:a aac -b:a 192k -shortest`
+- 1080x1920, 30 fps, libx264 veryfast crf 20. Paleta: #0B1E3F/#1E4FA3, amarillo #FFD23F, rojo #E63946. El fondo cambia sutilmente cada bloque de 9 videos.
+- Aplica el **checklist de mejora continua** del PLAYBOOK (gancho en 1 s, < 40 s, algo cambia cada 1,5–2 s, final que empalma con el inicio, nada tapado ni cortado). Revisa 3–4 fotogramas finales con Read antes de publicar.
+- No dibujar personajes ni logos de marcas registradas.
+
+## 4. Publicar y programar
+1. `videos/princesa-0NN-slug.mp4` en el repo (raw URL = `https://raw.githubusercontent.com/extrategyx/extrategyx-media/main/videos/...`).
+2. `queue.json`: entrada en `videos` (file, ig_caption, ig_comment, yt_title = la búsqueda exacta, yt_description que empieza con la respuesta + CTA + extrategyx.com + 3 hashtags, yt_tags, tiktok_caption) y reemplaza "013/pendiente" en `schedule`. Las tareas de 12:12 y 18:18 publican Instagram (Windsor) y YouTube (Windsor) desde aquí.
+3. Metricool (blogId 8759457, America/Bogota): TikTok (requiere `tiktokData.title`, isAigc true) y Facebook Reel (`facebookData` type REEL + title) en los horarios del calendario (12:12 / 18:18).
+4. Drive: copia 720p (`-vf scale=720:-2 -crf 27`, < 7 MB) a la carpeta "Princesa - Videos" `1UO3O8KRO1i2X2nOoL08x5F0ueypBTPZH` (create_file con referencia `sha256:<hex>:<ruta>`, `disableConversionToGoogleType: true`).
+5. Sheets "Princesa - Biblioteca de contenido" `1eKs8FdewpStJ4mac1z7ob3sGt-jcHxD_zFpCn3jROoA`: fila en "Videos" y filas en "Calendario" (URL normal del video en Drive, sin fórmulas HYPERLINK).
+6. Imagen para Google Business/Pinterest `assets/gbp-0NN.jpg` (1080x1350, `linkedin/carousel.py`) y programar el pin a las 20:20 en Metricool (tablero 1139551580655051384).
+7. Actualiza PLAYBOOK (voz usada, duración, aprendizaje) y haz commit + push.
+
+## 5. Reporte
+Al final, un mensaje corto: qué video quedó, duración, voz, cuándo sale en cada red, link de Drive y créditos de ElevenLabs usados (account_get_usage).

@@ -128,3 +128,19 @@ Método: la versión B se publica como **reel de prueba** de Instagram (solo par
 ### 012 – ¿Con qué IA se hacen videos como este? (11 dic)
 - Serie clientes (IA). Voz Daniela, 362 créditos, 44,3 s. Meta-contenido: Princesa revela su "stack" (ElevenLabs + Claude + fuentes verificadas). Animación: chispas, capas del stack, ondas de voz, robots copiados, barras de estrategia.
 - Desde el #13: A/B de voces (pedido del usuario): rotar voces femeninas populares y medir en el reporte semanal.
+
+## Mejora continua: checklist de cada video nuevo (desde el #13)
+Objetivo: que se vea completo de principio a fin y den ganas de repetirlo.
+1. **Gancho en 1 s**: la pregunta aparece en el primer frame (sin intro), con Princesa ya en movimiento.
+2. **< 40 s** siempre. Cortar cualquier frase que no sume.
+3. **Algo cambia cada 1,5–2 s**: corte de escena, zoom, objeto que entra o palabra clave que salta. Nada quieto más de 2 s.
+4. **Revisar cada escena congelada** (sheet de contacto): nada que no tenga sentido, nada tapado, nada cortado, textos legibles en celular.
+5. **Un objeto por idea**: cada dato tiene su ilustración clara; números grandes y animados (contador).
+6. **Bucle (loop)**: la última imagen enlaza visualmente con la primera para que el video vuelva a empezar sin notarse.
+7. **Sonido**: whoosh en cortes, pop en palabras clave, ding al final; voz con energía (A/B de voces).
+8. **Cierre comunitario** fácil de responder (una patita / una palabra).
+9. **Portada y título por red** a partir de lo que mejor funciona en el reporte semanal.
+10. **Comparar con el ganador** de la semana antes de publicar: ¿este es mejor? Si no, pulir.
+
+## Reservado
+- #12 (IA para videos): guardado para cuando la comunidad sea grande. Borradores en Metricool para 2027-03-01 (TikTok 465525138, FB 465525152). Sus espacios (IG 16-dic mediodía, TikTok 16-dic 18:18, FB 17-dic 18:18, YouTube 19-dic) los ocupa el #13.

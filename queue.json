@@ -266,14 +266,16 @@
     {
       "date": "2026-12-16",
       "slot": "mediodia",
-      "ig": "012",
-      "youtube": null
+      "ig": "013",
+      "youtube": null,
+      "nota": "#13 pendiente de producir (reemplaza al #12)"
     },
     {
       "date": "2026-12-19",
       "slot": "mediodia",
       "ig": null,
-      "youtube": "012"
+      "youtube": "013",
+      "nota": "#13 pendiente de producir (reemplaza al #12)"
     }
   ],
   "horarios": {
@@ -425,5 +427,15 @@
         "cuando": "2026-12-16 13:13"
       }
     ]
+  },
+  "reservados": {
+    "012": {
+      "motivo": "Revela cómo se hacen los videos. Guardado para cuando la comunidad sea grande; publicar con CTA de servicio.",
+      "metricool_borradores": [
+        465525138,
+        465525152
+      ],
+      "fecha_tentativa": "2027-03-01"
+    }
   }
 }

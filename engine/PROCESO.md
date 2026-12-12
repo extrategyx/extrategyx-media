@@ -50,5 +50,15 @@ python3 make_sfx.py planN.json outN/sfx.wav
 6. Imagen para Google Business/Pinterest `assets/gbp-0NN.jpg` (1080x1350, `linkedin/carousel.py`) y programar el pin a las 20:20 en Metricool (tablero 1139551580655051384).
 7. Actualiza PLAYBOOK (voz usada, duración, aprendizaje) y haz commit + push.
 
+## Ritmo y meta de ventaja
+- Desde el jue 17 dic: **1 video nuevo por día por red** (calidad > cantidad). Instagram, TikTok y Facebook a las 18:18; YouTube a las 12:12. Los espacios de 12:12 de IG/TikTok/FB quedan libres (no inventar contenido para llenarlos).
+- **Días de ventaja** = último día con video programado en Instagram − hoy.
+- Meta 1: **21 días** de ventaja. Meta 2: mantener **30 días**.
+- Turno de 2:22: produce 1 video siempre. Turno de 4:44: produce 1 video solo si la ventaja es menor de 21 días (o menor de 30 cuando la meta 1 ya se cumplió); si no, solo revisa y escribe en la bitácora.
+- Si el límite de uso corta la sesión, deja anotado en la bitácora en qué paso quedó; el siguiente turno continúa desde ahí.
+
+## Bitácora (un solo lugar para todo)
+Al terminar cada turno agrega una fila en la pestaña **"Bitácora"** del Sheets (A: fecha, B: qué se hizo, C: qué mejoró respecto al video anterior, D: programado hasta, E: días de ventaja, F: pendientes/problemas, G: link de Drive). Es la fuente de accountability de Santiago.
+
 ## 5. Reporte
 Al final, un mensaje corto: qué video quedó, duración, voz, cuándo sale en cada red, link de Drive y créditos de ElevenLabs usados (account_get_usage).

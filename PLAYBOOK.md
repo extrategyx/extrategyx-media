@@ -150,3 +150,9 @@ Objetivo: que se vea completo de principio a fin y den ganas de repetirlo.
 - Fuente: Zampini y Spence (2004), Journal of Sensory Studies, Oxford: subir el volumen del crujido (o los agudos 2–20 kHz) hizo que las papas se sintieran más crujientes y frescas; los participantes casi no notaron el cambio. Ig Nobel de Nutrición 2008. (No usamos el "15 %" porque las fuentes no coinciden en qué midió.)
 - Mejora visual vs #12: onomatopeya "CRUNCH!" tipo cómic que tiembla, papas con textura (ondas + sal), ecualizador que reacciona a la voz real (más alto cuando hay palabra hablada), contador animado 0→180, final que repite el paquete + CRUNCH del inicio (loop).
 - Aprendizaje: la Princesa pequeña de la esquina (880,1640) tapa etiquetas a la derecha abajo; dejar la zona x>750, y>1400 libre en escenas que no son MAIN.
+
+### 014 – ¿Qué es el efecto IKEA? (12 dic)
+- Curiosidad · Psicología del consumidor. **Voz Kate** (`qWWAqFomnJ99VwQLREfT`) = 2ª prueba del A/B de voces. 237 créditos, 32,2 s → atempo 1.04 → **31,0 s**.
+- Fuente: Norton, Mochon y Ariely (2012), Journal of Consumer Psychology 22(3): +63 % de disposición a pagar por la caja IKEA armada por uno mismo; origami de aficionado valorado casi como el de un experto.
+- Mejora visual vs #13: piezas que vuelan y encajan con destello (el mueble se arma en pantalla, también en la portada), barras de precio con contador +63 %, tarjetas translúcidas (capa aparte: dibujar con alfa directo sobre la imagen la vuelve blanca opaca).
+- Etiqueta "EFECTO IKEA" en rojo (no amarillo/azul) para no parecerse al logo.

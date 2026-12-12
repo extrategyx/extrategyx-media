@@ -157,6 +157,23 @@
         "Shorts"
       ],
       "tiktok_caption": "¿Página web o landing page? 💻 No son lo mismo… y elegir mal te cuesta clientes 👀 ¿Tu negocio ya tiene alguna? Comenta 🐾 #paginaweb #landingpage #marketingdigital #emprendimiento #negocios #colombia #parati"
+    },
+    "012": {
+      "file": "princesa-012-ia-para-videos.mp4",
+      "ig_caption": "¿Con qué inteligencia artificial se hacen videos como este? 🤖🐶\n\nTe cuento un secreto: YO estoy hecha con IA 👀 Pero el truco no es la herramienta…\n\n📌 Guárdalo si quieres usar IA en tu negocio\n📤 Envíaselo a quien cree que la IA lo hace todo sola 😅\n\n👇 ¿Quieres que te muestre cómo me crearon? Comenta 🐾\n\n#inteligenciaartificial #marketingdigital #IA #emprendimiento #Extrategyx",
+      "ig_comment": "¿Qué analiza Princesa en el próximo? 🐶\nA) ¿Por qué el plato más caro va primero en el menú? 🍽️\nB) ¿Se puede crear una página web con IA? 💻\n¡Vota aquí abajo! 👇",
+      "yt_title": "¿Con qué inteligencia artificial se hacen videos como este? #Shorts",
+      "yt_description": "¿Con qué IA se hacen videos animados como este? La voz de Princesa se crea con ElevenLabs y los guiones y animaciones con Claude, y cada dato se verifica con fuentes reales. Pero el secreto no es la herramienta: es la estrategia (un personaje propio, una fórmula clara y constancia).\n\n👉 Suscríbete: cada semana Princesa, CEO de Extrategyx 🐶, explica un secreto de marketing en menos de 1 minuto.\n🌐 IA y marketing para negocios: extrategyx.com\n\n#inteligenciaartificial #IA #marketingdigital",
+      "yt_tags": [
+        "con que inteligencia artificial puedo crear videos",
+        "ia para crear videos",
+        "videos con inteligencia artificial",
+        "elevenlabs",
+        "claude",
+        "marketing con ia",
+        "Shorts"
+      ],
+      "tiktok_caption": "¿Con qué IA se hacen videos como este? 🤖 Te cuento un secreto: estoy hecha con IA 👀 ¿Quieres ver cómo me crearon? Comenta 🐾 #inteligenciaartificial #IA #marketingdigital #emprendimiento #negocios #colombia #parati"
     }
   },
   "schedule": [
@@ -245,6 +262,18 @@
       "slot": "mediodia",
       "ig": null,
       "youtube": "011"
+    },
+    {
+      "date": "2026-12-16",
+      "slot": "mediodia",
+      "ig": "012",
+      "youtube": null
+    },
+    {
+      "date": "2026-12-19",
+      "slot": "mediodia",
+      "ig": null,
+      "youtube": "012"
     }
   ],
   "horarios": {

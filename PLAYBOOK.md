@@ -124,3 +124,7 @@ Método: la versión B se publica como **reel de prueba** de Instagram (solo par
 ### 011 – ¿Página web o landing page? (11 dic)
 - Serie clientes. Voz Daniela, 345 créditos, 44,1 s (atempo 1.10). Sin cifras: definiciones + regla práctica. Animación: casa con secciones, landing con botón y cursor, anuncio → inicio con 20 botones, tarjetas de la regla.
 - Videos también en Google Drive (carpeta "Princesa - Videos", copia 720p <7 MB para ver en el celular). Sheets: pestañas Calendario (todo lo programado con link ▶️) y Ecosistema.
+
+### 012 – ¿Con qué IA se hacen videos como este? (11 dic)
+- Serie clientes (IA). Voz Daniela, 362 créditos, 44,3 s. Meta-contenido: Princesa revela su "stack" (ElevenLabs + Claude + fuentes verificadas). Animación: chispas, capas del stack, ondas de voz, robots copiados, barras de estrategia.
+- Desde el #13: A/B de voces (pedido del usuario): rotar voces femeninas populares y medir en el reporte semanal.

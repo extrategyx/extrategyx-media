@@ -120,3 +120,7 @@ Método: la versión B se publica como **reel de prueba** de Instagram (solo par
 ## Copywriting por red (11 dic)
 - YouTube: título = búsqueda exacta + palabra clave al inicio (≤70 car.) + "(Cómo solucionarlo)"/"explicado" cuando aplica; 1ª frase de la descripción repite la pregunta y la responde con la palabra clave; dato con fuente; CTA suscribirse + extrategyx.com; 3 hashtags; tags con variantes de búsqueda.
 - Instagram: gancho + emoji, "Guárdalo"/"Envíaselo", pregunta para comentar 🐾, encuesta fijada. TikTok: 1-2 líneas + pregunta + 7 hashtags. Facebook: "Compártelo con…". Threads: tip en texto sin link. Pinterest: título SEO + link. LinkedIn: primera persona, lección de negocio, fuentes, pregunta. Google Business: tip local + CTA.
+
+### 011 – ¿Página web o landing page? (11 dic)
+- Serie clientes. Voz Daniela, 345 créditos, 44,1 s (atempo 1.10). Sin cifras: definiciones + regla práctica. Animación: casa con secciones, landing con botón y cursor, anuncio → inicio con 20 botones, tarjetas de la regla.
+- Videos también en Google Drive (carpeta "Princesa - Videos", copia 720p <7 MB para ver en el celular). Sheets: pestañas Calendario (todo lo programado con link ▶️) y Ecosistema.

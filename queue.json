@@ -140,6 +140,23 @@
         "Shorts"
       ],
       "tiktok_caption": "¿Por qué en el súper ponen música lenta? 🎵 Para que camines más despacio… y compres más 👀 ¿Qué música pondrías en tu negocio? Comenta 🐾 #marketing #emprendimiento #ventas #psicologia #negocios #colombia #parati"
+    },
+    "011": {
+      "file": "princesa-011-web-o-landing.mp4",
+      "ig_caption": "¿Página web o landing page? 💻🐶\n\nNo son lo mismo… y elegir mal te puede costar clientes 👀\n\n🏠 Página web = tu casa en internet (Google + confianza)\n🎯 Landing page = 1 página, 1 objetivo (campañas y anuncios)\n\n📌 Guárdalo antes de tu próxima campaña\n📤 Envíaselo a quien manda sus anuncios a la página de inicio 😅\n\n👇 ¿Tu negocio ya tiene alguna?\n\n#paginaweb #landingpage #marketingdigital #emprendimiento #Extrategyx",
+      "ig_comment": "¿Qué analiza Princesa en el próximo? 🐶\nA) ¿Con qué IA se hacen videos como este? 🤖\nB) ¿Por qué el plato más caro va primero en el menú? 🍽️\n¡Vota aquí abajo! 👇",
+      "yt_title": "¿Página web o landing page? Diferencias y cuál necesita tu negocio #Shorts",
+      "yt_description": "¿Cuál es la diferencia entre una página web y una landing page? La página web es tu casa en internet: varias secciones para que te encuentren en Google y confíen en ti. La landing page es una sola página con un solo objetivo: que el cliente te escriba o compre. Ideal para campañas y anuncios.\n\n👉 Suscríbete: cada semana Princesa, CEO de Extrategyx 🐶, explica un secreto de marketing en menos de 1 minuto.\n🌐 Páginas web y landing pages para negocios: extrategyx.com\n\n#paginaweb #landingpage #marketingdigital",
+      "yt_tags": [
+        "pagina web o landing page",
+        "diferencia entre pagina web y landing page",
+        "que es una landing page",
+        "landing page",
+        "pagina web",
+        "marketing digital",
+        "Shorts"
+      ],
+      "tiktok_caption": "¿Página web o landing page? 💻 No son lo mismo… y elegir mal te cuesta clientes 👀 ¿Tu negocio ya tiene alguna? Comenta 🐾 #paginaweb #landingpage #marketingdigital #emprendimiento #negocios #colombia #parati"
     }
   },
   "schedule": [
@@ -216,6 +233,18 @@
       "slot": "mediodia",
       "ig": null,
       "youtube": "010"
+    },
+    {
+      "date": "2026-12-15",
+      "slot": "noche",
+      "ig": "011",
+      "youtube": null
+    },
+    {
+      "date": "2026-12-18",
+      "slot": "mediodia",
+      "ig": null,
+      "youtube": "011"
     }
   ],
   "horarios": {

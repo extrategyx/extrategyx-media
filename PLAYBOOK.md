@@ -144,3 +144,9 @@ Objetivo: que se vea completo de principio a fin y den ganas de repetirlo.
 
 ## Reservado
 - #12 (IA para videos): guardado para cuando la comunidad sea grande. Borradores en Metricool para 2027-03-01 (TikTok 465525138, FB 465525152). Sus espacios (IG 16-dic mediodía, TikTok 16-dic 18:18, FB 17-dic 18:18, YouTube 19-dic) los ocupa el #13.
+
+### 013 – ¿Por qué las papas de paquete suenan tan crujientes? (12 dic)
+- Curiosidad · Marketing sensorial (serie con #8 aroma y #10 música). **Voz Valeria** (`9oPKasc15pfAbMr7N6Gs`) = 1ª prueba del A/B de voces (control: Daniela). 251 créditos, 32,9 s → atempo 1.04 → **31,7 s** (el más corto hasta ahora, guion de 84 palabras).
+- Fuente: Zampini y Spence (2004), Journal of Sensory Studies, Oxford: subir el volumen del crujido (o los agudos 2–20 kHz) hizo que las papas se sintieran más crujientes y frescas; los participantes casi no notaron el cambio. Ig Nobel de Nutrición 2008. (No usamos el "15 %" porque las fuentes no coinciden en qué midió.)
+- Mejora visual vs #12: onomatopeya "CRUNCH!" tipo cómic que tiembla, papas con textura (ondas + sal), ecualizador que reacciona a la voz real (más alto cuando hay palabra hablada), contador animado 0→180, final que repite el paquete + CRUNCH del inicio (loop).
+- Aprendizaje: la Princesa pequeña de la esquina (880,1640) tapa etiquetas a la derecha abajo; dejar la zona x>750, y>1400 libre en escenas que no son MAIN.

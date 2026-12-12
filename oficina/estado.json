@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-12T18:45:00-05:00",
+  "actualizado": "2026-12-12T18:50:00-05:00",
   "empresa": "Extrategyx",
   "meta": {
     "texto": "30 días de contenido programado por adelantado",
@@ -17,32 +17,32 @@
           "nombre": "Guionista",
           "rol": "Elige tema, verifica datos y escribe el guion",
           "horario": "2:22 y 4:44",
-          "estado": "listo",
-          "tarea": "Video #13: papas crujientes"
+          "estado": "en espera",
+          "tarea": ""
         },
         {
           "id": "voz",
           "nombre": "Voz",
           "rol": "Graba la voz de Princesa (prueba A/B de voces)",
           "horario": "2:22 y 4:44",
-          "estado": "listo",
-          "tarea": "Valeria, 1 toma"
+          "estado": "en espera",
+          "tarea": ""
         },
         {
           "id": "animador",
           "nombre": "Animador",
           "rol": "Anima el video (menos de 40 s) y aplica la lista de mejoras",
           "horario": "2:22 y 4:44",
-          "estado": "listo",
-          "tarea": "31,7 s"
+          "estado": "en espera",
+          "tarea": ""
         },
         {
           "id": "programador",
           "nombre": "Programador de redes",
           "rol": "Deja cada video programado en todas las redes",
           "horario": "2:22 y 4:44",
-          "estado": "trabajando",
-          "tarea": "Programando #13 en redes"
+          "estado": "en espera",
+          "tarea": ""
         },
         {
           "id": "publicador",
@@ -116,6 +116,11 @@
     }
   ],
   "actividad": [
+    {
+      "hora": "2026-12-12T18:50:00-05:00",
+      "agente": "programador",
+      "texto": "#13 programado: IG 16 dic, TikTok 16 dic, FB 17 dic, YouTube 19 dic, pin 21 dic"
+    },
     {
       "hora": "2026-12-12T18:45:00-05:00",
       "agente": "animador",

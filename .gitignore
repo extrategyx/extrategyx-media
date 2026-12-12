@@ -1,0 +1,4 @@
+__pycache__/
+engine/in/
+engine/out*/
+engine/plan*.json

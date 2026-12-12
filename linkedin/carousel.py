@@ -40,8 +40,10 @@ def footer(im, n, total, swipe=True):
     if swipe and n < total:
         d.text((W - 130, H - 90), f"{n}/{total}   Desliza", font=F(30, "Medium"), fill=YEL, anchor="ra")
         d.line((W - 118, H - 70, W - 86, H - 70), fill=YEL, width=5); d.polygon([(W - 92, H - 80), (W - 78, H - 70), (W - 92, H - 60)], fill=YEL)
-    else:
+    elif total > 1:
         d.text((W - 80, H - 90), f"{n}/{total}", font=F(30, "Medium"), fill=YEL, anchor="ra")
+    else:
+        d.text((W - 80, H - 90), "extrategyx.com", font=F(30, "Medium"), fill=YEL, anchor="ra")
 
 def princesa(im, cx, by, h):
     p = PRIN.resize((int(PRIN.width * h / PRIN.height), h)); im.paste(p, (int(cx - p.width / 2), by - h), p)

@@ -60,5 +60,8 @@ python3 make_sfx.py planN.json outN/sfx.wav
 ## Bitácora (un solo lugar para todo)
 Al terminar cada turno agrega una fila en la pestaña **"Bitácora"** del Sheets (A: fecha, B: qué se hizo, C: qué mejoró respecto al video anterior, D: programado hasta, E: días de ventaja, F: pendientes/problemas, G: link de Drive). Es la fuente de accountability de Santiago.
 
+## Oficina en vivo (oficina/estado.json)
+La página /oficina de la web muestra este archivo como una oficina con muñequitos. En cada paso del proceso actualiza el agente correspondiente (`estado`: "trabajando" | "en espera" | "listo" | "problema"; `tarea`: texto corto), agrega una entrada arriba en `actividad` (máximo 30, borra las más viejas), pon `actualizado` y `meta.dias_ventaja`, y haz commit + push. Agentes del proceso de video: guionista → voz → animador → programador. Al terminar, todos en "en espera".
+
 ## 5. Reporte
 Al final, un mensaje corto: qué video quedó, duración, voz, cuándo sale en cada red, link de Drive y créditos de ElevenLabs usados (account_get_usage).

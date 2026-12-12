@@ -1,30 +1,145 @@
 {
-  "actualizado": "2026-12-12T18:40:00-05:00",
+  "actualizado": "2026-12-12T18:45:00-05:00",
   "empresa": "Extrategyx",
-  "meta": {"texto": "30 días de contenido programado por adelantado", "dias_ventaja": 4, "objetivo": 30},
+  "meta": {
+    "texto": "30 días de contenido programado por adelantado",
+    "dias_ventaja": 4,
+    "objetivo": 30
+  },
   "departamentos": [
     {
       "id": "inbound",
       "nombre": "Creación y publicación orgánica (Inbound)",
       "color": "#FFD23F",
       "agentes": [
-        {"id": "guionista", "nombre": "Guionista", "rol": "Elige tema, verifica datos y escribe el guion", "horario": "2:22 y 4:44", "estado": "trabajando", "tarea": "Video #13"},
-        {"id": "voz", "nombre": "Voz", "rol": "Graba la voz de Princesa (prueba A/B de voces)", "horario": "2:22 y 4:44", "estado": "en espera", "tarea": ""},
-        {"id": "animador", "nombre": "Animador", "rol": "Anima el video (menos de 40 s) y aplica la lista de mejoras", "horario": "2:22 y 4:44", "estado": "en espera", "tarea": ""},
-        {"id": "programador", "nombre": "Programador de redes", "rol": "Deja cada video programado en todas las redes", "horario": "2:22 y 4:44", "estado": "en espera", "tarea": ""},
-        {"id": "publicador", "nombre": "Publicador", "rol": "Publica en Instagram y YouTube", "horario": "12:12 y 18:18", "estado": "en espera", "tarea": ""},
-        {"id": "comunidad", "nombre": "Comunidad (Princesa)", "rol": "Responde comentarios", "horario": "19:19", "estado": "en espera", "tarea": ""},
-        {"id": "local", "nombre": "Google Business", "rol": "Publica tips y responde reseñas", "horario": "mar y vie 10:10", "estado": "en espera", "tarea": ""},
-        {"id": "analista", "nombre": "Analista", "rol": "Reporte semanal: qué ganó y qué cambiar", "horario": "dom 17:17", "estado": "en espera", "tarea": ""}
+        {
+          "id": "guionista",
+          "nombre": "Guionista",
+          "rol": "Elige tema, verifica datos y escribe el guion",
+          "horario": "2:22 y 4:44",
+          "estado": "listo",
+          "tarea": "Video #13: papas crujientes"
+        },
+        {
+          "id": "voz",
+          "nombre": "Voz",
+          "rol": "Graba la voz de Princesa (prueba A/B de voces)",
+          "horario": "2:22 y 4:44",
+          "estado": "listo",
+          "tarea": "Valeria, 1 toma"
+        },
+        {
+          "id": "animador",
+          "nombre": "Animador",
+          "rol": "Anima el video (menos de 40 s) y aplica la lista de mejoras",
+          "horario": "2:22 y 4:44",
+          "estado": "listo",
+          "tarea": "31,7 s"
+        },
+        {
+          "id": "programador",
+          "nombre": "Programador de redes",
+          "rol": "Deja cada video programado en todas las redes",
+          "horario": "2:22 y 4:44",
+          "estado": "trabajando",
+          "tarea": "Programando #13 en redes"
+        },
+        {
+          "id": "publicador",
+          "nombre": "Publicador",
+          "rol": "Publica en Instagram y YouTube",
+          "horario": "12:12 y 18:18",
+          "estado": "en espera",
+          "tarea": ""
+        },
+        {
+          "id": "comunidad",
+          "nombre": "Comunidad (Princesa)",
+          "rol": "Responde comentarios",
+          "horario": "19:19",
+          "estado": "en espera",
+          "tarea": ""
+        },
+        {
+          "id": "local",
+          "nombre": "Google Business",
+          "rol": "Publica tips y responde reseñas",
+          "horario": "mar y vie 10:10",
+          "estado": "en espera",
+          "tarea": ""
+        },
+        {
+          "id": "analista",
+          "nombre": "Analista",
+          "rol": "Reporte semanal: qué ganó y qué cambiar",
+          "horario": "dom 17:17",
+          "estado": "en espera",
+          "tarea": ""
+        }
       ]
     },
-    {"id": "ventas", "nombre": "Ventas", "color": "#E63946", "agentes": [], "proximamente": true},
-    {"id": "clientes", "nombre": "Servicio al cliente", "color": "#4CC9F0", "agentes": [], "proximamente": true},
-    {"id": "web", "nombre": "Web y SEO (blog automático)", "color": "#2EC4B6", "agentes": [{"id": "blog", "nombre": "Redactor del blog", "rol": "Publica artículos 2 veces por semana", "horario": "2 veces por semana", "estado": "en espera", "tarea": ""}]},
-    {"id": "finanzas", "nombre": "Administración y finanzas", "color": "#9B5DE5", "agentes": [], "proximamente": true}
+    {
+      "id": "ventas",
+      "nombre": "Ventas",
+      "color": "#E63946",
+      "agentes": [],
+      "proximamente": true
+    },
+    {
+      "id": "clientes",
+      "nombre": "Servicio al cliente",
+      "color": "#4CC9F0",
+      "agentes": [],
+      "proximamente": true
+    },
+    {
+      "id": "web",
+      "nombre": "Web y SEO (blog automático)",
+      "color": "#2EC4B6",
+      "agentes": [
+        {
+          "id": "blog",
+          "nombre": "Redactor del blog",
+          "rol": "Publica artículos 2 veces por semana",
+          "horario": "2 veces por semana",
+          "estado": "en espera",
+          "tarea": ""
+        }
+      ]
+    },
+    {
+      "id": "finanzas",
+      "nombre": "Administración y finanzas",
+      "color": "#9B5DE5",
+      "agentes": [],
+      "proximamente": true
+    }
   ],
   "actividad": [
-    {"hora": "2026-12-12T18:40:00-05:00", "agente": "guionista", "texto": "Empezó el video #13 (voz Valeria)"},
-    {"hora": "2026-12-12T17:15:00-05:00", "agente": "analista", "texto": "Creó la Bitácora y la producción automática"}
+    {
+      "hora": "2026-12-12T18:45:00-05:00",
+      "agente": "animador",
+      "texto": "Video #13 listo: papas crujientes, 31,7 s, voz Valeria"
+    },
+    {
+      "hora": "2026-12-12T18:45:00-05:00",
+      "agente": "voz",
+      "texto": "Grabó la voz de #13 con Valeria (251 créditos)"
+    },
+    {
+      "hora": "2026-12-12T18:45:00-05:00",
+      "agente": "guionista",
+      "texto": "Guion #13 con fuente: Zampini y Spence (2004), Oxford"
+    },
+    {
+      "hora": "2026-12-12T18:40:00-05:00",
+      "agente": "guionista",
+      "texto": "Empezó el video #13 (voz Valeria)"
+    },
+    {
+      "hora": "2026-12-12T17:15:00-05:00",
+      "agente": "analista",
+      "texto": "Creó la Bitácora y la producción automática"
+    }
   ]
 }

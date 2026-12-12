@@ -116,3 +116,7 @@ Método: la versión B se publica como **reel de prueba** de Instagram (solo par
 ### 010 – ¿Por qué en el súper ponen música lenta? (11 dic)
 - Voz Daniela, 349 créditos, 43,4 s (atempo 1.08). Fuentes: Milliman 1982 (J. of Marketing, +38 % ventas con música lenta vs rápida, 9 semanas, 1 súper); estudio de vinos franceses/alemanes (North et al.).
 - Animación nueva: notas musicales flotando, metrónomo, carriles de velocidad de compradores, botellas con banderas.
+
+## Copywriting por red (11 dic)
+- YouTube: título = búsqueda exacta + palabra clave al inicio (≤70 car.) + "(Cómo solucionarlo)"/"explicado" cuando aplica; 1ª frase de la descripción repite la pregunta y la responde con la palabra clave; dato con fuente; CTA suscribirse + extrategyx.com; 3 hashtags; tags con variantes de búsqueda.
+- Instagram: gancho + emoji, "Guárdalo"/"Envíaselo", pregunta para comentar 🐾, encuesta fijada. TikTok: 1-2 líneas + pregunta + 7 hashtags. Facebook: "Compártelo con…". Threads: tip en texto sin link. Pinterest: título SEO + link. LinkedIn: primera persona, lección de negocio, fuentes, pregunta. Google Business: tip local + CTA.

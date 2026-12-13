@@ -1,0 +1,429 @@
+{
+ "actualizado": "2026-12-12T19:45:00-05:00",
+ "resumen": {
+  "videos_listos": 16,
+  "dias_ventaja": 7,
+  "programado_hasta": "sáb 19 dic",
+  "objetivo_dias": 30,
+  "creditos_elevenlabs_restantes": 23576,
+  "creditos_elevenlabs_mes": 40000,
+  "mejor_video": {
+   "num": "2",
+   "vistas": 1317
+  },
+  "canales_activos": 11
+ },
+ "objetivos": [
+  {
+   "id": "ventaja",
+   "texto": "30 días de contenido programado por adelantado",
+   "actual": 7,
+   "meta": 30,
+   "unidad": "días"
+  },
+  {
+   "id": "viral",
+   "texto": "Un video con 1.000.000 de vistas",
+   "actual": 1317,
+   "meta": 1000000,
+   "unidad": "vistas"
+  },
+  {
+   "id": "clientes",
+   "texto": "Clientes ganados desde el CRM",
+   "actual": 1,
+   "meta": 10,
+   "unidad": "clientes"
+  },
+  {
+   "id": "resenas",
+   "texto": "Reseñas en Google",
+   "actual": 60,
+   "meta": 100,
+   "unidad": "reseñas"
+  }
+ ],
+ "videos": [
+  {
+   "num": "1",
+   "titulo": "¿Por qué todo cuesta $9.900 y no $10.000?",
+   "serie": "Curiosidad",
+   "duracion_s": 54.0,
+   "voz": "Daniela",
+   "drive": "https://drive.google.com/file/d/17LwbBGpK9NlmS-vcOK2BcZxYQYpZRiik/view",
+   "primera_publicacion": "10 dic",
+   "estado": "Publicado",
+   "vistas_ig": 173
+  },
+  {
+   "num": "2",
+   "titulo": "¿Por qué el súper pone la leche al fondo?",
+   "serie": "Curiosidad",
+   "duracion_s": 39.6,
+   "voz": "Daniela",
+   "drive": "https://drive.google.com/file/d/1sAfxGxFX4QtLvJKoNzsonTF78En6yAK9/view",
+   "primera_publicacion": "11 dic",
+   "estado": "Publicado",
+   "vistas_ig": 1317
+  },
+  {
+   "num": "3",
+   "titulo": "¿Por qué existe el café mediano?",
+   "serie": "Curiosidad",
+   "duracion_s": 36.9,
+   "voz": "Daniela",
+   "drive": "https://drive.google.com/file/d/1ot9jfnM1qA86L013dO1y1Ky5ch7IGJn4/view",
+   "primera_publicacion": "11 dic",
+   "estado": "Publicado",
+   "vistas_ig": 1310
+  },
+  {
+   "num": "4",
+   "titulo": "¿Por qué Netflix me muestra una portada diferente?",
+   "serie": "Curiosidad",
+   "duracion_s": 34.7,
+   "voz": "Nathalia",
+   "drive": "https://drive.google.com/file/d/1biNiwUYTSTop8bQUo881QPF2WixCS99m/view",
+   "primera_publicacion": "12 dic",
+   "estado": "Publicado",
+   "vistas_ig": null
+  },
+  {
+   "num": "5",
+   "titulo": "¿Por qué \"quedan solo 2\" te hace comprar?",
+   "serie": "Curiosidad",
+   "duracion_s": 39.6,
+   "voz": "Daniela",
+   "drive": "https://drive.google.com/file/d/1-fQV9gj2xVOu5QnWes8gdDNrc2t_LEij/view",
+   "primera_publicacion": "12 dic",
+   "estado": "Publicado",
+   "vistas_ig": null
+  },
+  {
+   "num": "6",
+   "titulo": "¿Juan Valdez existe o es un personaje inventado?",
+   "serie": "Curiosidad",
+   "duracion_s": 38.2,
+   "voz": "Daniela",
+   "drive": "https://drive.google.com/file/d/1yk-C5rxgS_hYdlhcRI0ew4kyDXuiRH9Q/view",
+   "primera_publicacion": "13 dic",
+   "estado": "Programado",
+   "vistas_ig": null
+  },
+  {
+   "num": "7",
+   "titulo": "¿Por qué el menú no tiene el signo $?",
+   "serie": "Curiosidad",
+   "duracion_s": 35.9,
+   "voz": "Daniela",
+   "drive": "https://drive.google.com/file/d/1qrb3W-mij21J8P6AQVlrYmUCKUeHDn0_/view",
+   "primera_publicacion": "13 dic",
+   "estado": "Programado",
+   "vistas_ig": null
+  },
+  {
+   "num": "8",
+   "titulo": "¿Por qué las tiendas huelen tan rico?",
+   "serie": "Curiosidad",
+   "duracion_s": 41.3,
+   "voz": "Daniela",
+   "drive": "https://drive.google.com/file/d/1fN7xfe6IO_haEC_wE0Sha0UAOjbAR09N/view",
+   "primera_publicacion": "14 dic",
+   "estado": "Programado",
+   "vistas_ig": null
+  },
+  {
+   "num": "9",
+   "titulo": "¿Por qué mi página web no aparece en Google?",
+   "serie": "Servicio",
+   "duracion_s": 42.2,
+   "voz": "Daniela",
+   "drive": "https://drive.google.com/file/d/1ez0TfaNHNbuRsEtQBnr3eUXVhUkoGgw0/view",
+   "primera_publicacion": "14 dic",
+   "estado": "Programado",
+   "vistas_ig": null
+  },
+  {
+   "num": "10",
+   "titulo": "¿Por qué en el supermercado ponen música lenta?",
+   "serie": "Curiosidad",
+   "duracion_s": 43.4,
+   "voz": "Daniela",
+   "drive": "https://drive.google.com/file/d/1LJ4ag84b69hYJtAAVHHhsQdaap923TO_/view",
+   "primera_publicacion": "15 dic",
+   "estado": "Programado",
+   "vistas_ig": null
+  },
+  {
+   "num": "11",
+   "titulo": "¿Página web o landing page?",
+   "serie": "Servicio",
+   "duracion_s": 44.1,
+   "voz": "Daniela",
+   "drive": "https://drive.google.com/file/d/1iakDZ6JLk9tFEjF0SDHg43T3xaa3qf9k/view",
+   "primera_publicacion": "15 dic",
+   "estado": "Programado",
+   "vistas_ig": null
+  },
+  {
+   "num": "12",
+   "titulo": "¿Con qué IA se hacen videos como este?",
+   "serie": "Servicio",
+   "duracion_s": 44.3,
+   "voz": "Daniela",
+   "drive": "https://drive.google.com/file/d/1DQsDhGHZ3Wf3AZsx0VjQzlY5_BfPCn2m/view",
+   "primera_publicacion": "reservado",
+   "estado": "Reservado",
+   "vistas_ig": null
+  },
+  {
+   "num": "13",
+   "titulo": "¿Por qué las papas de paquete suenan tan crujientes?",
+   "serie": "Curiosidad",
+   "duracion_s": 31.7,
+   "voz": "Valeria",
+   "drive": "https://drive.google.com/file/d/1482H39XTIVbD5tCyWP7ZH-rPry3BLv56/view",
+   "primera_publicacion": "16 dic",
+   "estado": "Programado",
+   "vistas_ig": null
+  },
+  {
+   "num": "14",
+   "titulo": "¿Qué es el efecto IKEA?",
+   "serie": "Curiosidad",
+   "duracion_s": 31.0,
+   "voz": "Kate",
+   "drive": "https://drive.google.com/file/d/1qt9-Ebp8cFCO6X7-e7Ndr8wSvBsOHqjZ/view",
+   "primera_publicacion": "17 dic",
+   "estado": "Programado",
+   "vistas_ig": null
+  },
+  {
+   "num": "15",
+   "titulo": "¿Cuánto espera alguien a que cargue tu página web?",
+   "serie": "Servicio",
+   "duracion_s": 30.2,
+   "voz": "Princesa (voz propia)",
+   "drive": "https://drive.google.com/file/d/1RuIPxI3IPx01ZVyq5OzoZiWvsdZmhB_3/view",
+   "primera_publicacion": "18 dic",
+   "estado": "Programado",
+   "vistas_ig": null
+  },
+  {
+   "num": "16",
+   "titulo": "¿Por qué el plato más caro va primero en el menú?",
+   "serie": "Curiosidad",
+   "duracion_s": 32.8,
+   "voz": "Daniela",
+   "drive": "https://drive.google.com/file/d/1PwSS4EYUtUB7_9tATYsYOAeuJfnBuC5I/view",
+   "primera_publicacion": "19 dic",
+   "estado": "Programado",
+   "vistas_ig": null
+  }
+ ],
+ "bitacora": [
+  {
+   "fecha": "2026-12-12T19:30:00-05:00",
+   "quien": "programador",
+   "hecho": "Video #16 «¿Por qué el plato más caro va primero en el menú?» (32,8 s, voz Daniela) programado en todas las redes.",
+   "mejora": "Dígitos tipo tablero de aeropuerto, ancla que cae sobre el plato caro.",
+   "ventaja": 7
+  },
+  {
+   "fecha": "2026-12-12T19:15:00-05:00",
+   "quien": "voz",
+   "hecho": "Video #15 «¿Cuánto espera alguien a que cargue tu página web?» (30,2 s) con la voz propia de Princesa, creada hoy.",
+   "mejora": "Cronómetro que se pone rojo, visitantes que se van, velocímetro de rojo a verde. El más corto hasta ahora.",
+   "ventaja": 6
+  },
+  {
+   "fecha": "2026-12-12T19:10:00-05:00",
+   "quien": "analista",
+   "hecho": "Dos sesiones produjeron el #15 a la vez; una descartó su versión sin publicar nada duplicado.",
+   "mejora": "Regla nueva: nunca lanzar dos turnos sobre el mismo video.",
+   "ventaja": 6
+  },
+  {
+   "fecha": "2026-12-12T19:00:00-05:00",
+   "quien": "animador",
+   "hecho": "Video #14 «¿Qué es el efecto IKEA?» (31,0 s, voz Kate) programado.",
+   "mejora": "El mueble se arma en pantalla con piezas que vuelan y encajan.",
+   "ventaja": 5
+  },
+  {
+   "fecha": "2026-12-12T18:50:00-05:00",
+   "quien": "guionista",
+   "hecho": "Video #13 «¿Por qué las papas de paquete suenan tan crujientes?» (31,7 s, voz Valeria) programado.",
+   "mejora": "CRUNCH tipo cómic, ecualizador que reacciona a la voz, final en loop.",
+   "ventaja": 4
+  },
+  {
+   "fecha": "2026-12-12T17:15:00-05:00",
+   "quien": "analista",
+   "hecho": "Producción automática activa (turnos 2:22 y 4:44), Bitácora, skill princesa-videos y #12 reservado.",
+   "mejora": "Checklist de mejora continua de 10 puntos.",
+   "ventaja": 4
+  }
+ ],
+ "tareas": [
+  {
+   "titulo": "Revisar videos #13 a #16 en Drive y dar feedback",
+   "responsable": "Santiago",
+   "estado": "pendiente"
+  },
+  {
+   "titulo": "Escuchar la voz propia de Princesa (video #15) y decir si gusta",
+   "responsable": "Santiago",
+   "estado": "pendiente"
+  },
+  {
+   "titulo": "Perfil en GoodFirms (goodfirms.co → Get Listed)",
+   "responsable": "Santiago",
+   "estado": "pendiente"
+  },
+  {
+   "titulo": "Prompts de Lovable: videos en el blog y página /links",
+   "responsable": "Santiago",
+   "estado": "pendiente"
+  },
+  {
+   "titulo": "Cambiar 'Más de 50 reseñas' por 'Más de 60' en la web",
+   "responsable": "Santiago",
+   "estado": "pendiente"
+  },
+  {
+   "titulo": "Lun 15: sacar TikTok de Buffer y conectar la página de LinkedIn",
+   "responsable": "Santiago",
+   "estado": "pendiente"
+  },
+  {
+   "titulo": "Video #17 (dom 20 dic)",
+   "responsable": "guionista",
+   "estado": "pendiente"
+  },
+  {
+   "titulo": "3 posts de Threads y 1 carrusel de LinkedIn semana del 21 dic",
+   "responsable": "programador",
+   "estado": "pendiente"
+  },
+  {
+   "titulo": "Reporte semanal",
+   "responsable": "analista",
+   "estado": "programado",
+   "cuando": "dom 13 dic 17:17"
+  }
+ ],
+ "horarios": [
+  {
+   "hora": "02:22",
+   "agente": "guionista",
+   "texto": "Produce 1 video nuevo"
+  },
+  {
+   "hora": "04:44",
+   "agente": "animador",
+   "texto": "Video extra si falta ventaja"
+  },
+  {
+   "hora": "09:09",
+   "agente": "programador",
+   "texto": "LinkedIn (mar/jue)"
+  },
+  {
+   "hora": "10:10",
+   "agente": "local",
+   "texto": "Google Business (mar/vie)"
+  },
+  {
+   "hora": "12:12",
+   "agente": "publicador",
+   "texto": "Publica YouTube"
+  },
+  {
+   "hora": "13:13",
+   "agente": "programador",
+   "texto": "Threads"
+  },
+  {
+   "hora": "17:17",
+   "agente": "analista",
+   "texto": "Reporte semanal (domingo)"
+  },
+  {
+   "hora": "18:18",
+   "agente": "publicador",
+   "texto": "Publica Instagram, TikTok y Facebook"
+  },
+  {
+   "hora": "19:19",
+   "agente": "comunidad",
+   "texto": "Princesa responde comentarios"
+  },
+  {
+   "hora": "20:20",
+   "agente": "programador",
+   "texto": "Pinterest"
+  }
+ ],
+ "crm": {
+  "actualizado": "2026-12-12",
+  "leads_total": 1113,
+  "leads_por_estado": {
+   "nuevos": 935,
+   "contactados": 115,
+   "calificados": 31,
+   "clientes": 1,
+   "perdidos": 31
+  },
+  "tareas_ventas": {
+   "abiertas": 10,
+   "completadas": 84
+  },
+  "negocios_mapeados": 856,
+  "blog": {
+   "temas_en_cola": 12,
+   "articulos_publicados": 2
+  }
+ },
+ "cambios": [
+  {
+   "fecha": "2026-12-12",
+   "texto": "Nace el centro de operaciones: El valle de Princesa"
+  },
+  {
+   "fecha": "2026-12-12",
+   "texto": "Voz propia de Princesa creada en ElevenLabs (prueba A/B con Valeria, Kate y Daniela)"
+  },
+  {
+   "fecha": "2026-12-12",
+   "texto": "Ritmo nuevo: 1 video por día por red desde el 17 dic; meta 30 días de ventaja"
+  },
+  {
+   "fecha": "2026-12-12",
+   "texto": "Video #12 (IA) reservado para cuando la comunidad crezca"
+  },
+  {
+   "fecha": "2026-12-12",
+   "texto": "Producción automática cada madrugada + skill princesa-videos"
+  },
+  {
+   "fecha": "2026-12-12",
+   "texto": "Pestañas Estadísticas y Bitácora en Sheets"
+  },
+  {
+   "fecha": "2026-12-11",
+   "texto": "Facebook, Threads y Pinterest conectados en Metricool"
+  },
+  {
+   "fecha": "2026-12-10",
+   "texto": "Primer video de Princesa publicado"
+  }
+ ],
+ "enlaces": {
+  "drive_videos": "https://drive.google.com/drive/folders/1UO3O8KRO1i2X2nOoL08x5F0ueypBTPZH",
+  "sheets": "https://docs.google.com/spreadsheets/d/1eKs8FdewpStJ4mac1z7ob3sGt-jcHxD_zFpCn3jROoA/edit",
+  "metricool": "https://app.metricool.com/?blogId=8759457",
+  "crm": "https://extrategyx.com",
+  "playbook": "https://github.com/extrategyx/extrategyx-media/blob/main/PLAYBOOK.md"
+ }
+}

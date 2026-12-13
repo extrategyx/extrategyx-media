@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-12T19:25:00-05:00",
+  "actualizado": "2026-12-13T02:32:00-05:00",
   "empresa": "Extrategyx",
   "meta": {
     "texto": "30 días de contenido programado por adelantado",
@@ -124,6 +124,26 @@
     }
   ],
   "actividad": [
+    {
+      "hora": "2026-12-13T02:32:00-05:00",
+      "agente": "programador",
+      "texto": "#17 programado: IG/TikTok dom 20 18:18, FB lun 21, YouTube mié 23, pin vie 25. Ventaja: 7 días."
+    },
+    {
+      "hora": "2026-12-13T02:27:00-05:00",
+      "agente": "animador",
+      "texto": "Video #17 listo (31,2 s): frascos que caen y rebotan, multitud que se va, cerebro mareado"
+    },
+    {
+      "hora": "2026-12-13T02:25:00-05:00",
+      "agente": "voz",
+      "texto": "Voz Valeria (2ª ronda del A/B), 1 sola toma, 229 créditos"
+    },
+    {
+      "hora": "2026-12-13T02:24:00-05:00",
+      "agente": "guionista",
+      "texto": "Guion #17: ¿Más opciones venden más? (experimento de las mermeladas, Iyengar y Lepper 2000)"
+    },
     {
       "hora": "2026-12-12T19:25:00-05:00",
       "agente": "programador",

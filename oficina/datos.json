@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-12T19:45:00-05:00",
+ "actualizado": "2026-12-13T02:32:00-05:00",
  "resumen": {
-  "videos_listos": 16,
+  "videos_listos": 17,
   "dias_ventaja": 7,
-  "programado_hasta": "sáb 19 dic",
+  "programado_hasta": "dom 20 dic",
   "objetivo_dias": 30,
-  "creditos_elevenlabs_restantes": 23576,
+  "creditos_elevenlabs_restantes": 23093,
   "creditos_elevenlabs_mes": 40000,
   "mejor_video": {
    "num": "2",
@@ -219,9 +219,27 @@
    "primera_publicacion": "19 dic",
    "estado": "Programado",
    "vistas_ig": null
+  },
+  {
+   "num": "17",
+   "titulo": "¿Más opciones venden más? (mermeladas)",
+   "serie": "Curiosidad",
+   "duracion_s": 31.2,
+   "voz": "Valeria",
+   "drive": "https://drive.google.com/file/d/1iWmfkbplImDkcimqG6jnk_Mtwx7IP9If/view",
+   "primera_publicacion": "20 dic",
+   "estado": "Programado",
+   "vistas_ig": null
   }
  ],
  "bitacora": [
+  {
+   "fecha": "2026-12-13T02:32:00-05:00",
+   "quien": "programador",
+   "hecho": "Video #17 «¿Más opciones venden más?» (31,2 s, voz Valeria) programado en IG, TikTok, Facebook, YouTube y Pinterest.",
+   "mejora": "Frascos que caen con rebote y se aplastan, multitud que llega y se va, cerebro mareado con batería que se descarga.",
+   "ventaja": 7
+  },
   {
    "fecha": "2026-12-12T22:45:00-05:00",
    "quien": "verificador",
@@ -313,7 +331,7 @@
   {
    "titulo": "Video #17 (dom 20 dic)",
    "responsable": "guionista",
-   "estado": "pendiente"
+   "estado": "hecha"
   },
   {
    "titulo": "3 posts de Threads y 1 carrusel de LinkedIn semana del 21 dic",
@@ -325,6 +343,11 @@
    "responsable": "analista",
    "estado": "programado",
    "cuando": "dom 13 dic 17:17"
+  },
+  {
+   "titulo": "Video #18 (lun 21 dic)",
+   "responsable": "guionista",
+   "estado": "pendiente"
   }
  ],
  "horarios": [

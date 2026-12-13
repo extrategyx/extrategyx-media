@@ -84,7 +84,7 @@
    "duracion_s": 34.7,
    "voz": "Nathalia",
    "drive": "https://drive.google.com/file/d/1biNiwUYTSTop8bQUo881QPF2WixCS99m/view",
-   "primera_publicacion": "12 dic (YT/TikTok/FB) · IG jue 17",
+   "primera_publicacion": "12 dic (YT/TikTok/FB) · IG se recupera dom 13 4:20",
    "estado": "Programado",
    "vistas_ig": null
   },
@@ -223,9 +223,16 @@
  ],
  "bitacora": [
   {
+   "fecha": "2026-12-12T22:45:00-05:00",
+   "quien": "verificador",
+   "hecho": "Nace el turno de recuperación y distribución (4:20): sube lo que no se publicó y convierte cada video en infografías y posts para todas las redes.",
+   "mejora": "Meta: mínimo 30 días programados en todos los canales.",
+   "ventaja": 7
+  },
+  {
    "fecha": "2026-12-12T22:35:00-05:00",
    "quien": "publicador",
-   "hecho": "Revisión de publicaciones: todo salió en TikTok, YouTube, Facebook, Threads y Pinterest. El #4 (Netflix) NO salió en Instagram a las 12:12; se reprogramó para el jue 17 a las 12:12.",
+   "hecho": "Revisión de publicaciones: todo salió en TikTok, YouTube, Facebook, Threads y Pinterest. El #4 (Netflix) NO salió en Instagram a las 12:12; se recupera el dom 13 a las 4:20 (regla nueva: lo que falle se sube en el siguiente turno de recuperación).",
    "mejora": "Verificación diaria de lo publicado.",
    "ventaja": 7
   },
@@ -395,6 +402,10 @@
  "cambios": [
   {
    "fecha": "2026-12-12",
+   "texto": "Regla nueva: si algo no se publica, se sube en el turno de recuperación de las 4:20"
+  },
+  {
+   "fecha": "2026-12-12",
    "texto": "Nace el centro de operaciones: El valle de Princesa"
   },
   {
@@ -432,5 +443,83 @@
   "metricool": "https://app.metricool.com/?blogId=8759457",
   "crm": "https://extrategyx.com",
   "playbook": "https://github.com/extrategyx/extrategyx-media/blob/main/PLAYBOOK.md"
- }
+ },
+ "equipo": {
+  "guionista": {
+   "apodo": "Don Plumas",
+   "animal": "búho",
+   "frase": "Si no tiene fuente, no va al guion."
+  },
+  "voz": {
+   "apodo": "Lorenza",
+   "animal": "lora",
+   "frase": "Hoy probé una voz nueva, ¿la escuchaste?"
+  },
+  "animador": {
+   "apodo": "Pulpi Pixel",
+   "animal": "pulpo",
+   "frase": "Ocho brazos, cero escenas aburridas."
+  },
+  "programador": {
+   "apodo": "Mapachín",
+   "animal": "mapache",
+   "frase": "Todo programado, nada se me escapa."
+  },
+  "publicador": {
+   "apodo": "Zumba",
+   "animal": "colibrí",
+   "frase": "12:12 y 18:18, puntual como siempre."
+  },
+  "comunidad": {
+   "apodo": "Orejitas",
+   "animal": "conejo",
+   "frase": "Cada patita en los comentarios cuenta."
+  },
+  "local": {
+   "apodo": "Doña Tortu",
+   "animal": "tortuga",
+   "frase": "Lento pero en el mapa de Google."
+  },
+  "analista": {
+   "apodo": "Zorro Datos",
+   "animal": "zorro",
+   "frase": "Los números no mienten, Santi."
+  },
+  "blog": {
+   "apodo": "Castorcito",
+   "animal": "castor",
+   "frase": "Un artículo más para la represa."
+  },
+  "verificador": {
+   "apodo": "Capitán Ojo",
+   "animal": "lechuza",
+   "frase": "Si algo no salió, lo subo a las 4:20."
+  }
+ },
+ "sugerencias": [
+  {
+   "de": "analista",
+   "texto": "Los videos de menos de 40 s tienen 7 veces más vistas. Propongo apuntar a 30 s en todos.",
+   "fecha": "2026-12-12",
+   "pregunta": "¿Aprobamos 30 s como meta?"
+  },
+  {
+   "de": "comunidad",
+   "texto": "Casi nadie comenta todavía. Propongo cerrar con preguntas de una sola palabra.",
+   "fecha": "2026-12-12",
+   "pregunta": "¿Lo probamos en los próximos 3 videos?"
+  },
+  {
+   "de": "voz",
+   "texto": "Ya tenemos 4 voces en prueba (Daniela, Valeria, Kate y la voz propia de Princesa). Escucha el #15 y dime si te gusta.",
+   "fecha": "2026-12-12",
+   "pregunta": "¿Te gusta la voz propia de Princesa?"
+  },
+  {
+   "de": "programador",
+   "texto": "Con 16 videos podemos sacar 16 pines, 16 posts de Google Business y 16 hilos de Threads más: eso llena un mes en esas redes.",
+   "fecha": "2026-12-12",
+   "pregunta": "¿Arranco con eso esta madrugada?"
+  }
+ ]
 }

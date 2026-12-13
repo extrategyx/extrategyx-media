@@ -378,13 +378,6 @@
       "slot": "mediodia",
       "ig": null,
       "youtube": "016"
-    },
-    {
-      "date": "2026-12-17",
-      "slot": "mediodia",
-      "ig": "004",
-      "youtube": null,
-      "nota": "Reprogramado: no se publicó el sáb 12 a las 12:12"
     }
   ],
   "horarios": {
@@ -618,5 +611,12 @@
       ],
       "fecha_tentativa": "2027-03-01"
     }
-  }
+  },
+  "recuperar": [
+    {
+      "red": "instagram",
+      "video": "004",
+      "motivo": "no salió el sáb 12 a las 12:12"
+    }
+  ]
 }

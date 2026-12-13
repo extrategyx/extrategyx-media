@@ -1,0 +1,8 @@
+[
+ {"k":"cover","tag":"PSICOLOGÍA DE PRECIOS","title":"¿Por qué el menú tiene un plato *carísimo*?","sub":"Casi nadie lo pide… y aun así te hace gastar más."},
+ {"k":"big","title":"No está para venderse: *está para comparar*","body":"El primer precio que ves se convierte en tu punto de referencia. Después de un plato de $120.000, uno de $45.000 parece razonable."},
+ {"k":"big","title":"Se llama *efecto ancla*","body":"En un experimento del MIT, estudiantes escribieron los últimos dígitos de su seguro social antes de ofertar por productos. Los de números altos ofrecieron hasta unas 3 veces más.","stat":"≈3x","statlab":"más dispuestos a pagar con un ancla alta","src":"Ariely, Loewenstein y Prelec (2003), QJE"},
+ {"k":"alert","tag":"OJO","title":"El ancla funciona *aunque sea al azar*","body":"Un número que no tenía nada que ver con el producto cambió cuánto estaban dispuestos a pagar. Imagina uno que sí tiene que ver.","src":"Ariely, Loewenstein y Prelec (2003)"},
+ {"k":"steps","title":"Úsalo en tu negocio","steps":[["Premium primero","En tu web o propuesta, muestra primero el plan más completo."],["Luego el estándar","Se verá como la opción sensata (y es la que quieres vender)."],["Básico al final","Para quien solo busca precio, sin que sea la primera impresión."]]},
+ {"k":"cta","title":"¿Cómo muestras *tus precios*?","body":"En Extrategyx diseñamos páginas de precios y propuestas que venden mejor.","btn":"extrategyx.com","swipe":false}
+]

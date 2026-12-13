@@ -1,0 +1,8 @@
+[
+ {"k":"cover","tag":"PSICOLOGÍA DEL CONSUMIDOR","title":"¿Más opciones *venden más*?","sub":"El experimento de las mermeladas dice que no siempre."},
+ {"k":"big","title":"24 mermeladas","body":"En un supermercado pusieron una mesa de degustación con 24 sabores. Mucha gente se detuvo… pero casi nadie compró.","stat":"3 %","statlab":"de quienes se detuvieron compró","src":"Iyengar y Lepper (2000), JPSP 79(6)"},
+ {"k":"big","title":"6 mermeladas","body":"Otro día pusieron solo 6 sabores. Se detuvo menos gente, pero compraron 10 veces más.","stat":"30 %","statlab":"de quienes se detuvieron compró","src":"Iyengar y Lepper (2000), JPSP 79(6)"},
+ {"k":"alert","tag":"MATIZ IMPORTANTE","title":"El efecto *depende del contexto*","body":"Réplicas posteriores encontraron que no siempre aparece. Pesa más cuando las opciones se parecen mucho y elegir es difícil.","src":"Scheibehenne et al. (2010)"},
+ {"k":"steps","title":"Aplícalo en tu oferta","steps":[["3 opciones","Planes o paquetes claros, no 20 variantes."],["Marca una","Señala la recomendada para quitarle peso a la decisión."],["Un botón","En tu web, un llamado a la acción principal por página."]]},
+ {"k":"cta","title":"¿Tu cliente se *marea* eligiendo?","body":"En Extrategyx ordenamos tu oferta en una web clara que facilita decir que sí.","btn":"extrategyx.com","swipe":false}
+]

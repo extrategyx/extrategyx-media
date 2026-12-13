@@ -1,0 +1,8 @@
+[
+ {"k":"cover","tag":"GUÍA RÁPIDA · PÁGINAS WEB","title":"¿Cuánto espera alguien a que cargue tu *página web*?","sub":"Menos de lo que crees (y te está costando clientes)."},
+ {"k":"big","title":"La paciencia en el celular *dura poco*","body":"Cada segundo de carga es un cliente que duda. Si tu web es lenta, la gente no espera: vuelve a Google y entra donde la competencia.","stat":"3 segundos","statlab":"el límite antes de que muchos se vayan","src":"Google/DoubleClick (2016)"},
+ {"k":"big","title":"La mitad *se va*","body":"El 53 % de las visitas desde el celular se abandonan si la página tarda más de 3 segundos en cargar.","stat":"53 %","statlab":"de visitas móviles abandonadas","src":"Google/DoubleClick, The need for mobile speed (2016)"},
+ {"k":"big","title":"Cada segundo *suma*","body":"Cuando la carga pasa de 1 a 3 segundos, la probabilidad de que la persona se vaya sin hacer nada sube un 32 %.","stat":"+32 %","statlab":"probabilidad de rebote (de 1 s a 3 s)","src":"Google/SOASTA Research (2017)"},
+ {"k":"steps","title":"Hazla rápida en *3 pasos*","steps":[["Mídela","Pon tu web en PageSpeed Insights (gratis) y mira el puntaje en celular."],["Aligera fotos","Comprime y redimensiona las imágenes: suelen ser lo que más pesa."],["Quita lo que sobra","Plugins, videos automáticos y scripts que no usas."]]},
+ {"k":"cta","title":"¿Tu web tarda más de *3 segundos*?","body":"En Extrategyx hacemos páginas web rápidas, pensadas para que el cliente se quede y te escriba.","btn":"extrategyx.com","swipe":false}
+]

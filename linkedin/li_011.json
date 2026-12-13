@@ -1,0 +1,8 @@
+[
+ {"k":"cover","tag":"GUÍA RÁPIDA · PÁGINAS WEB","title":"¿Página web o *landing page*?","sub":"No son lo mismo, y elegir mal te hace perder plata en anuncios."},
+ {"k":"big","title":"La página web es *tu casa*","body":"Cuenta quién eres, qué servicios tienes, cómo contactarte y por qué confiar en ti. Tiene muchas secciones y muchos caminos."},
+ {"k":"big","title":"La landing page es *una vitrina*","body":"Una sola oferta, un solo mensaje y un solo botón. Está hecha para que la persona haga UNA cosa: escribirte, comprar o dejar sus datos."},
+ {"k":"alert","tag":"ERROR COMÚN","title":"Pagar anuncios y mandar a la gente *al inicio* de la web","body":"Llega alguien interesado en una oferta y se encuentra 20 botones, el menú, el blog y el \"quiénes somos\". Se distrae y se va."},
+ {"k":"steps","title":"La *regla práctica*","steps":[["¿Te buscan?","Página web: es tu presencia completa en Google."],["¿Pagas anuncios?","Landing page: una por oferta o campaña."],["¿Lo ideal?","Las dos: la web da confianza, la landing convierte."]]},
+ {"k":"cta","title":"¿No sabes *cuál necesitas*?","body":"En Extrategyx te ayudamos a elegir y la construimos pensada para vender.","btn":"extrategyx.com","swipe":false}
+]

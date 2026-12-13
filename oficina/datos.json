@@ -267,13 +267,20 @@
    "serie": "Recopilación YouTube",
    "duracion_s": 201.2,
    "voz": "audio original",
-   "drive": "https://drive.google.com/file/d/1dMKMntvlxA2SqR9YbLVWN5MxeoGVtssq/view",
+   "drive": "https://drive.google.com/file/d/1S70SSP6ch6qmMPVubZAZb9zqMcCZSrLG/view",
    "primera_publicacion": "dom 20 dic 12:02 (YouTube)",
    "estado": "Programado",
    "vistas_ig": null
   }
  ],
  "bitacora": [
+  {
+   "fecha": "2026-12-13T18:22:00-05:00",
+   "quien": "animador",
+   "hecho": "Recopilación R01 v2: el panel derecho ahora es un minijuego animado: Princesa corre entre hoyos cazando topos con cartel «CLIENTE», con contador de clientes atrapados.",
+   "mejora": "Idea de Santiago: la parte derecha entretiene mientras se ve el video. 0 créditos.",
+   "ventaja": 9
+  },
   {
    "fecha": "2026-12-13T18:15:00-05:00",
    "quien": "animador",

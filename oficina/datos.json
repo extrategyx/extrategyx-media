@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T16:25:00-05:00",
+  "actualizado": "2026-12-13T16:40:00-05:00",
   "resumen": {
     "videos_listos": 19,
     "dias_ventaja": 9,
@@ -17,10 +17,10 @@
       "tiktok": "22 dic",
       "facebook": "23 dic",
       "youtube": "25 dic",
-      "pinterest": "28 dic",
-      "threads": "4 ene",
-      "linkedin": "12 ene",
-      "google_business": "5 feb"
+      "pinterest": "29 dic",
+      "threads": "8 ene",
+      "linkedin": "19 ene",
+      "google_business": "12 feb"
     }
   },
   "objetivos": [
@@ -264,6 +264,13 @@
   ],
   "bitacora": [
     {
+      "fecha": "2026-12-13T16:40:00-05:00",
+      "quien": "verificador",
+      "hecho": "Turno 4:20 (tarde): recuperados Instagram #006 (Reel por Windsor + comentario de votación) y YouTube #005 (Short por Metricool 16:50); ninguno salió hoy a las 12:12. Programados: pin #010 (29 dic), Threads #018 y #019 (6 y 8 ene), Google Business #018 y #019 (9 y 12 feb) y carrusel de LinkedIn #018 (19 ene). Buffer queda 10/10.",
+      "mejora": "Carrusel de LinkedIn #018 con la frontera irregular de la IA (5 láminas); todos los videos hasta el #019 ya tienen pin, Threads y Google Business.",
+      "ventaja": 9
+    },
+    {
       "fecha": "2026-12-13T16:25:00-05:00",
       "quien": "programador",
       "hecho": "Turno 2:22: video #19 «¿Por qué te dan un dulce con la cuenta?» (reciprocidad, Strohmetz et al. 2002, 32,3 s, voz diseñada Princesa, 238 créditos). IG y TikTok mar 22 18:18, FB mié 23 18:18, YouTube vie 25 12:12, pin lun 28 20:20.",
@@ -349,6 +356,16 @@
     }
   ],
   "tareas": [
+    {
+      "titulo": "Decidir si Instagram y YouTube pasan a Metricool (Windsor falló 2 días seguidos a las 12:12)",
+      "responsable": "Santiago",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Pinterest solo llega al 29 dic (1 pin por video): decidir si se hace un 2º pin por video para llegar a 30 días",
+      "responsable": "Santiago",
+      "estado": "pendiente"
+    },
     {
       "titulo": "Revisar los 4 carruseles de LinkedIn (salen desde el mar 22 dic) en la carpeta linkedin/ del repo",
       "responsable": "Santiago",
@@ -585,6 +602,12 @@
     }
   },
   "sugerencias": [
+    {
+      "de": "verificador",
+      "fecha": "2026-12-13",
+      "texto": "Dos días seguidos (sáb 12 y dom 13) fallaron a las 12:12 Instagram y YouTube por Windsor, mientras Metricool y Buffer publicaron el 100 % de lo programado. Propongo programar también Instagram y YouTube en Metricool con anticipación (como TikTok y Facebook) y dejar Windsor solo como respaldo.",
+      "pregunta": "¿Pasamos Instagram y YouTube de las 12:12 a Metricool?"
+    },
     {
       "de": "verificador",
       "texto": "El sáb 12 a las 12:12 fallaron a la vez Instagram (#004) y YouTube (#003) por Windsor; el resto de redes salió bien por Metricool y Buffer. Propongo que la tarea de 12:12 revise 10 minutos después y, si no salió, publique de inmediato por Metricool en vez de esperar al turno de 4:20.",

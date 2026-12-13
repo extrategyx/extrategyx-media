@@ -473,6 +473,31 @@
         "red": "tiktok",
         "video": "008",
         "cuando": "2026-12-14 18:18"
+      },
+      {
+        "red": "linkedin",
+        "video": "009",
+        "cuando": "2026-12-15 09:09"
+      },
+      {
+        "red": "linkedin",
+        "video": "015",
+        "cuando": "2026-12-22 09:09"
+      },
+      {
+        "red": "linkedin",
+        "video": "016",
+        "cuando": "2026-12-29 09:09"
+      },
+      {
+        "red": "linkedin",
+        "video": "011",
+        "cuando": "2027-01-05 09:09"
+      },
+      {
+        "red": "linkedin",
+        "video": "017",
+        "cuando": "2027-01-12 09:09"
       }
     ],
     "linkedin_perfil": "6b1c1cd45ead0a865d9788d8"
@@ -628,6 +653,19 @@
         "video": "016",
         "cuando": "2026-12-24 20:20",
         "id": 465741792
+      },
+      {
+        "red": "youtube",
+        "video": "003",
+        "cuando": "2026-12-13 04:40",
+        "id": 466037630,
+        "nota": "recuperación"
+      },
+      {
+        "red": "pinterest",
+        "video": "011",
+        "cuando": "2026-12-26 20:20",
+        "id": 466039546
       }
     ]
   },
@@ -655,5 +693,118 @@
       "video": "004",
       "como": "Windsor create_video_post 04:23 (media 18128983469063922) + comentario de votación"
     }
-  ]
+  ],
+  "derivados": {
+    "nota": "Control de derivados por video (turno 4:20). Pin 20:20 y Threads 13:13 y Google Business mar/vie 10:10 por Metricool; LinkedIn mar 9:09 por Buffer (1 carrusel por semana, idea de Santiago). Desde el 21 dic Threads va lun/mié/vie (idea 'threads-semanal'). La tarea de 10:10 NO debe volver a publicar en Google Business lo que ya está aquí (lo publica Metricool).",
+    "videos": {
+      "001": {
+        "pin": "2026-12-14",
+        "threads": "2027-01-04",
+        "gbp": "2027-01-29",
+        "linkedin": null
+      },
+      "002": {
+        "pin": "2026-12-16",
+        "threads": "2026-12-13",
+        "gbp": "2027-01-12",
+        "linkedin": null
+      },
+      "003": {
+        "pin": "2026-12-13",
+        "threads": "2026-12-12",
+        "gbp": "2026-12-25",
+        "linkedin": null
+      },
+      "004": {
+        "pin": "2026-12-20",
+        "threads": "2026-12-20",
+        "gbp": "2027-02-02",
+        "linkedin": null
+      },
+      "005": {
+        "pin": "2026-12-17",
+        "threads": "2026-12-28",
+        "gbp": "2027-01-15",
+        "linkedin": null
+      },
+      "006": {
+        "pin": "2026-12-19",
+        "threads": "2026-12-14",
+        "gbp": "2027-02-05",
+        "linkedin": null
+      },
+      "007": {
+        "pin": "2026-12-15",
+        "threads": "2026-12-16",
+        "gbp": "2027-01-08",
+        "linkedin": null
+      },
+      "008": {
+        "pin": "2026-12-18",
+        "threads": "2026-12-17",
+        "gbp": "2027-01-19",
+        "linkedin": null
+      },
+      "009": {
+        "pin": "2026-12-12",
+        "threads": "2026-12-15",
+        "gbp": "2026-12-15",
+        "linkedin": "2026-12-15"
+      },
+      "010": {
+        "pin": null,
+        "threads": "2027-01-01",
+        "gbp": "2027-01-22",
+        "linkedin": null
+      },
+      "011": {
+        "pin": "2026-12-26",
+        "threads": "2026-12-23",
+        "gbp": "2026-12-22",
+        "linkedin": "2027-01-05"
+      },
+      "013": {
+        "pin": "2026-12-21",
+        "threads": "2026-12-18",
+        "gbp": "2027-01-26",
+        "linkedin": null
+      },
+      "014": {
+        "pin": "2026-12-22",
+        "threads": "2026-12-21",
+        "gbp": "2027-01-05",
+        "linkedin": null
+      },
+      "015": {
+        "pin": "2026-12-23",
+        "threads": "2026-12-19",
+        "gbp": "2026-12-18",
+        "linkedin": "2026-12-22"
+      },
+      "016": {
+        "pin": "2026-12-24",
+        "threads": "2026-12-25",
+        "gbp": "2026-12-29",
+        "linkedin": "2026-12-29"
+      },
+      "017": {
+        "pin": "2026-12-25",
+        "threads": "2026-12-30",
+        "gbp": "2027-01-01",
+        "linkedin": "2027-01-12"
+      }
+    },
+    "cobertura": {
+      "instagram": "2026-12-20",
+      "tiktok": "2026-12-20",
+      "facebook": "2026-12-21",
+      "youtube": "2026-12-23",
+      "pinterest": "2026-12-26",
+      "threads": "2027-01-04",
+      "linkedin": "2027-01-12",
+      "google_business": "2027-02-05",
+      "actualizado": "2026-12-13T04:30:00-05:00"
+    },
+    "buffer_en_cola": 10
+  }
 }

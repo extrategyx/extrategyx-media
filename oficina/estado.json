@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T04:23:31-05:00",
+  "actualizado": "2026-12-13T04:27:54-05:00",
   "empresa": "Extrategyx",
   "meta": {
     "texto": "30 días de contenido programado por adelantado",
@@ -41,8 +41,8 @@
           "nombre": "Programador de redes",
           "rol": "Deja cada video programado en todas las redes",
           "horario": "2:22 y 4:44",
-          "estado": "trabajando",
-          "tarea": "Creando derivados: Threads, Google Business, pines y LinkedIn"
+          "estado": "listo",
+          "tarea": "Derivados programados"
         },
         {
           "id": "publicador",
@@ -124,6 +124,11 @@
     }
   ],
   "actividad": [
+    {
+      "hora": "2026-12-13T04:27:54-05:00",
+      "agente": "programador",
+      "texto": "Mapachín programó 16 Google Business, 11 Threads, 1 pin y 4 carruseles de LinkedIn sin choques de horario"
+    },
     {
       "hora": "2026-12-13T04:23:31-05:00",
       "agente": "programador",

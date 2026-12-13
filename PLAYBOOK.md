@@ -164,3 +164,9 @@ Objetivo: que se vea completo de principio a fin y den ganas de repetirlo.
 - Mejora visual vs #14: cronómetro con aguja real que se pone rojo al pasar 3 s, barra de carga sincronizada, 10 visitantes que se van UNO A UNO (caminan fuera de la pantalla y se ponen rojos) mientras sube el contador 53 %, velocímetro PageSpeed con puntaje que pasa de rojo a verde, foto que se encoge ("liviana"). El final repite el celular cargando del inicio (loop).
 - Aprendizajes técnicos: (1) mezclar audio con `apad` en la voz para que `-shortest` no corte la cola final del video (el cierre con "Comenta" duraba 0,9 s menos); (2) funciones que escalan con `ease_back` desde 0 necesitan `int(...)+1` en tamaños de fuente (si no, falla "font size 0"); (3) `linkedin/carousel.py` busca la Princesa en `/home/claude/reel/princesa/closed.png`: copiarla desde `engine/princesa/` antes de usarlo.
 - "PageSpeed Insights" se muestra solo como texto (sin logo).
+
+### 016 – ¿Por qué el menú tiene un plato carísimo? (12 dic)
+- Curiosidad · Psicología de precios (efecto ancla). **Voz Daniela** (`ajOR9IDAaubDK5qtLUqQ`) = control del A/B de voces (vs Valeria #13, Kate #14, voz diseñada Princesa #15 `ujP3SMqizlbLc4bJA3G8`). 254 créditos, 33,8 s → atempo 1.06 → **32,8 s**.
+- Fuente: Ariely, Loewenstein y Prelec (2003), QJE 118(1): 55 estudiantes MBA de Sloan (MIT); los del quintil alto de los dos últimos dígitos del seguro social ofrecieron típicamente ~3 veces más (teclado: $16 vs $56).
+- Mejora visual vs #15: dígitos tipo tablero de aeropuerto que giran y se detienen, ancla que cae con cadena y destello sobre el plato caro (el titular se dibuja encima de la cadena para que siempre se lea), dados que ruedan para "al azar", tarjetas de planes premium→estándar→básico.
+- Programado: IG y TikTok sáb 19 18:18, FB dom 20 18:18, YouTube mar 22 12:12, pin jue 24 20:20.

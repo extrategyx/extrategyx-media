@@ -73,5 +73,8 @@ La app de Lovable "El valle de Princesa" lee `oficina/estado.json` (quién traba
 2. **Distribuir**: por cada video que aún no tenga sus derivados, crea y programa (meta: 30 días o más por adelantado en cada red, sin repetir día y hora): pin (imagen 1080x1350 con `linkedin/carousel.py`, 20:20), post de Google Business (mar/vie, lo publica la tarea de 10:10 o Metricool `gmb`), post de Threads (13:13), y cada 2 videos un carrusel de LinkedIn (mar/jue 9:09, Buffer; máximo 10 en cola por el plan gratis). Lleva el control en `queue.json > derivados`.
 3. **Sugerencias**: escribe 1 sugerencia de mejora en `oficina/datos.json > sugerencias` (de: id del agente, texto, pregunta para Santiago) basada en datos reales.
 
+## Recopilación semanal horizontal (domingos 12:02, turno 4:20)
+Cada semana, una recopilación para YouTube (video normal, no Short) con 4–5 videos de un mismo tema que no se hayan usado en otra recopilación (nunca el #12). Herramienta: `engine/recopilacion/comp.py` (paneles 1920x1080 con número y título del capítulo, Princesa y extrategyx.com; intro y cierre) + `render.sh` (video vertical centrado 608x1080, audio original: 0 créditos). Portada 1280x720 propia. Programar en Metricool (youtubeData type "video", category EDUCATION, título de búsqueda, descripción con capítulos 00:00 calculados con ffprobe). Copia 720p (crf 32, < 7 MB) a Drive. Registrar en datos.json (videos con num "R01", "R02"…) y en `queue.json > recopilaciones`. Hecha: R01 psicología de precios (#1, #3, #7, #16, #17) para el dom 20 dic.
+
 ## 5. Reporte
 Al final, un mensaje corto: qué video quedó, duración, voz, cuándo sale en cada red, link de Drive y créditos de ElevenLabs usados (account_get_usage).

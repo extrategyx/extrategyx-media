@@ -967,5 +967,22 @@
       "actualizado": "2026-12-13T16:40:00-05:00"
     },
     "buffer_en_cola": 10
-  }
+  },
+  "recopilaciones": [
+    {
+      "id": "R01",
+      "tema": "5 trucos de psicología de precios",
+      "videos": [
+        "001",
+        "003",
+        "007",
+        "016",
+        "017"
+      ],
+      "file": "videos/recopilacion-01-psicologia-precios.mp4",
+      "youtube": "2026-12-20 12:02",
+      "metricool_id": 466841559,
+      "drive": "https://drive.google.com/file/d/1dMKMntvlxA2SqR9YbLVWN5MxeoGVtssq/view"
+    }
+  ]
 }

@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T04:43:21-05:00",
+  "actualizado": "2026-12-13T04:46:00-05:00",
   "empresa": "Extrategyx",
   "meta": {
     "texto": "30 días de contenido programado por adelantado",
@@ -17,24 +17,24 @@
           "nombre": "Guionista",
           "rol": "Elige tema, verifica datos y escribe el guion",
           "horario": "2:22 y 4:44",
-          "estado": "en espera",
-          "tarea": ""
+          "estado": "listo",
+          "tarea": "#018 IA para negocios (Harvard/BCG)"
         },
         {
           "id": "voz",
           "nombre": "Voz",
           "rol": "Graba la voz de Princesa (prueba A/B de voces)",
           "horario": "2:22 y 4:44",
-          "estado": "en espera",
-          "tarea": ""
+          "estado": "trabajando",
+          "tarea": "Voz Kate, 1 toma"
         },
         {
           "id": "animador",
           "nombre": "Animador",
           "rol": "Anima el video (menos de 40 s) y aplica la lista de mejoras",
           "horario": "2:22 y 4:44",
-          "estado": "en espera",
-          "tarea": ""
+          "estado": "trabajando",
+          "tarea": "Escenas del #018"
         },
         {
           "id": "programador",
@@ -124,6 +124,11 @@
     }
   ],
   "actividad": [
+    {
+      "hora": "2026-12-13T04:46:00-05:00",
+      "agente": "guionista",
+      "texto": "Turno 4:44: ventaja 7 días (<30) → #018 «¿La IA sirve para tu negocio?» (estudio Harvard/BCG). Voz: Kate."
+    },
     {
       "hora": "2026-12-13T04:43:21-05:00",
       "agente": "verificador",

@@ -276,6 +276,23 @@
         "Shorts"
       ],
       "tiktok_caption": "¿La IA sirve para tu negocio? 🤖 Sí… pero en lo que no domina, acertaron 19 puntos menos 😬 ¿Para qué usas la IA? Comenta 🐾 #inteligenciaartificial #ia #negocios #emprendimiento #marketing #colombia #parati"
+    },
+    "019": {
+      "file": "princesa-019-dulce-con-la-cuenta.mp4",
+      "ig_caption": "¿Por qué te dan un dulce con la cuenta? 🍬🐶\n\nNo es solo amabilidad 👀 En un estudio en restaurantes, un dulce subió las propinas apenas 3 %. Dos dulces: 14 %. Y lo peor: si el mesero se iba y volvía con otro dulce \"solo para ti\"… ¡21 %! Se llama reciprocidad: si recibes algo inesperado, sientes que debes devolverlo.\n\n💡 En tu negocio: regala algo pequeño, personal y por sorpresa.\n\n📌 Guárdalo para tu próxima estrategia\n📤 Envíaselo a ese amigo que tiene restaurante 🍽️\n\n👇 ¿Te ha pasado? Comenta 🐾 y Princesa te responde\n\n#reciprocidad #psicologiadelconsumidor #marketingdigital #negociosColombia #Extrategyx",
+      "ig_comment": "¿Qué analiza Princesa en el próximo? 🐶\nA) ¿Por qué Apple casi nunca baja sus precios? 🍎\nB) ¿Se puede crear una página web con IA? 💻\n¡Vota aquí abajo! 👇",
+      "yt_title": "¿Por qué en los restaurantes dan un dulce con la cuenta? (reciprocidad) #Shorts",
+      "yt_description": "¿Por qué en los restaurantes te dan un dulce con la cuenta? Por la reciprocidad: cuando recibes algo inesperado, sientes que debes devolverlo. En un experimento en restaurantes, dar un dulce con la cuenta subió la propina alrededor de 3 %; dos dulces, alrededor de 14 %; y cuando el mesero se iba y volvía con un segundo dulce, alrededor de 21 % (propina promedio de 18,95 % sin dulce frente a 22,99 %). Para tu negocio: regala algo pequeño, personal y por sorpresa.\n\nFuente: Strohmetz, D. B., Rind, B., Fisher, R. y Lynn, M. (2002). Sweetening the till: The use of candy to increase restaurant tipping. Journal of Applied Social Psychology, 32(2), 300–309.\n\n👉 Suscríbete: Princesa, CEO de Extrategyx 🐶, explica un secreto de marketing en menos de 1 minuto.\n🌐 Marketing, IA y páginas web para negocios: extrategyx.com\n\n#reciprocidad #marketing #psicologia",
+      "yt_tags": [
+        "por qué dan un dulce con la cuenta",
+        "reciprocidad marketing",
+        "dulce con la cuenta propina",
+        "psicologia del consumidor",
+        "como aumentar las propinas",
+        "principio de reciprocidad ejemplos",
+        "Shorts"
+      ],
+      "tiktok_caption": "¿Por qué te dan un dulce con la cuenta? 🍬 Con un segundo dulce \"solo para ti\" la propina subió 21 % 😳 ¿Te ha pasado? Comenta 🐾 #marketing #psicologia #reciprocidad #negocios #restaurantes #colombia #parati"
     }
   },
   "schedule": [
@@ -436,6 +453,18 @@
       "slot": "mediodia",
       "ig": null,
       "youtube": "018"
+    },
+    {
+      "date": "2026-12-22",
+      "slot": "noche",
+      "ig": "019",
+      "youtube": null
+    },
+    {
+      "date": "2026-12-25",
+      "slot": "mediodia",
+      "ig": null,
+      "youtube": "019"
     }
   ],
   "horarios": {

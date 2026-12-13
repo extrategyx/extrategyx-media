@@ -84,8 +84,8 @@
    "duracion_s": 34.7,
    "voz": "Nathalia",
    "drive": "https://drive.google.com/file/d/1biNiwUYTSTop8bQUo881QPF2WixCS99m/view",
-   "primera_publicacion": "12 dic",
-   "estado": "Publicado",
+   "primera_publicacion": "12 dic (YT/TikTok/FB) · IG jue 17",
+   "estado": "Programado",
    "vistas_ig": null
   },
   {
@@ -222,6 +222,13 @@
   }
  ],
  "bitacora": [
+  {
+   "fecha": "2026-12-12T22:35:00-05:00",
+   "quien": "publicador",
+   "hecho": "Revisión de publicaciones: todo salió en TikTok, YouTube, Facebook, Threads y Pinterest. El #4 (Netflix) NO salió en Instagram a las 12:12; se reprogramó para el jue 17 a las 12:12.",
+   "mejora": "Verificación diaria de lo publicado.",
+   "ventaja": 7
+  },
   {
    "fecha": "2026-12-12T19:30:00-05:00",
    "quien": "programador",

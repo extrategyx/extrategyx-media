@@ -742,6 +742,24 @@
         "video": "018",
         "cuando": "2026-12-27 20:20",
         "id": 466055974
+      },
+      {
+        "red": "tiktok",
+        "video": "019",
+        "cuando": "2026-12-22 18:18",
+        "id": 466732688
+      },
+      {
+        "red": "facebook",
+        "video": "019",
+        "cuando": "2026-12-23 18:18",
+        "id": 466732703
+      },
+      {
+        "red": "pinterest",
+        "video": "019",
+        "cuando": "2026-12-28 20:20",
+        "id": 466732719
       }
     ]
   },
@@ -871,6 +889,12 @@
       },
       "018": {
         "pin": "2026-12-27",
+        "threads": null,
+        "gbp": null,
+        "linkedin": null
+      },
+      "019": {
+        "pin": "2026-12-28",
         "threads": null,
         "gbp": null,
         "linkedin": null

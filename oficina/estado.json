@@ -1,9 +1,9 @@
 {
-  "actualizado": "2026-12-13T16:15:55-05:00",
+  "actualizado": "2026-12-13T16:22:31-05:00",
   "empresa": "Extrategyx",
   "meta": {
     "texto": "30 días de contenido programado por adelantado",
-    "dias_ventaja": 8,
+    "dias_ventaja": 9,
     "objetivo": 30
   },
   "departamentos": [
@@ -17,8 +17,8 @@
           "nombre": "Guionista",
           "rol": "Elige tema, verifica datos y escribe el guion",
           "horario": "2:22 y 4:44",
-          "estado": "trabajando",
-          "tarea": "#019: mentas con la cuenta (reciprocidad)"
+          "estado": "en espera",
+          "tarea": ""
         },
         {
           "id": "voz",
@@ -124,6 +124,11 @@
     }
   ],
   "actividad": [
+    {
+      "hora": "2026-12-13T16:22:31-05:00",
+      "agente": "programador",
+      "texto": "Turno 2:22 terminado: #019 «¿Por qué te dan un dulce con la cuenta?» (32,3 s, voz Princesa) programado en IG, TikTok, FB, YouTube y Pinterest. Ventaja: 9 días. Todo el equipo en espera."
+    },
     {
       "hora": "2026-12-13T16:15:55-05:00",
       "agente": "guionista",

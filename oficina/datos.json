@@ -1,11 +1,11 @@
 {
-  "actualizado": "2026-12-13T04:55:00-05:00",
+  "actualizado": "2026-12-13T16:25:00-05:00",
   "resumen": {
-    "videos_listos": 18,
-    "dias_ventaja": 8,
-    "programado_hasta": "lun 21 dic",
+    "videos_listos": 19,
+    "dias_ventaja": 9,
+    "programado_hasta": "mar 22 dic",
     "objetivo_dias": 30,
-    "creditos_elevenlabs_restantes": 22838,
+    "creditos_elevenlabs_restantes": 21722,
     "creditos_elevenlabs_mes": 40000,
     "mejor_video": {
       "num": "2",
@@ -13,11 +13,11 @@
     },
     "canales_activos": 11,
     "cobertura": {
-      "instagram": "21 dic",
-      "tiktok": "21 dic",
-      "facebook": "22 dic",
-      "youtube": "24 dic",
-      "pinterest": "27 dic",
+      "instagram": "22 dic",
+      "tiktok": "22 dic",
+      "facebook": "23 dic",
+      "youtube": "25 dic",
+      "pinterest": "28 dic",
       "threads": "4 ene",
       "linkedin": "12 ene",
       "google_business": "5 feb"
@@ -27,7 +27,7 @@
     {
       "id": "ventaja",
       "texto": "30 días de contenido programado por adelantado",
-      "actual": 8,
+      "actual": 9,
       "meta": 30,
       "unidad": "días"
     },
@@ -250,9 +250,26 @@
       "drive": "https://drive.google.com/file/d/1etVBNJSZxynBasMgODNExIgX1t18z_yY/view",
       "primera_publicacion": "21 dic",
       "estado": "Programado"
+    },
+    {
+      "num": "19",
+      "titulo": "¿Por qué te dan un dulce con la cuenta?",
+      "serie": "Curiosidad · Psicología del consumidor",
+      "duracion_s": 32.3,
+      "voz": "Princesa (diseñada)",
+      "drive": "https://drive.google.com/file/d/1Orn5d06m5o9z00z3z20CBdyK3sJNoWKY/view",
+      "primera_publicacion": "22 dic",
+      "estado": "Programado"
     }
   ],
   "bitacora": [
+    {
+      "fecha": "2026-12-13T16:25:00-05:00",
+      "quien": "programador",
+      "hecho": "Turno 2:22: video #19 «¿Por qué te dan un dulce con la cuenta?» (reciprocidad, Strohmetz et al. 2002, 32,3 s, voz diseñada Princesa, 238 créditos). IG y TikTok mar 22 18:18, FB mié 23 18:18, YouTube vie 25 12:12, pin lun 28 20:20.",
+      "mejora": "Estrena el fondo azul-violeta del bloque #19–#27; dulces envueltos que giran con brillo y caen con rebote; frasco de propinas que se llena; barras con contador 3→14→21 %; mesero que se va y vuelve; ciclo de reciprocidad con regalo y moneda.",
+      "ventaja": 9
+    },
     {
       "fecha": "2026-12-13T04:55:00-05:00",
       "quien": "programador",
@@ -386,7 +403,12 @@
     {
       "titulo": "Video #18 (lun 21 dic)",
       "responsable": "guionista",
-      "estado": "pendiente"
+      "estado": "hecha"
+    },
+    {
+      "titulo": "Video #19 (mar 22 dic)",
+      "responsable": "guionista",
+      "estado": "hecha"
     }
   ],
   "horarios": [

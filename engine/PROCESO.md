@@ -17,7 +17,7 @@ Mira `queue.json`: el siguiente número de video y los espacios marcados "pendie
 
 ## 2. Voz (ElevenLabs, ~350 créditos)
 - `creative_generate_speech`, model `eleven_v4`, `generations_count` 1, flow `nUJFFLYSpK2c2MoQpBbG`, texto que empieza con "[curiosa]".
-- A/B de voces (cambiar UNA variable por video): #13 Valeria `9oPKasc15pfAbMr7N6Gs`, #14 Kate `qWWAqFomnJ99VwQLREfT`, #15 voz diseñada para Princesa (creative_design_voice + creative_save_designed_voice; anota el id en PLAYBOOK), control Daniela `ajOR9IDAaubDK5qtLUqQ`. Después, la ganadora según el reporte semanal.
+- A/B de voces (cambiar UNA variable por video): #13 Valeria `9oPKasc15pfAbMr7N6Gs`, #14 Kate `qWWAqFomnJ99VwQLREfT`, #15 voz diseñada para Princesa `ujP3SMqizlbLc4bJA3G8` (ya creada; no volver a diseñar), control Daniela `ajOR9IDAaubDK5qtLUqQ`. Después, la ganadora según el reporte semanal.
 - Nunca repetir una llamada de generación para "reintentar".
 - `creative_get_flow_run_status` trae la URL del audio y los timestamps por palabra: descarga el audio a `engine/in/vozN.mp3` y escribe los timestamps compactos en `engine/in/wordsN.json` (lista de {"text","start","end"}).
 - Acelerar: `ffmpeg -i in/vozN.mp3 -af atempo=1.08 in/vozN_fast.wav` (1.06–1.10, hasta quedar < 40 s).

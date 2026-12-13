@@ -49,6 +49,7 @@ Los últimos 3–5 s piden una interacción concreta y repetible:
 | Prueba B pendiente | Nathalia (acento colombiano) | tTQzD8U9VSnJgfwC6HbY |
 | Prueba C pendiente | Kate 4 – Bright, Friendly | qWWAqFomnJ99VwQLREfT |
 | Prueba D pendiente | Valeria (juvenil, reels) | 9oPKasc15pfAbMr7N6Gs |
+| Prueba E (#15) | **Princesa (Extrategyx)** – voz diseñada | ujP3SMqizlbLc4bJA3G8 |
 Modelo eleven_v4, 1 sola toma (generations_count 1). Números escritos en letras. Si queda lenta, acelerar con ffmpeg `atempo` (gratis) en lugar de regenerar.
 
 ## 5. Publicación
@@ -156,3 +157,10 @@ Objetivo: que se vea completo de principio a fin y den ganas de repetirlo.
 - Fuente: Norton, Mochon y Ariely (2012), Journal of Consumer Psychology 22(3): +63 % de disposición a pagar por la caja IKEA armada por uno mismo; origami de aficionado valorado casi como el de un experto.
 - Mejora visual vs #13: piezas que vuelan y encajan con destello (el mueble se arma en pantalla, también en la portada), barras de precio con contador +63 %, tarjetas translúcidas (capa aparte: dibujar con alfa directo sobre la imagen la vuelve blanca opaca).
 - Etiqueta "EFECTO IKEA" en rojo (no amarillo/azul) para no parecerse al logo.
+
+### 015 – ¿Cuánto espera alguien a que cargue tu página web? (12 dic)
+- Serie clientes · Páginas web (servicio), tras dos curiosidades (#13, #14). **Voz diseñada para Princesa** (`ujP3SMqizlbLc4bJA3G8`, creative_design_voice eleven_ttv_v3: "femenina joven, español latino (Colombia), tierna, curiosa, ágil para reels") = 3ª prueba del A/B de voces. Se eligió la vista previa más ágil de 3 (12,9 s vs ~14 s); las otras dos se descartaron. 244 créditos de voz (+ diseño). 29,2 s sin acelerar (atempo 1.0) → **30,2 s** (el más corto hasta ahora). Guion de 87 palabras.
+- Fuentes: Google/DoubleClick (2016) "The need for mobile speed": 53 % de las visitas móviles se abandonan si la página tarda más de 3 s; Google/SOASTA Research (2017), Think with Google: de 1 s a 3 s la probabilidad de rebote sube 32 %.
+- Mejora visual vs #14: cronómetro con aguja real que se pone rojo al pasar 3 s, barra de carga sincronizada, 10 visitantes que se van UNO A UNO (caminan fuera de la pantalla y se ponen rojos) mientras sube el contador 53 %, velocímetro PageSpeed con puntaje que pasa de rojo a verde, foto que se encoge ("liviana"). El final repite el celular cargando del inicio (loop).
+- Aprendizajes técnicos: (1) mezclar audio con `apad` en la voz para que `-shortest` no corte la cola final del video (el cierre con "Comenta" duraba 0,9 s menos); (2) funciones que escalan con `ease_back` desde 0 necesitan `int(...)+1` en tamaños de fuente (si no, falla "font size 0"); (3) `linkedin/carousel.py` busca la Princesa en `/home/claude/reel/princesa/closed.png`: copiarla desde `engine/princesa/` antes de usarlo.
+- "PageSpeed Insights" se muestra solo como texto (sin logo).

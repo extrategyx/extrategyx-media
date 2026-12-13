@@ -760,6 +760,13 @@
         "video": "019",
         "cuando": "2026-12-28 20:20",
         "id": 466732719
+      },
+      {
+        "red": "youtube",
+        "video": "005",
+        "cuando": "2026-12-13 16:50",
+        "id": 466746070,
+        "nota": "recuperación"
       }
     ]
   },
@@ -786,6 +793,18 @@
       "red": "instagram",
       "video": "004",
       "como": "Windsor create_video_post 04:23 (media 18128983469063922) + comentario de votación"
+    },
+    {
+      "fecha": "2026-12-13",
+      "red": "instagram",
+      "video": "006",
+      "como": "Windsor create_video_post 16:35 (media 18003849642023127) + comentario de votación; no salió el dom 13 a las 12:12"
+    },
+    {
+      "fecha": "2026-12-13",
+      "red": "youtube",
+      "video": "005",
+      "como": "Metricool YouTube Short 16:50 (id 466746070); no salió el dom 13 a las 12:12 por Windsor"
     }
   ],
   "derivados": {

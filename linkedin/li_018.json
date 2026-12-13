@@ -1,0 +1,7 @@
+[
+ {"k":"cover","tag":"IA PARA NEGOCIOS","title":"¿La IA sirve para *tu negocio*?","sub":"Harvard y BCG lo probaron con 758 consultores."},
+ {"k":"big","title":"Dentro de lo que la IA *domina*","body":"En tareas de ideas, redacción y análisis, los consultores con IA rindieron mucho más que los que trabajaron sin ella.","stat":"+40 %","statlab":"de calidad (y 25 % más rápido)","src":"Dell'Acqua et al. (2023), HBS WP 24-013"},
+ {"k":"alert","tag":"Y LO PEOR","title":"Fuera de esa frontera, *se equivocaron más*","body":"En una tarea que la IA no domina, quienes la usaron acertaron 19 puntos porcentuales menos: le creyeron sin revisar.","src":"Dell'Acqua et al. (2023), HBS WP 24-013"},
+ {"k":"steps","title":"Úsala con criterio","steps":[["Borradores","Textos, ideas y primeras versiones: ahí la IA brilla."],["Revisa tú","Datos, cifras y decisiones importantes siempre pasan por ti."],["Prueba y mide","Empieza por una tarea repetitiva y compara el resultado."]]},
+ {"k":"cta","title":"¿Por dónde *empiezo* con la IA?","body":"En Extrategyx te ayudamos a usar la IA donde sí suma en tu marketing y tu web.","btn":"extrategyx.com","swipe":false}
+]

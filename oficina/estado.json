@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T16:32:26-05:00",
+  "actualizado": "2026-12-13T16:34:14-05:00",
   "empresa": "Extrategyx",
   "meta": {
     "texto": "30 días de contenido programado por adelantado",
@@ -41,8 +41,8 @@
           "nombre": "Programador de redes",
           "rol": "Deja cada video programado en todas las redes",
           "horario": "2:22 y 4:44",
-          "estado": "en espera",
-          "tarea": ""
+          "estado": "trabajando",
+          "tarea": "Preparando pin #10, Threads y Google Business #18/#19 y carrusel LinkedIn"
         },
         {
           "id": "publicador",
@@ -82,7 +82,7 @@
           "rol": "Recupera lo que no se publicó y distribuye infografías y posts en todas las redes",
           "horario": "4:20",
           "estado": "trabajando",
-          "tarea": "Revisando qué no salió ayer y hoy"
+          "tarea": "Distribuyendo derivados (#10, #18, #19)"
         }
       ]
     },
@@ -124,6 +124,11 @@
     }
   ],
   "actividad": [
+    {
+      "hora": "2026-12-13T16:34:14-05:00",
+      "agente": "verificador",
+      "texto": "Capitán Ojo recuperó 2 publicaciones de hoy 12:12: Instagram #006 (Reel por Windsor) y YouTube #005 (Short por Metricool 16:50)"
+    },
     {
       "hora": "2026-12-13T16:32:26-05:00",
       "agente": "verificador",

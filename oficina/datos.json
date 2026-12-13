@@ -1,11 +1,11 @@
 {
-  "actualizado": "2026-12-13T04:31:00-05:00",
+  "actualizado": "2026-12-13T04:55:00-05:00",
   "resumen": {
-    "videos_listos": 17,
-    "dias_ventaja": 7,
-    "programado_hasta": "dom 20 dic",
+    "videos_listos": 18,
+    "dias_ventaja": 8,
+    "programado_hasta": "lun 21 dic",
     "objetivo_dias": 30,
-    "creditos_elevenlabs_restantes": 23093,
+    "creditos_elevenlabs_restantes": 22838,
     "creditos_elevenlabs_mes": 40000,
     "mejor_video": {
       "num": "2",
@@ -13,11 +13,11 @@
     },
     "canales_activos": 11,
     "cobertura": {
-      "instagram": "20 dic",
-      "tiktok": "20 dic",
-      "facebook": "21 dic",
-      "youtube": "23 dic",
-      "pinterest": "26 dic",
+      "instagram": "21 dic",
+      "tiktok": "21 dic",
+      "facebook": "22 dic",
+      "youtube": "24 dic",
+      "pinterest": "27 dic",
       "threads": "4 ene",
       "linkedin": "12 ene",
       "google_business": "5 feb"
@@ -27,7 +27,7 @@
     {
       "id": "ventaja",
       "texto": "30 días de contenido programado por adelantado",
-      "actual": 7,
+      "actual": 8,
       "meta": 30,
       "unidad": "días"
     },
@@ -240,9 +240,26 @@
       "primera_publicacion": "20 dic",
       "estado": "Programado",
       "vistas_ig": null
+    },
+    {
+      "num": "18",
+      "titulo": "¿La inteligencia artificial sirve para mi negocio?",
+      "serie": "Clientes · IA",
+      "duracion_s": 35.7,
+      "voz": "Kate",
+      "drive": "https://drive.google.com/file/d/1etVBNJSZxynBasMgODNExIgX1t18z_yY/view",
+      "primera_publicacion": "21 dic",
+      "estado": "Programado"
     }
   ],
   "bitacora": [
+    {
+      "fecha": "2026-12-13T04:55:00-05:00",
+      "quien": "programador",
+      "hecho": "Turno 4:44: video #18 «¿La IA sirve para tu negocio?» (estudio Harvard/BCG, 35,7 s, voz Kate, 255 créditos). IG y TikTok lun 21 18:18, FB mar 22 18:18, YouTube jue 24 12:12, pin dom 27 20:20.",
+      "mejora": "Chip de IA con pulsos que viajan por los circuitos, oleada de 758 consultores, tarjetas con contador e ícono animado y frontera irregular que se dibuja en vivo. Etiquetas más grandes (antes se veían pequeñas).",
+      "ventaja": 8
+    },
     {
       "fecha": "2026-12-13T04:31:00-05:00",
       "quien": "verificador",

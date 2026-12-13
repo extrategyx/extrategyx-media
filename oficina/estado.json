@@ -1,9 +1,9 @@
 {
-  "actualizado": "2026-12-13T04:46:00-05:00",
+  "actualizado": "2026-12-13T04:52:12-05:00",
   "empresa": "Extrategyx",
   "meta": {
     "texto": "30 días de contenido programado por adelantado",
-    "dias_ventaja": 7,
+    "dias_ventaja": 8,
     "objetivo": 30
   },
   "departamentos": [
@@ -17,24 +17,24 @@
           "nombre": "Guionista",
           "rol": "Elige tema, verifica datos y escribe el guion",
           "horario": "2:22 y 4:44",
-          "estado": "listo",
-          "tarea": "#018 IA para negocios (Harvard/BCG)"
+          "estado": "en espera",
+          "tarea": ""
         },
         {
           "id": "voz",
           "nombre": "Voz",
           "rol": "Graba la voz de Princesa (prueba A/B de voces)",
           "horario": "2:22 y 4:44",
-          "estado": "trabajando",
-          "tarea": "Voz Kate, 1 toma"
+          "estado": "en espera",
+          "tarea": ""
         },
         {
           "id": "animador",
           "nombre": "Animador",
           "rol": "Anima el video (menos de 40 s) y aplica la lista de mejoras",
           "horario": "2:22 y 4:44",
-          "estado": "trabajando",
-          "tarea": "Escenas del #018"
+          "estado": "en espera",
+          "tarea": ""
         },
         {
           "id": "programador",
@@ -124,6 +124,11 @@
     }
   ],
   "actividad": [
+    {
+      "hora": "2026-12-13T04:52:12-05:00",
+      "agente": "programador",
+      "texto": "Turno 4:44 terminado: #018 «¿La IA sirve para tu negocio?» (35,7 s, voz Kate) programado en IG, TikTok, FB, YouTube y Pinterest. Ventaja: 8 días. Todo el equipo en espera."
+    },
     {
       "hora": "2026-12-13T04:46:00-05:00",
       "agente": "guionista",

@@ -75,6 +75,14 @@
           "horario": "dom 17:17",
           "estado": "en espera",
           "tarea": ""
+        },
+        {
+          "id": "verificador",
+          "nombre": "Capitán Ojo",
+          "rol": "Recupera lo que no se publicó y distribuye infografías y posts en todas las redes",
+          "horario": "4:20",
+          "estado": "en espera",
+          "tarea": ""
         }
       ]
     },

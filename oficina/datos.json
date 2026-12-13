@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T16:40:00-05:00",
+  "actualizado": "2026-12-13T17:05:00-05:00",
   "resumen": {
     "videos_listos": 19,
     "dias_ventaja": 9,
@@ -264,6 +264,13 @@
   ],
   "bitacora": [
     {
+      "fecha": "2026-12-13T17:05:00-05:00",
+      "quien": "verificador",
+      "hecho": "Ejecución manual 4:31 p. m.: no había nada nuevo que recuperar (IG #006 y YT #005 ya recuperados; YT #005 confirmado a las 16:50). Todos los videos hasta el #019 ya tienen pin. Quedó lista como BORRADOR la 1ª recopilación horizontal «5 trucos de psicología de precios» (#1, #3, #7, #16, #17; 3:21; 1920x1080; 0 créditos), con su portada y su descripción con capítulos. Falta la aprobación de Santiago para subirla, programarla para el dom 20 dic 12:02 y agregar la sección semanal a PROCESO.md.",
+      "mejora": "Primer formato horizontal largo (aprovecha los Shorts ya hechos para el buscador de YouTube).",
+      "ventaja": 9
+    },
+    {
       "fecha": "2026-12-13T16:40:00-05:00",
       "quien": "verificador",
       "hecho": "Turno 4:20 (tarde): recuperados Instagram #006 (Reel por Windsor + comentario de votación) y YouTube #005 (Short por Metricool 16:50); ninguno salió hoy a las 12:12. Programados: pin #010 (29 dic), Threads #018 y #019 (6 y 8 ene), Google Business #018 y #019 (9 y 12 feb) y carrusel de LinkedIn #018 (19 ene). Buffer queda 10/10.",
@@ -356,6 +363,11 @@
     }
   ],
   "tareas": [
+    {
+      "titulo": "Aprobar la recopilación «5 trucos de psicología de precios» (borrador listo) para programarla en YouTube el dom 20 dic 12:02 y volverla semanal",
+      "responsable": "Santiago",
+      "estado": "pendiente"
+    },
     {
       "titulo": "Decidir si Instagram y YouTube pasan a Metricool (Windsor falló 2 días seguidos a las 12:12)",
       "responsable": "Santiago",

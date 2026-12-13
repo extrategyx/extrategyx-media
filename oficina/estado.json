@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T16:22:31-05:00",
+  "actualizado": "2026-12-13T16:32:26-05:00",
   "empresa": "Extrategyx",
   "meta": {
     "texto": "30 días de contenido programado por adelantado",
@@ -81,8 +81,8 @@
           "nombre": "Capitán Ojo",
           "rol": "Recupera lo que no se publicó y distribuye infografías y posts en todas las redes",
           "horario": "4:20",
-          "estado": "en espera",
-          "tarea": ""
+          "estado": "trabajando",
+          "tarea": "Revisando qué no salió ayer y hoy"
         }
       ]
     },
@@ -124,6 +124,11 @@
     }
   ],
   "actividad": [
+    {
+      "hora": "2026-12-13T16:32:26-05:00",
+      "agente": "verificador",
+      "texto": "Capitán Ojo inicia el turno 4:20: revisa publicaciones del 12 y 13 dic"
+    },
     {
       "hora": "2026-12-13T16:22:31-05:00",
       "agente": "programador",

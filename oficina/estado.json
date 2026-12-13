@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T04:52:12-05:00",
+  "actualizado": "2026-12-13T16:15:55-05:00",
   "empresa": "Extrategyx",
   "meta": {
     "texto": "30 días de contenido programado por adelantado",
@@ -17,8 +17,8 @@
           "nombre": "Guionista",
           "rol": "Elige tema, verifica datos y escribe el guion",
           "horario": "2:22 y 4:44",
-          "estado": "en espera",
-          "tarea": ""
+          "estado": "trabajando",
+          "tarea": "#019: mentas con la cuenta (reciprocidad)"
         },
         {
           "id": "voz",
@@ -124,6 +124,11 @@
     }
   ],
   "actividad": [
+    {
+      "hora": "2026-12-13T16:15:55-05:00",
+      "agente": "guionista",
+      "texto": "Turno 2:22: #019 «¿Por qué te dan un dulce con la cuenta?» (Strohmetz et al. 2002). Voz: Princesa (diseñada)."
+    },
     {
       "hora": "2026-12-13T04:52:12-05:00",
       "agente": "programador",

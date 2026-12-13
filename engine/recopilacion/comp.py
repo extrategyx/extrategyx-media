@@ -33,8 +33,6 @@ def panel(n,title,tag):
     d.text((104,y+42),tag,font=f("Bold",38),fill=W)
     for i in range(5):
         c=Y if i<int(n) else (60,80,120); d.rounded_rectangle((80+i*70,960,130+i*70,976),8,fill=c)
-    princesa(im,1390,330,520)
-    d.text((1420,900),"extrategyx.com",font=f("Bold",42),fill=Y)
     return im
 def card(lines,sub,name):
     im=bg(); d=ImageDraw.Draw(im); y=260

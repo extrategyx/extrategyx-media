@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T04:21:05-05:00",
+  "actualizado": "2026-12-13T04:23:31-05:00",
   "empresa": "Extrategyx",
   "meta": {
     "texto": "30 días de contenido programado por adelantado",
@@ -41,8 +41,8 @@
           "nombre": "Programador de redes",
           "rol": "Deja cada video programado en todas las redes",
           "horario": "2:22 y 4:44",
-          "estado": "en espera",
-          "tarea": ""
+          "estado": "trabajando",
+          "tarea": "Creando derivados: Threads, Google Business, pines y LinkedIn"
         },
         {
           "id": "publicador",
@@ -81,8 +81,8 @@
           "nombre": "Capitán Ojo",
           "rol": "Recupera lo que no se publicó y distribuye infografías y posts en todas las redes",
           "horario": "4:20",
-          "estado": "trabajando",
-          "tarea": "Revisando qué no salió ayer y hoy"
+          "estado": "listo",
+          "tarea": "Recuperados: IG #004 y YouTube #003"
         }
       ]
     },
@@ -124,6 +124,16 @@
     }
   ],
   "actividad": [
+    {
+      "hora": "2026-12-13T04:23:31-05:00",
+      "agente": "programador",
+      "texto": "Mapachín empieza a convertir videos en Threads, Google Business, pines y carruseles de LinkedIn"
+    },
+    {
+      "hora": "2026-12-13T04:23:31-05:00",
+      "agente": "verificador",
+      "texto": "Capitán Ojo recuperó 2 publicaciones: Instagram #004 (no salió el sáb 12:12) y YouTube #003 (Short vía Metricool 4:40)"
+    },
     {
       "hora": "2026-12-13T04:21:05-05:00",
       "agente": "verificador",

@@ -641,11 +641,19 @@
       "fecha_tentativa": "2027-03-01"
     }
   },
-  "recuperar": [
+  "recuperar": [],
+  "recuperados": [
     {
+      "fecha": "2026-12-13",
+      "red": "youtube",
+      "video": "003",
+      "como": "Metricool YouTube Short 04:40 (id 466037630); no salió el sáb 12 a las 12:12 por Windsor. No se usó Windsor para no gastar la subida diaria del #005"
+    },
+    {
+      "fecha": "2026-12-13",
       "red": "instagram",
       "video": "004",
-      "motivo": "no salió el sáb 12 a las 12:12"
+      "como": "Windsor create_video_post 04:23 (media 18128983469063922) + comentario de votación"
     }
   ]
 }

@@ -208,6 +208,23 @@
         "Shorts"
       ],
       "tiktok_caption": "¿Por qué quieres más lo que armas tú mismo? 🛠️ Se llama efecto IKEA 👀 ¿Qué has armado tú? Comenta 🐾 #marketing #efectoikea #psicologia #emprendimiento #negocios #colombia #parati"
+    },
+    "015": {
+      "file": "princesa-015-velocidad-web.mp4",
+      "ig_caption": "¿Cuánto espera alguien a que cargue tu página web? ⏱️🐶\n\nMenos de lo que crees: 3 segundos 😬 Según Google, el 53% de las visitas desde el celular se van si tu página web tarda más de 3 segundos en cargar. Y pasar de 1 a 3 segundos sube 32% la probabilidad de que se vayan. Cada segundo cuesta clientes 💸\n\n⚡ En tu negocio: mide tu página web gratis en PageSpeed Insights y comprime las fotos.\n\n📌 Guárdalo para revisar tu web hoy\n📤 Envíaselo a quien tiene una página lenta 😅\n\n👇 ¿Cuántos segundos tarda la tuya? Comenta 🐾 y Princesa te responde\n\n#paginaweb #marketingdigital #emprendimiento #negociosColombia #Extrategyx",
+      "ig_comment": "¿Qué analiza Princesa en el próximo? 🐶\nA) ¿Por qué el plato más caro va primero en el menú? 🍽️\nB) ¿Por qué Apple casi nunca baja sus precios? 🍏\n¡Vota aquí abajo! 👇",
+      "yt_title": "¿Por qué mi página web carga lento? Cuánto espera un cliente #Shorts",
+      "yt_description": "¿Cuánto espera alguien a que cargue tu página web? Unos 3 segundos: según Google, el 53% de las visitas desde el celular se abandonan si la página tarda más de 3 segundos en cargar, y cuando el tiempo de carga pasa de 1 a 3 segundos, la probabilidad de rebote sube 32%. Si tu página web carga lento, pierdes clientes. Para tu negocio: mide la velocidad gratis en PageSpeed Insights (pagespeed.web.dev) y comprime las fotos.\n\nFuentes: Google/DoubleClick (2016), \"The need for mobile speed\"; Google/SOASTA Research (2017), Think with Google, \"Find out how you stack up to new industry benchmarks for mobile page speed\".\n\n👉 Suscríbete: Princesa, CEO de Extrategyx 🐶, explica un secreto de marketing en menos de 1 minuto.\n🌐 Páginas web rápidas para negocios: extrategyx.com\n\n#paginaweb #velocidadweb #marketingdigital",
+      "yt_tags": [
+        "por que mi pagina web carga lento",
+        "velocidad de pagina web",
+        "cuanto tarda en cargar una pagina web",
+        "pagespeed insights",
+        "como hacer mi pagina web mas rapida",
+        "pagina web para negocio",
+        "Shorts"
+      ],
+      "tiktok_caption": "¿Cuánto espera alguien a que cargue tu página web? ⏱️ Menos de 3 segundos 😬 ¿Cuántos segundos tarda la tuya? Comenta 🐾 #paginaweb #marketingdigital #emprendimiento #negocios #colombia #velocidadweb #parati"
     }
   },
   "schedule": [
@@ -320,6 +337,18 @@
       "slot": "mediodia",
       "ig": null,
       "youtube": "014"
+    },
+    {
+      "date": "2026-12-18",
+      "slot": "noche",
+      "ig": "015",
+      "youtube": null
+    },
+    {
+      "date": "2026-12-21",
+      "slot": "mediodia",
+      "ig": null,
+      "youtube": "015"
     }
   ],
   "horarios": {

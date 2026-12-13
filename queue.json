@@ -242,6 +242,23 @@
         "Shorts"
       ],
       "tiktok_caption": "¿Por qué el menú tiene un plato carísimo que casi nadie pide? ⚓ Es un ancla 👀 ¿Qué plato carísimo has visto? Comenta 🐾 #marketing #efectoancla #precios #emprendimiento #negocios #colombia #parati"
+    },
+    "017": {
+      "file": "princesa-017-mermeladas.mp4",
+      "ig_caption": "¿Más opciones venden más? 🍓🐶\n\nPues NO 👀 Un supermercado puso una mesa con 24 mermeladas y otra con solo 6. La de 24 atrajo más gente… pero solo el 3 % compró. Con 6, compró el 30 %: ¡10 veces más! 😳 Y lo peor: con tantas opciones, el cerebro se cansa y prefiere no decidir. Se llama paradoja de la elección.\n\n💡 En tu negocio: muestra 3 opciones claras, no 20.\n\n📌 Guárdalo para cuando armes tu menú o tus planes\n📤 Envíaselo a ese amigo que se demora una hora eligiendo 😂\n\n👇 ¿Cuántas opciones tiene tu menú? Comenta 🐾 y Princesa te responde\n\n#marketing #paradojadelaeleccion #ventas #negociosColombia #Extrategyx",
+      "ig_comment": "¿Qué analiza Princesa en el próximo? 🐶\nA) ¿Se puede crear una página web con IA? 💻\nB) ¿Por qué Apple casi nunca baja sus precios? 🍎\n¡Vota aquí abajo! 👇",
+      "yt_title": "¿Más opciones venden más? El experimento de las mermeladas #Shorts",
+      "yt_description": "¿Más opciones venden más? No siempre: en el famoso experimento de las mermeladas, una mesa con 24 sabores atrajo más gente (60 % se detuvo vs 40 %), pero solo el 3 % compró; con 6 sabores compró el 30 %. Demasiadas opciones cansan y la gente prefiere no decidir (paradoja de la elección o sobrecarga de opciones). Para tu negocio: muestra 3 opciones claras, no 20. Nota: estudios posteriores encontraron que el efecto depende del contexto (Scheibehenne y otros, 2010).\n\nFuente: Iyengar, S. S. y Lepper, M. R. (2000). When choice is demotivating: Can one desire too much of a good thing? Journal of Personality and Social Psychology, 79(6), 995–1006.\n\n👉 Suscríbete: Princesa, CEO de Extrategyx 🐶, explica un secreto de marketing en menos de 1 minuto.\n🌐 Marketing y páginas web para negocios: extrategyx.com\n\n#paradojadelaeleccion #marketing #ventas",
+      "yt_tags": [
+        "paradoja de la eleccion",
+        "mas opciones venden mas",
+        "experimento de las mermeladas",
+        "sobrecarga de opciones",
+        "psicologia del consumidor",
+        "cuantas opciones poner en un menu",
+        "Shorts"
+      ],
+      "tiktok_caption": "¿Más opciones venden más? 🍓 Con 24 mermeladas compró el 3 %; con 6, el 30 % 😳 ¿Cuántas opciones tiene tu menú? Comenta 🐾 #marketing #ventas #psicologia #emprendimiento #negocios #colombia #parati"
     }
   },
   "schedule": [
@@ -378,6 +395,18 @@
       "slot": "mediodia",
       "ig": null,
       "youtube": "016"
+    },
+    {
+      "date": "2026-12-20",
+      "slot": "noche",
+      "ig": "017",
+      "youtube": null
+    },
+    {
+      "date": "2026-12-23",
+      "slot": "mediodia",
+      "ig": null,
+      "youtube": "017"
     }
   ],
   "horarios": {

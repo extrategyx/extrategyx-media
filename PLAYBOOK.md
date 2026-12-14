@@ -214,7 +214,16 @@ Objetivo: que se vea completo de principio a fin y den ganas de repetirlo.
 - Aprendizajes: (1) los objetos del gancho deben verse en el frame 0 (usar `max(0.75, pop(...))`, no `pop` desde 0); (2) la fuente no tiene "★": dibujar estrellas con polígono; (3) escenas con estantería de ancho completo van en `V.MAIN` (si no, la Princesa de la esquina tapa las cajas); (4) `drop_y` de `video19.py` devuelve una tupla (y, aplastamiento); (5) no repetir en el texto de pantalla la misma frase que el subtítulo del cierre.
 - Programado: IG y TikTok vie 25 18:18, FB sáb 26 18:18, YouTube lun 28 12:12, pin vie 1 ene 20:20.
 
+### 023 – ¿Por qué la tienda de barrio no se muere, si el D1 es más barato? (14 dic)
+- Curiosidad · Marcas por dentro (Colombia), continuación directa del #22 (D1). **Voz Sofía** (`b2htR0pMe28pYwCY9gnP`, Medellín, cálida) = variable A/B de este video (prueba del 30 % del pool). 252 créditos, 31,0 s → atempo 1.06 → **30,2 s**. Guion de 90 palabras. Cierre con pregunta personal: "¿Cómo se llama tu tienda favorita?".
+- Fuentes: NielsenIQ citado por La República (31 ago 2026): las tiendas de barrio concentran el 37 % de las ventas de consumo masivo en Colombia (453.750 tiendas; el 92 % de los colombianos las visita). NielsenIQ citado por Forbes Colombia (25 ago 2026): descuento duro = 20,4 % del retail ("casi el doble"). Servipunto citado por Portafolio (12 feb 2026): ticket promedio en tiendas de $10.160 en 2025.
+- Mejora visual vs #22: **calle de barrio con parallax de 3 capas** (cerros lentos, casas con tejas y materas a velocidad media, postes y rayas de la calle rápidos; `street()` en `video23.py`) que da profundidad de cámara en el gancho y en el cierre (loop). Cuadrícula de 100 monedas que se llena hasta 37 con contador, barras 37 vs 20, mapa con ruta punteada corta (verde) vs larga (roja), ondas de "cercanía" alrededor de la tienda, chat de domicilio y moto con líneas de velocidad. Se mantiene el whip pan del #22.
+- Aprendizajes: (1) la pregunta del gancho dura 3,9 s (más que el ideal de 1,5 s): en el siguiente, pregunta de ≤ 8 palabras; (2) cuadrículas y barras de ancho completo van en `V.MAIN` o a la izquierda de x≈720; (3) en `FIRST`, si una palabra se repite seguida ("no vende… vende"), usar la siguiente palabra única del chunk.
+- Programado: IG y TikTok sáb 26 18:18, FB dom 27 18:18, YouTube mar 29 12:12, pin sáb 2 ene 20:20.
+
 ## Resultados A/B
 | Fecha | Video | Variable | Valor | Retención 3 s | Vistas 48 h | Comentarios | Conclusión |
 |---|---|---|---|---|---|---|---|
 | 12 dic | #4 | Voz | Nathalia | — | 3.642 (total sem.) | 58 YT | Mejor video de la semana 1: volver a probar Nathalia |
+| 14 dic | #22 | Voz | Nathalia (pool colombiano; regla 70/30: voz ganadora) | — | — | — | Pendiente: medir vs #4 y #23 en el reporte del dom 20 dic |
+| 14 dic | #23 | Voz | Sofía (pool colombiano; prueba 30 %) | — | — | — | Pendiente. Ojo: pregunta de gancho más larga (3,9 s) |

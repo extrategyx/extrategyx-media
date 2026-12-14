@@ -1,9 +1,9 @@
 {
-  "actualizado": "2026-12-14T13:35:00-05:00",
+  "actualizado": "2026-12-14T13:42:00-05:00",
   "empresa": "Extrategyx",
   "meta": {
     "texto": "30 días de contenido programado por adelantado",
-    "dias_ventaja": 11,
+    "dias_ventaja": 12,
     "objetivo": 30
   },
   "departamentos": [
@@ -124,6 +124,11 @@
     }
   ],
   "actividad": [
+    {
+      "hora": "2026-12-14T13:42:00-05:00",
+      "agente": "programador",
+      "texto": "Video #23 «¿Por qué la tienda de barrio no se muere?» (30,2 s, voz Sofía) programado: IG/TikTok sáb 26, FB dom 27, YouTube mar 29, pin sáb 2 ene. Ventaja: 12 días"
+    },
     {
       "hora": "2026-12-14T13:35:00-05:00",
       "agente": "programador",
@@ -268,11 +273,6 @@
       "hora": "2026-12-12T19:25:00-05:00",
       "agente": "programador",
       "texto": "#16 «¿Por qué el menú tiene un plato carísimo?» listo (32,8 s, voz Daniela). IG/TikTok sáb 19, FB dom 20, YouTube mar 22, pin jue 24. Ventaja: 7 días."
-    },
-    {
-      "hora": "2026-12-12T19:15:00-05:00",
-      "agente": "animador",
-      "texto": "Video #16 listo: efecto ancla, dígitos tipo tablero y ancla que cae"
     }
   ]
 }

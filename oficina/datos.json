@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-14T13:35:00-05:00",
+ "actualizado": "2026-12-14T13:42:00-05:00",
  "resumen": {
-  "videos_listos": 22,
-  "dias_ventaja": 11,
-  "programado_hasta": "vie 25 dic",
+  "videos_listos": 23,
+  "dias_ventaja": 12,
+  "programado_hasta": "sáb 26 dic",
   "objetivo_dias": 30,
-  "creditos_elevenlabs_restantes": 18978,
+  "creditos_elevenlabs_restantes": 18726,
   "creditos_elevenlabs_mes": 40000,
   "mejor_video": {
    "num": "2",
@@ -13,11 +13,11 @@
   },
   "canales_activos": 11,
   "cobertura": {
-   "instagram": "25 dic",
-   "tiktok": "25 dic",
-   "facebook": "26 dic",
-   "youtube": "28 dic",
-   "pinterest": "1 ene",
+   "instagram": "26 dic",
+   "tiktok": "26 dic",
+   "facebook": "27 dic",
+   "youtube": "29 dic",
+   "pinterest": "2 ene",
    "threads": "11 ene",
    "linkedin": "19 ene",
    "google_business": "16 feb"
@@ -27,7 +27,7 @@
   {
    "id": "ventaja",
    "texto": "30 días de contenido programado por adelantado",
-   "actual": 11,
+   "actual": 12,
    "meta": 30,
    "unidad": "días"
   },
@@ -301,9 +301,26 @@
    "drive": "https://drive.google.com/file/d/1cBG9Z7FT4jku82gR0AEGDkmMpvGBTY1v/view",
    "primera_publicacion": "25 dic",
    "estado": "Programado"
+  },
+  {
+   "num": "23",
+   "titulo": "¿Por qué la tienda de barrio no se muere?",
+   "serie": "Curiosidad",
+   "duracion_s": 30.2,
+   "voz": "Sofía",
+   "drive": "https://drive.google.com/file/d/185_xJ5Bn2WC71hZZmD55e1Q_o1Mt0VYS/view",
+   "primera_publicacion": "26 dic",
+   "estado": "Programado"
   }
  ],
  "bitacora": [
+  {
+   "fecha": "2026-12-14T13:42:00-05:00",
+   "quien": "programador",
+   "hecho": "Ejecución manual: video #23 «¿Por qué la tienda de barrio no se muere, si el D1 es más barato?» (30,2 s, voz Sofía = prueba A/B, 252 créditos, 1 sola toma). Programado: IG y TikTok sáb 26 18:18, FB dom 27 18:18, YouTube mar 29 12:12, pin sáb 2 ene 20:20.",
+   "mejora": "Calle de barrio con parallax de 3 capas (profundidad de cámara), cuadrícula de 100 monedas que se llena hasta 37, barras 37 vs 20, ruta punteada en el mapa, ondas de cercanía y chat de domicilio con moto.",
+   "ventaja": 12
+  },
   {
    "fecha": "2026-12-14T13:35:00-05:00",
    "quien": "programador",

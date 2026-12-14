@@ -992,6 +992,24 @@
         "video": "022",
         "cuando": "2027-01-01 20:20",
         "id": 468211438
+      },
+      {
+        "red": "tiktok",
+        "video": "023",
+        "cuando": "2026-12-26 18:18",
+        "id": 468221456
+      },
+      {
+        "red": "facebook",
+        "video": "023",
+        "cuando": "2026-12-27 18:18",
+        "id": 468221485
+      },
+      {
+        "red": "pinterest",
+        "video": "023",
+        "cuando": "2027-01-02 20:20",
+        "id": 468221509
       }
     ]
   },
@@ -1160,18 +1178,24 @@
         "threads": null,
         "gbp": null,
         "linkedin": null
+      },
+      "023": {
+        "pin": "2027-01-02",
+        "threads": null,
+        "gbp": null,
+        "linkedin": null
       }
     },
     "cobertura": {
-      "instagram": "2026-12-25",
-      "tiktok": "2026-12-25",
-      "facebook": "2026-12-26",
-      "youtube": "2026-12-28",
-      "pinterest": "2027-01-01",
+      "instagram": "2026-12-26",
+      "tiktok": "2026-12-26",
+      "facebook": "2026-12-27",
+      "youtube": "2026-12-29",
+      "pinterest": "2027-01-02",
       "threads": "2027-01-11",
       "linkedin": "2027-01-19",
       "google_business": "2027-02-16",
-      "actualizado": "2026-12-14T13:35:00-05:00"
+      "actualizado": "2026-12-14T13:42:00-05:00"
     },
     "buffer_en_cola": 10
   },

@@ -1,9 +1,9 @@
 {
-  "actualizado": "2026-12-14T04:46:01-05:00",
+  "actualizado": "2026-12-14T04:52:00-05:00",
   "empresa": "Extrategyx",
   "meta": {
     "texto": "30 días de contenido programado por adelantado",
-    "dias_ventaja": 9,
+    "dias_ventaja": 10,
     "objetivo": 30
   },
   "departamentos": [
@@ -17,16 +17,16 @@
           "nombre": "Guionista",
           "rol": "Elige tema, verifica datos y escribe el guion",
           "horario": "2:22 y 4:44",
-          "estado": "listo",
-          "tarea": "Guion #21 listo"
+          "estado": "en espera",
+          "tarea": ""
         },
         {
           "id": "voz",
           "nombre": "Voz",
           "rol": "Graba la voz de Princesa (prueba A/B de voces)",
           "horario": "2:22 y 4:44",
-          "estado": "trabajando",
-          "tarea": "Voz #21 (Valeria, ronda 3)"
+          "estado": "en espera",
+          "tarea": ""
         },
         {
           "id": "animador",
@@ -124,6 +124,11 @@
     }
   ],
   "actividad": [
+    {
+      "hora": "2026-12-14T04:52:00-05:00",
+      "agente": "programador",
+      "texto": "Mapachín programó el #21 (IG/TikTok jue 24, FB vie 25, YouTube dom 27, pin jue 31). Ventaja: 10 días"
+    },
     {
       "hora": "2026-12-14T04:46:01-05:00",
       "agente": "guionista",
@@ -268,11 +273,6 @@
       "hora": "2026-12-12T19:07:00-05:00",
       "agente": "voz",
       "texto": "Grabó la voz del #16 con Daniela (control A/B, 254 créditos)"
-    },
-    {
-      "hora": "2026-12-12T19:05:00-05:00",
-      "agente": "guionista",
-      "texto": "Guion #16 (efecto ancla) con fuente: Ariely, Loewenstein y Prelec 2003"
     }
   ]
 }

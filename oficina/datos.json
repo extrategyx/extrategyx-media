@@ -1,11 +1,11 @@
 {
-  "actualizado": "2026-12-14T04:30:00-05:00",
+  "actualizado": "2026-12-14T04:55:00-05:00",
   "resumen": {
-    "videos_listos": 20,
-    "dias_ventaja": 9,
-    "programado_hasta": "mié 23 dic",
+    "videos_listos": 21,
+    "dias_ventaja": 10,
+    "programado_hasta": "jue 24 dic",
     "objetivo_dias": 30,
-    "creditos_elevenlabs_restantes": 20530,
+    "creditos_elevenlabs_restantes": 20276,
     "creditos_elevenlabs_mes": 40000,
     "mejor_video": {
       "num": "2",
@@ -13,11 +13,11 @@
     },
     "canales_activos": 11,
     "cobertura": {
-      "instagram": "23 dic",
-      "tiktok": "23 dic",
-      "facebook": "24 dic",
-      "youtube": "26 dic",
-      "pinterest": "30 dic",
+      "instagram": "24 dic",
+      "tiktok": "24 dic",
+      "facebook": "25 dic",
+      "youtube": "27 dic",
+      "pinterest": "31 dic",
       "threads": "11 ene",
       "linkedin": "19 ene",
       "google_business": "16 feb"
@@ -27,7 +27,7 @@
     {
       "id": "ventaja",
       "texto": "30 días de contenido programado por adelantado",
-      "actual": 9,
+      "actual": 10,
       "meta": 30,
       "unidad": "días"
     },
@@ -281,9 +281,26 @@
       "drive": "https://drive.google.com/file/d/1PVqE8seU3PLw0EBfZ8q5jHwZyJzFNekG/view",
       "primera_publicacion": "23 dic",
       "estado": "Programado"
+    },
+    {
+      "num": "21",
+      "titulo": "¿Se puede crear una página web con IA?",
+      "serie": "Clientes",
+      "duracion_s": 32.7,
+      "voz": "Valeria",
+      "drive": "https://drive.google.com/file/d/1YlHF-j2v9x5BN05oLdrgEh3CYgFRmylL/view",
+      "primera_publicacion": "24 dic",
+      "estado": "Programado"
     }
   ],
   "bitacora": [
+    {
+      "fecha": "2026-12-14T04:55:00-05:00",
+      "quien": "programador",
+      "hecho": "Turno 4:44: ventaja de 9 días (<30) → video #21 «¿Se puede crear una página web con IA?» (servicio, 32,7 s, voz Valeria = inicio de la 3ª ronda del A/B, 254 créditos). Programado: IG y TikTok jue 24 18:18, FB vie 25 18:18, YouTube dom 27 12:12, pin jue 31 20:20.",
+      "mejora": "Primer push-in de cámara con destellos tipo flash, página que se arma bloque a bloque guiada por una chispa de IA, esqueleto de carga con brillo que se vuelve profesional.",
+      "ventaja": 10
+    },
     {
       "fecha": "2026-12-14T04:30:00-05:00",
       "quien": "verificador",

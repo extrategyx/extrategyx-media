@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-14T04:22:07-05:00",
+  "actualizado": "2026-12-14T04:46:01-05:00",
   "empresa": "Extrategyx",
   "meta": {
     "texto": "30 días de contenido programado por adelantado",
@@ -17,16 +17,16 @@
           "nombre": "Guionista",
           "rol": "Elige tema, verifica datos y escribe el guion",
           "horario": "2:22 y 4:44",
-          "estado": "en espera",
-          "tarea": ""
+          "estado": "listo",
+          "tarea": "Guion #21 listo"
         },
         {
           "id": "voz",
           "nombre": "Voz",
           "rol": "Graba la voz de Princesa (prueba A/B de voces)",
           "horario": "2:22 y 4:44",
-          "estado": "en espera",
-          "tarea": ""
+          "estado": "trabajando",
+          "tarea": "Voz #21 (Valeria, ronda 3)"
         },
         {
           "id": "animador",
@@ -124,6 +124,11 @@
     }
   ],
   "actividad": [
+    {
+      "hora": "2026-12-14T04:46:01-05:00",
+      "agente": "guionista",
+      "texto": "Guionista: turno 4:44, ventaja 9 días → #21 «¿Se puede crear una página web con IA?» (Lindgaard 2006, Stanford 2002)"
+    },
     {
       "hora": "2026-12-14T04:22:07-05:00",
       "agente": "verificador",
@@ -268,11 +273,6 @@
       "hora": "2026-12-12T19:05:00-05:00",
       "agente": "guionista",
       "texto": "Guion #16 (efecto ancla) con fuente: Ariely, Loewenstein y Prelec 2003"
-    },
-    {
-      "hora": "2026-12-12T19:10:00-05:00",
-      "agente": "programador",
-      "texto": "#15 «¿Cuánto espera alguien a que cargue tu web?» listo (30 s, voz diseñada de Princesa). IG/TikTok vie 18, FB sáb 19, YouTube lun 21, pin mié 23. Ventaja: 6 días."
     }
   ]
 }

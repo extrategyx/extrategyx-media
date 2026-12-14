@@ -86,5 +86,8 @@ Cada semana, una recopilación para YouTube (video normal, no Short) con 4–5 v
 - **SEO de YouTube (obligatorio):** título con la palabra clave principal al inicio (≤ 90 caracteres), las 2 primeras líneas de la descripción con la palabra clave y variantes, capítulos 00:00, párrafo para quién sirve (tienda, restaurante, emprendedor), CTA a suscribirse y a extrategyx.com, 3 hashtags, 15–18 tags (palabra clave, variantes, preguntas que la gente busca, nombres de los conceptos, marca), categoría EDUCATION, madeForKids false, portada propia 1280x720.
 - **Hora:** 11:11 por ahora; después el reporte semanal elige la mejor hora según las estadísticas de YouTube.
 
+## Análisis profundo (reporte semanal, domingos 17:17)
+Lo que se mide se mejora. Por cada video publicado: vistas, alcance, % de retención a los 3 s y promedio visto (curva de retención: en qué segundo se va la gente y qué había en pantalla ahí), me gusta, comentarios, guardados, compartidos, visitas al perfil, clics al link/web y seguidores ganados, por red (Instagram con Windsor `instagram`, YouTube Analytics con Windsor `youtube`, TikTok/Facebook/Threads/Pinterest con Metricool, Google Business con Windsor `google_my_business`). Cruzar con las variables A/B (voz, gancho, duración, cierre, portada, tema) y escribir en `PLAYBOOK > Resultados A/B` qué ganó. Lo ganador se vuelve regla del siguiente video; lo que pierde se deja. Top 3 temas que más gustan → más temas parecidos en el Banco de temas.
+
 ## 5. Reporte
 Al final, un mensaje corto: qué video quedó, duración, voz, cuándo sale en cada red, link de Drive y créditos de ElevenLabs usados (account_get_usage).

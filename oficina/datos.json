@@ -1,700 +1,713 @@
 {
- "actualizado": "2026-12-14T02:40:00-05:00",
- "resumen": {
-  "videos_listos": 20,
-  "dias_ventaja": 9,
-  "programado_hasta": "mié 23 dic",
-  "objetivo_dias": 30,
-  "creditos_elevenlabs_restantes": 20530,
-  "creditos_elevenlabs_mes": 40000,
-  "mejor_video": {
-   "num": "2",
-   "vistas": 1317
-  },
-  "canales_activos": 11,
-  "cobertura": {
-   "instagram": "23 dic",
-   "tiktok": "23 dic",
-   "facebook": "24 dic",
-   "youtube": "26 dic",
-   "pinterest": "30 dic",
-   "threads": "8 ene",
-   "linkedin": "19 ene",
-   "google_business": "12 feb"
-  }
- },
- "objetivos": [
-  {
-   "id": "ventaja",
-   "texto": "30 días de contenido programado por adelantado",
-   "actual": 9,
-   "meta": 30,
-   "unidad": "días"
-  },
-  {
-   "id": "viral",
-   "texto": "Un video con 1.000.000 de vistas",
-   "actual": 1317,
-   "meta": 1000000,
-   "unidad": "vistas"
-  },
-  {
-   "id": "clientes",
-   "texto": "Clientes ganados desde el CRM",
-   "actual": 1,
-   "meta": 10,
-   "unidad": "clientes"
-  },
-  {
-   "id": "resenas",
-   "texto": "Reseñas en Google",
-   "actual": 60,
-   "meta": 100,
-   "unidad": "reseñas"
-  }
- ],
- "videos": [
-  {
-   "num": "1",
-   "titulo": "¿Por qué todo cuesta $9.900 y no $10.000?",
-   "serie": "Curiosidad",
-   "duracion_s": 54.0,
-   "voz": "Daniela",
-   "drive": "https://drive.google.com/file/d/17LwbBGpK9NlmS-vcOK2BcZxYQYpZRiik/view",
-   "primera_publicacion": "10 dic",
-   "estado": "Publicado",
-   "vistas_ig": 173
-  },
-  {
-   "num": "2",
-   "titulo": "¿Por qué el súper pone la leche al fondo?",
-   "serie": "Curiosidad",
-   "duracion_s": 39.6,
-   "voz": "Daniela",
-   "drive": "https://drive.google.com/file/d/1sAfxGxFX4QtLvJKoNzsonTF78En6yAK9/view",
-   "primera_publicacion": "11 dic",
-   "estado": "Publicado",
-   "vistas_ig": 1317
-  },
-  {
-   "num": "3",
-   "titulo": "¿Por qué existe el café mediano?",
-   "serie": "Curiosidad",
-   "duracion_s": 36.9,
-   "voz": "Daniela",
-   "drive": "https://drive.google.com/file/d/1ot9jfnM1qA86L013dO1y1Ky5ch7IGJn4/view",
-   "primera_publicacion": "11 dic",
-   "estado": "Publicado",
-   "vistas_ig": 1310
-  },
-  {
-   "num": "4",
-   "titulo": "¿Por qué Netflix me muestra una portada diferente?",
-   "serie": "Curiosidad",
-   "duracion_s": 34.7,
-   "voz": "Nathalia",
-   "drive": "https://drive.google.com/file/d/1biNiwUYTSTop8bQUo881QPF2WixCS99m/view",
-   "primera_publicacion": "12 dic (YT/TikTok/FB) · IG se recupera dom 13 4:20",
-   "estado": "Programado",
-   "vistas_ig": null
-  },
-  {
-   "num": "5",
-   "titulo": "¿Por qué \"quedan solo 2\" te hace comprar?",
-   "serie": "Curiosidad",
-   "duracion_s": 39.6,
-   "voz": "Daniela",
-   "drive": "https://drive.google.com/file/d/1-fQV9gj2xVOu5QnWes8gdDNrc2t_LEij/view",
-   "primera_publicacion": "12 dic",
-   "estado": "Publicado",
-   "vistas_ig": null
-  },
-  {
-   "num": "6",
-   "titulo": "¿Juan Valdez existe o es un personaje inventado?",
-   "serie": "Curiosidad",
-   "duracion_s": 38.2,
-   "voz": "Daniela",
-   "drive": "https://drive.google.com/file/d/1yk-C5rxgS_hYdlhcRI0ew4kyDXuiRH9Q/view",
-   "primera_publicacion": "13 dic",
-   "estado": "Programado",
-   "vistas_ig": null
-  },
-  {
-   "num": "7",
-   "titulo": "¿Por qué el menú no tiene el signo $?",
-   "serie": "Curiosidad",
-   "duracion_s": 35.9,
-   "voz": "Daniela",
-   "drive": "https://drive.google.com/file/d/1qrb3W-mij21J8P6AQVlrYmUCKUeHDn0_/view",
-   "primera_publicacion": "13 dic",
-   "estado": "Programado",
-   "vistas_ig": null
-  },
-  {
-   "num": "8",
-   "titulo": "¿Por qué las tiendas huelen tan rico?",
-   "serie": "Curiosidad",
-   "duracion_s": 41.3,
-   "voz": "Daniela",
-   "drive": "https://drive.google.com/file/d/1fN7xfe6IO_haEC_wE0Sha0UAOjbAR09N/view",
-   "primera_publicacion": "14 dic",
-   "estado": "Programado",
-   "vistas_ig": null
-  },
-  {
-   "num": "9",
-   "titulo": "¿Por qué mi página web no aparece en Google?",
-   "serie": "Servicio",
-   "duracion_s": 42.2,
-   "voz": "Daniela",
-   "drive": "https://drive.google.com/file/d/1ez0TfaNHNbuRsEtQBnr3eUXVhUkoGgw0/view",
-   "primera_publicacion": "14 dic",
-   "estado": "Programado",
-   "vistas_ig": null
-  },
-  {
-   "num": "10",
-   "titulo": "¿Por qué en el supermercado ponen música lenta?",
-   "serie": "Curiosidad",
-   "duracion_s": 43.4,
-   "voz": "Daniela",
-   "drive": "https://drive.google.com/file/d/1LJ4ag84b69hYJtAAVHHhsQdaap923TO_/view",
-   "primera_publicacion": "15 dic",
-   "estado": "Programado",
-   "vistas_ig": null
-  },
-  {
-   "num": "11",
-   "titulo": "¿Página web o landing page?",
-   "serie": "Servicio",
-   "duracion_s": 44.1,
-   "voz": "Daniela",
-   "drive": "https://drive.google.com/file/d/1iakDZ6JLk9tFEjF0SDHg43T3xaa3qf9k/view",
-   "primera_publicacion": "15 dic",
-   "estado": "Programado",
-   "vistas_ig": null
-  },
-  {
-   "num": "12",
-   "titulo": "¿Con qué IA se hacen videos como este?",
-   "serie": "Servicio",
-   "duracion_s": 44.3,
-   "voz": "Daniela",
-   "drive": "https://drive.google.com/file/d/1DQsDhGHZ3Wf3AZsx0VjQzlY5_BfPCn2m/view",
-   "primera_publicacion": "reservado",
-   "estado": "Reservado",
-   "vistas_ig": null
-  },
-  {
-   "num": "13",
-   "titulo": "¿Por qué las papas de paquete suenan tan crujientes?",
-   "serie": "Curiosidad",
-   "duracion_s": 31.7,
-   "voz": "Valeria",
-   "drive": "https://drive.google.com/file/d/1482H39XTIVbD5tCyWP7ZH-rPry3BLv56/view",
-   "primera_publicacion": "16 dic",
-   "estado": "Programado",
-   "vistas_ig": null
-  },
-  {
-   "num": "14",
-   "titulo": "¿Qué es el efecto IKEA?",
-   "serie": "Curiosidad",
-   "duracion_s": 31.0,
-   "voz": "Kate",
-   "drive": "https://drive.google.com/file/d/1qt9-Ebp8cFCO6X7-e7Ndr8wSvBsOHqjZ/view",
-   "primera_publicacion": "17 dic",
-   "estado": "Programado",
-   "vistas_ig": null
-  },
-  {
-   "num": "15",
-   "titulo": "¿Cuánto espera alguien a que cargue tu página web?",
-   "serie": "Servicio",
-   "duracion_s": 30.2,
-   "voz": "Princesa (voz propia)",
-   "drive": "https://drive.google.com/file/d/1RuIPxI3IPx01ZVyq5OzoZiWvsdZmhB_3/view",
-   "primera_publicacion": "18 dic",
-   "estado": "Programado",
-   "vistas_ig": null
-  },
-  {
-   "num": "16",
-   "titulo": "¿Por qué el plato más caro va primero en el menú?",
-   "serie": "Curiosidad",
-   "duracion_s": 32.8,
-   "voz": "Daniela",
-   "drive": "https://drive.google.com/file/d/1PwSS4EYUtUB7_9tATYsYOAeuJfnBuC5I/view",
-   "primera_publicacion": "19 dic",
-   "estado": "Programado",
-   "vistas_ig": null
-  },
-  {
-   "num": "17",
-   "titulo": "¿Más opciones venden más? (mermeladas)",
-   "serie": "Curiosidad",
-   "duracion_s": 31.2,
-   "voz": "Valeria",
-   "drive": "https://drive.google.com/file/d/1iWmfkbplImDkcimqG6jnk_Mtwx7IP9If/view",
-   "primera_publicacion": "20 dic",
-   "estado": "Programado",
-   "vistas_ig": null
-  },
-  {
-   "num": "18",
-   "titulo": "¿La inteligencia artificial sirve para mi negocio?",
-   "serie": "Clientes · IA",
-   "duracion_s": 35.7,
-   "voz": "Kate",
-   "drive": "https://drive.google.com/file/d/1etVBNJSZxynBasMgODNExIgX1t18z_yY/view",
-   "primera_publicacion": "21 dic",
-   "estado": "Programado"
-  },
-  {
-   "num": "19",
-   "titulo": "¿Por qué te dan un dulce con la cuenta?",
-   "serie": "Curiosidad · Psicología del consumidor",
-   "duracion_s": 32.3,
-   "voz": "Princesa (diseñada)",
-   "drive": "https://drive.google.com/file/d/1Orn5d06m5o9z00z3z20CBdyK3sJNoWKY/view",
-   "primera_publicacion": "22 dic",
-   "estado": "Programado"
-  },
-  {
-   "num": "R01",
-   "titulo": "5 trucos de psicología de precios que usan las grandes marcas (horizontal)",
-   "serie": "Recopilación YouTube",
-   "duracion_s": 201.2,
-   "voz": "audio original",
-   "drive": "https://drive.google.com/file/d/1S70SSP6ch6qmMPVubZAZb9zqMcCZSrLG/view",
-   "primera_publicacion": "dom 20 dic 11:11 (YouTube)",
-   "estado": "Programado",
-   "vistas_ig": null
-  },
-  {
-   "num": "20",
-   "titulo": "¿Por qué gastas más cuando pagas con tarjeta?",
-   "serie": "Curiosidad",
-   "duracion_s": 33.5,
-   "voz": "Daniela",
-   "drive": "https://drive.google.com/file/d/1PVqE8seU3PLw0EBfZ8q5jHwZyJzFNekG/view",
-   "primera_publicacion": "23 dic",
-   "estado": "Programado"
-  }
- ],
- "bitacora": [
-  {
-   "fecha": "2026-12-14T02:40:00-05:00",
-   "quien": "animador",
-   "hecho": "Video #20 «¿Por qué gastas más cuando pagas con tarjeta?» (33,5 s, voz Daniela = control del A/B ronda 2, 240 créditos). IG y TikTok mié 23 18:18, FB jue 24 18:18, YouTube sáb 26 12:12, pin mié 30 20:20.",
-   "mejora": "Primera sacudida de cámara (martillo de subasta), tarjeta con brillo holográfico, datáfono con recibo que crece, dolorímetro efectivo vs tarjeta, QR que se dibuja y celular que lo escanea.",
-   "ventaja": 9
-  },
-  {
-   "fecha": "2026-12-13T18:22:00-05:00",
-   "quien": "animador",
-   "hecho": "Recopilación R01 v2: el panel derecho ahora es un minijuego animado: Princesa corre entre hoyos cazando topos con cartel «CLIENTE», con contador de clientes atrapados.",
-   "mejora": "Idea de Santiago: la parte derecha entretiene mientras se ve el video. 0 créditos.",
-   "ventaja": 9
-  },
-  {
-   "fecha": "2026-12-13T18:15:00-05:00",
-   "quien": "animador",
-   "hecho": "Primera recopilación horizontal para YouTube: «5 trucos de psicología de precios» (#1, #3, #7, #16, #17), 3:21, 1920x1080, con capítulos y portada propia. Programada para el dom 20 dic 12:02.",
-   "mejora": "Primer video largo del canal: suma horas de reproducción y aparece en búsquedas. 0 créditos de voz.",
-   "ventaja": 9
-  },
-  {
-   "fecha": "2026-12-13T17:05:00-05:00",
-   "quien": "verificador",
-   "hecho": "Ejecución manual 4:31 p. m.: no había nada nuevo que recuperar (IG #006 y YT #005 ya recuperados; YT #005 confirmado a las 16:50). Todos los videos hasta el #019 ya tienen pin. Quedó lista como BORRADOR la 1ª recopilación horizontal «5 trucos de psicología de precios» (#1, #3, #7, #16, #17; 3:21; 1920x1080; 0 créditos), con su portada y su descripción con capítulos. Falta la aprobación de Santiago para subirla, programarla para el dom 20 dic 12:02 y agregar la sección semanal a PROCESO.md.",
-   "mejora": "Primer formato horizontal largo (aprovecha los Shorts ya hechos para el buscador de YouTube).",
-   "ventaja": 9
-  },
-  {
-   "fecha": "2026-12-13T16:40:00-05:00",
-   "quien": "verificador",
-   "hecho": "Turno 4:20 (tarde): recuperados Instagram #006 (Reel por Windsor + comentario de votación) y YouTube #005 (Short por Metricool 16:50); ninguno salió hoy a las 12:12. Programados: pin #010 (29 dic), Threads #018 y #019 (6 y 8 ene), Google Business #018 y #019 (9 y 12 feb) y carrusel de LinkedIn #018 (19 ene). Buffer queda 10/10.",
-   "mejora": "Carrusel de LinkedIn #018 con la frontera irregular de la IA (5 láminas); todos los videos hasta el #019 ya tienen pin, Threads y Google Business.",
-   "ventaja": 9
-  },
-  {
-   "fecha": "2026-12-13T16:25:00-05:00",
-   "quien": "programador",
-   "hecho": "Turno 2:22: video #19 «¿Por qué te dan un dulce con la cuenta?» (reciprocidad, Strohmetz et al. 2002, 32,3 s, voz diseñada Princesa, 238 créditos). IG y TikTok mar 22 18:18, FB mié 23 18:18, YouTube vie 25 12:12, pin lun 28 20:20.",
-   "mejora": "Estrena el fondo azul-violeta del bloque #19–#27; dulces envueltos que giran con brillo y caen con rebote; frasco de propinas que se llena; barras con contador 3→14→21 %; mesero que se va y vuelve; ciclo de reciprocidad con regalo y moneda.",
-   "ventaja": 9
-  },
-  {
-   "fecha": "2026-12-13T04:55:00-05:00",
-   "quien": "programador",
-   "hecho": "Turno 4:44: video #18 «¿La IA sirve para tu negocio?» (estudio Harvard/BCG, 35,7 s, voz Kate, 255 créditos). IG y TikTok lun 21 18:18, FB mar 22 18:18, YouTube jue 24 12:12, pin dom 27 20:20.",
-   "mejora": "Chip de IA con pulsos que viajan por los circuitos, oleada de 758 consultores, tarjetas con contador e ícono animado y frontera irregular que se dibuja en vivo. Etiquetas más grandes (antes se veían pequeñas).",
-   "ventaja": 8
-  },
-  {
-   "fecha": "2026-12-13T04:31:00-05:00",
-   "quien": "verificador",
-   "hecho": "Turno 4:20: recuperados Instagram #004 (no salió el sáb 12:12) y YouTube #003 (Short vía Metricool). Programados 16 posts de Google Business (mar/vie hasta 5 feb), 11 de Threads (hasta 4 ene), pin #011 (26 dic) y 4 carruseles de LinkedIn (semanales hasta 12 ene).",
-   "mejora": "Google Business, Threads y LinkedIn ya pasan los 21 días; Google Business supera los 30 (hasta 5 feb).",
-   "ventaja": 7
-  },
-  {
-   "fecha": "2026-12-13T02:32:00-05:00",
-   "quien": "programador",
-   "hecho": "Video #17 «¿Más opciones venden más?» (31,2 s, voz Valeria) programado en IG, TikTok, Facebook, YouTube y Pinterest.",
-   "mejora": "Frascos que caen con rebote y se aplastan, multitud que llega y se va, cerebro mareado con batería que se descarga.",
-   "ventaja": 7
-  },
-  {
-   "fecha": "2026-12-12T22:45:00-05:00",
-   "quien": "verificador",
-   "hecho": "Nace el turno de recuperación y distribución (4:20): sube lo que no se publicó y convierte cada video en infografías y posts para todas las redes.",
-   "mejora": "Meta: mínimo 30 días programados en todos los canales.",
-   "ventaja": 7
-  },
-  {
-   "fecha": "2026-12-12T22:35:00-05:00",
-   "quien": "publicador",
-   "hecho": "Revisión de publicaciones: todo salió en TikTok, YouTube, Facebook, Threads y Pinterest. El #4 (Netflix) NO salió en Instagram a las 12:12; se recupera el dom 13 a las 4:20 (regla nueva: lo que falle se sube en el siguiente turno de recuperación).",
-   "mejora": "Verificación diaria de lo publicado.",
-   "ventaja": 7
-  },
-  {
-   "fecha": "2026-12-12T19:30:00-05:00",
-   "quien": "programador",
-   "hecho": "Video #16 «¿Por qué el plato más caro va primero en el menú?» (32,8 s, voz Daniela) programado en todas las redes.",
-   "mejora": "Dígitos tipo tablero de aeropuerto, ancla que cae sobre el plato caro.",
-   "ventaja": 7
-  },
-  {
-   "fecha": "2026-12-12T19:15:00-05:00",
-   "quien": "voz",
-   "hecho": "Video #15 «¿Cuánto espera alguien a que cargue tu página web?» (30,2 s) con la voz propia de Princesa, creada hoy.",
-   "mejora": "Cronómetro que se pone rojo, visitantes que se van, velocímetro de rojo a verde. El más corto hasta ahora.",
-   "ventaja": 6
-  },
-  {
-   "fecha": "2026-12-12T19:10:00-05:00",
-   "quien": "analista",
-   "hecho": "Dos sesiones produjeron el #15 a la vez; una descartó su versión sin publicar nada duplicado.",
-   "mejora": "Regla nueva: nunca lanzar dos turnos sobre el mismo video.",
-   "ventaja": 6
-  },
-  {
-   "fecha": "2026-12-12T19:00:00-05:00",
-   "quien": "animador",
-   "hecho": "Video #14 «¿Qué es el efecto IKEA?» (31,0 s, voz Kate) programado.",
-   "mejora": "El mueble se arma en pantalla con piezas que vuelan y encajan.",
-   "ventaja": 5
-  },
-  {
-   "fecha": "2026-12-12T18:50:00-05:00",
-   "quien": "guionista",
-   "hecho": "Video #13 «¿Por qué las papas de paquete suenan tan crujientes?» (31,7 s, voz Valeria) programado.",
-   "mejora": "CRUNCH tipo cómic, ecualizador que reacciona a la voz, final en loop.",
-   "ventaja": 4
-  },
-  {
-   "fecha": "2026-12-12T17:15:00-05:00",
-   "quien": "analista",
-   "hecho": "Producción automática activa (turnos 2:22 y 4:44), Bitácora, skill princesa-videos y #12 reservado.",
-   "mejora": "Checklist de mejora continua de 10 puntos.",
-   "ventaja": 4
-  }
- ],
- "tareas": [
-  {
-   "titulo": "Aprobar la recopilación «5 trucos de psicología de precios» (borrador listo) para programarla en YouTube el dom 20 dic 12:02 y volverla semanal",
-   "responsable": "Santiago",
-   "estado": "pendiente"
-  },
-  {
-   "titulo": "Decidir si Instagram y YouTube pasan a Metricool (Windsor falló 2 días seguidos a las 12:12)",
-   "responsable": "Santiago",
-   "estado": "pendiente"
-  },
-  {
-   "titulo": "Pinterest solo llega al 29 dic (1 pin por video): decidir si se hace un 2º pin por video para llegar a 30 días",
-   "responsable": "Santiago",
-   "estado": "pendiente"
-  },
-  {
-   "titulo": "Revisar los 4 carruseles de LinkedIn (salen desde el mar 22 dic) en la carpeta linkedin/ del repo",
-   "responsable": "Santiago",
-   "estado": "pendiente"
-  },
-  {
-   "titulo": "Revisar videos #13 a #16 en Drive y dar feedback",
-   "responsable": "Santiago",
-   "estado": "pendiente"
-  },
-  {
-   "titulo": "Escuchar la voz propia de Princesa (video #15) y decir si gusta",
-   "responsable": "Santiago",
-   "estado": "pendiente"
-  },
-  {
-   "titulo": "Perfil en GoodFirms (goodfirms.co → Get Listed)",
-   "responsable": "Santiago",
-   "estado": "pendiente"
-  },
-  {
-   "titulo": "Prompts de Lovable: videos en el blog y página /links",
-   "responsable": "Santiago",
-   "estado": "pendiente"
-  },
-  {
-   "titulo": "Cambiar 'Más de 50 reseñas' por 'Más de 60' en la web",
-   "responsable": "Santiago",
-   "estado": "pendiente"
-  },
-  {
-   "titulo": "Lun 15: sacar TikTok de Buffer y conectar la página de LinkedIn",
-   "responsable": "Santiago",
-   "estado": "pendiente"
-  },
-  {
-   "titulo": "Video #17 (dom 20 dic)",
-   "responsable": "guionista",
-   "estado": "hecha"
-  },
-  {
-   "titulo": "3 posts de Threads y 1 carrusel de LinkedIn semana del 21 dic",
-   "responsable": "programador",
-   "estado": "pendiente"
-  },
-  {
-   "titulo": "Reporte semanal",
-   "responsable": "analista",
-   "estado": "programado",
-   "cuando": "dom 13 dic 17:17"
-  },
-  {
-   "titulo": "Video #18 (lun 21 dic)",
-   "responsable": "guionista",
-   "estado": "hecha"
-  },
-  {
-   "titulo": "Video #19 (mar 22 dic)",
-   "responsable": "guionista",
-   "estado": "hecha"
-  }
- ],
- "horarios": [
-  {
-   "hora": "02:22",
-   "agente": "guionista",
-   "texto": "Produce 1 video nuevo"
-  },
-  {
-   "hora": "04:44",
-   "agente": "animador",
-   "texto": "Video extra si falta ventaja"
-  },
-  {
-   "hora": "09:09",
-   "agente": "programador",
-   "texto": "LinkedIn (mar/jue)"
-  },
-  {
-   "hora": "10:10",
-   "agente": "local",
-   "texto": "Google Business (mar/vie)"
-  },
-  {
-   "hora": "12:12",
-   "agente": "publicador",
-   "texto": "Publica YouTube"
-  },
-  {
-   "hora": "13:13",
-   "agente": "programador",
-   "texto": "Threads"
-  },
-  {
-   "hora": "17:17",
-   "agente": "analista",
-   "texto": "Reporte semanal (domingo)"
-  },
-  {
-   "hora": "18:18",
-   "agente": "publicador",
-   "texto": "Publica Instagram, TikTok y Facebook"
-  },
-  {
-   "hora": "19:19",
-   "agente": "comunidad",
-   "texto": "Princesa responde comentarios"
-  },
-  {
-   "hora": "20:20",
-   "agente": "programador",
-   "texto": "Pinterest"
-  }
- ],
- "crm": {
-  "actualizado": "2026-12-12",
-  "leads_total": 1113,
-  "leads_por_estado": {
-   "nuevos": 935,
-   "contactados": 115,
-   "calificados": 31,
-   "clientes": 1,
-   "perdidos": 31
-  },
-  "tareas_ventas": {
-   "abiertas": 10,
-   "completadas": 84
-  },
-  "negocios_mapeados": 856,
-  "blog": {
-   "temas_en_cola": 12,
-   "articulos_publicados": 2
-  }
- },
- "cambios": [
-  {
-   "fecha": "2026-12-13",
-   "texto": "Nuevo formato: recopilación horizontal semanal en YouTube (domingos 11:11) con minijuego a la derecha que cambia cada semana"
-  },
-  {
-   "fecha": "2026-12-13",
-   "texto": "Derivados: Google Business por Metricool (mar/vie 10:10), Threads lun/mié/vie desde el 21 dic y 1 carrusel de LinkedIn por semana (ideas de Santiago); control en queue.json > derivados"
-  },
-  {
-   "fecha": "2026-12-12",
-   "texto": "Regla nueva: si algo no se publica, se sube en el turno de recuperación de las 4:20"
-  },
-  {
-   "fecha": "2026-12-12",
-   "texto": "Nace el centro de operaciones: El valle de Princesa"
-  },
-  {
-   "fecha": "2026-12-12",
-   "texto": "Voz propia de Princesa creada en ElevenLabs (prueba A/B con Valeria, Kate y Daniela)"
-  },
-  {
-   "fecha": "2026-12-12",
-   "texto": "Ritmo nuevo: 1 video por día por red desde el 17 dic; meta 30 días de ventaja"
-  },
-  {
-   "fecha": "2026-12-12",
-   "texto": "Video #12 (IA) reservado para cuando la comunidad crezca"
-  },
-  {
-   "fecha": "2026-12-12",
-   "texto": "Producción automática cada madrugada + skill princesa-videos"
-  },
-  {
-   "fecha": "2026-12-12",
-   "texto": "Pestañas Estadísticas y Bitácora en Sheets"
-  },
-  {
-   "fecha": "2026-12-11",
-   "texto": "Facebook, Threads y Pinterest conectados en Metricool"
-  },
-  {
-   "fecha": "2026-12-10",
-   "texto": "Primer video de Princesa publicado"
-  }
- ],
- "enlaces": {
-  "drive_videos": "https://drive.google.com/drive/folders/1UO3O8KRO1i2X2nOoL08x5F0ueypBTPZH",
-  "sheets": "https://docs.google.com/spreadsheets/d/1eKs8FdewpStJ4mac1z7ob3sGt-jcHxD_zFpCn3jROoA/edit",
-  "metricool": "https://app.metricool.com/?blogId=8759457",
-  "crm": "https://extrategyx.com",
-  "playbook": "https://github.com/extrategyx/extrategyx-media/blob/main/PLAYBOOK.md"
- },
- "equipo": {
-  "guionista": {
-   "apodo": "Don Plumas",
-   "animal": "búho",
-   "frase": "Si no tiene fuente, no va al guion."
-  },
-  "voz": {
-   "apodo": "Lorenza",
-   "animal": "lora",
-   "frase": "Hoy probé una voz nueva, ¿la escuchaste?"
-  },
-  "animador": {
-   "apodo": "Pulpi Pixel",
-   "animal": "pulpo",
-   "frase": "Ocho brazos, cero escenas aburridas."
-  },
-  "programador": {
-   "apodo": "Mapachín",
-   "animal": "mapache",
-   "frase": "Todo programado, nada se me escapa."
-  },
-  "publicador": {
-   "apodo": "Zumba",
-   "animal": "colibrí",
-   "frase": "12:12 y 18:18, puntual como siempre."
-  },
-  "comunidad": {
-   "apodo": "Orejitas",
-   "animal": "conejo",
-   "frase": "Cada patita en los comentarios cuenta."
-  },
-  "local": {
-   "apodo": "Doña Tortu",
-   "animal": "tortuga",
-   "frase": "Lento pero en el mapa de Google."
-  },
-  "analista": {
-   "apodo": "Zorro Datos",
-   "animal": "zorro",
-   "frase": "Los números no mienten, Santi."
-  },
-  "blog": {
-   "apodo": "Castorcito",
-   "animal": "castor",
-   "frase": "Un artículo más para la represa."
-  },
-  "verificador": {
-   "apodo": "Capitán Ojo",
-   "animal": "lechuza",
-   "frase": "Si algo no salió, lo subo a las 4:20."
-  }
- },
- "sugerencias": [
-  {
-   "de": "verificador",
-   "fecha": "2026-12-13",
-   "texto": "Dos días seguidos (sáb 12 y dom 13) fallaron a las 12:12 Instagram y YouTube por Windsor, mientras Metricool y Buffer publicaron el 100 % de lo programado. Propongo programar también Instagram y YouTube en Metricool con anticipación (como TikTok y Facebook) y dejar Windsor solo como respaldo.",
-   "pregunta": "¿Pasamos Instagram y YouTube de las 12:12 a Metricool?"
-  },
-  {
-   "de": "verificador",
-   "texto": "El sáb 12 a las 12:12 fallaron a la vez Instagram (#004) y YouTube (#003) por Windsor; el resto de redes salió bien por Metricool y Buffer. Propongo que la tarea de 12:12 revise 10 minutos después y, si no salió, publique de inmediato por Metricool en vez de esperar al turno de 4:20.",
-   "fecha": "2026-12-13",
-   "pregunta": "¿Activamos esa verificación automática a los 10 minutos?"
-  },
-  {
-   "de": "analista",
-   "texto": "Los videos de menos de 40 s tienen 7 veces más vistas. Propongo apuntar a 30 s en todos.",
-   "fecha": "2026-12-12",
-   "pregunta": "¿Aprobamos 30 s como meta?"
-  },
-  {
-   "de": "comunidad",
-   "texto": "Casi nadie comenta todavía. Propongo cerrar con preguntas de una sola palabra.",
-   "fecha": "2026-12-12",
-   "pregunta": "¿Lo probamos en los próximos 3 videos?"
-  },
-  {
-   "de": "voz",
-   "texto": "Ya tenemos 4 voces en prueba (Daniela, Valeria, Kate y la voz propia de Princesa). Escucha el #15 y dime si te gusta.",
-   "fecha": "2026-12-12",
-   "pregunta": "¿Te gusta la voz propia de Princesa?"
-  },
-  {
-   "de": "programador",
-   "texto": "Con 16 videos podemos sacar 16 pines, 16 posts de Google Business y 16 hilos de Threads más: eso llena un mes en esas redes.",
-   "fecha": "2026-12-12",
-   "pregunta": "¿Arranco con eso esta madrugada?"
-  }
- ]
+  "actualizado": "2026-12-14T04:30:00-05:00",
+  "resumen": {
+    "videos_listos": 20,
+    "dias_ventaja": 9,
+    "programado_hasta": "mié 23 dic",
+    "objetivo_dias": 30,
+    "creditos_elevenlabs_restantes": 20530,
+    "creditos_elevenlabs_mes": 40000,
+    "mejor_video": {
+      "num": "2",
+      "vistas": 1317
+    },
+    "canales_activos": 11,
+    "cobertura": {
+      "instagram": "23 dic",
+      "tiktok": "23 dic",
+      "facebook": "24 dic",
+      "youtube": "26 dic",
+      "pinterest": "30 dic",
+      "threads": "11 ene",
+      "linkedin": "19 ene",
+      "google_business": "16 feb"
+    }
+  },
+  "objetivos": [
+    {
+      "id": "ventaja",
+      "texto": "30 días de contenido programado por adelantado",
+      "actual": 9,
+      "meta": 30,
+      "unidad": "días"
+    },
+    {
+      "id": "viral",
+      "texto": "Un video con 1.000.000 de vistas",
+      "actual": 1317,
+      "meta": 1000000,
+      "unidad": "vistas"
+    },
+    {
+      "id": "clientes",
+      "texto": "Clientes ganados desde el CRM",
+      "actual": 1,
+      "meta": 10,
+      "unidad": "clientes"
+    },
+    {
+      "id": "resenas",
+      "texto": "Reseñas en Google",
+      "actual": 60,
+      "meta": 100,
+      "unidad": "reseñas"
+    }
+  ],
+  "videos": [
+    {
+      "num": "1",
+      "titulo": "¿Por qué todo cuesta $9.900 y no $10.000?",
+      "serie": "Curiosidad",
+      "duracion_s": 54.0,
+      "voz": "Daniela",
+      "drive": "https://drive.google.com/file/d/17LwbBGpK9NlmS-vcOK2BcZxYQYpZRiik/view",
+      "primera_publicacion": "10 dic",
+      "estado": "Publicado",
+      "vistas_ig": 173
+    },
+    {
+      "num": "2",
+      "titulo": "¿Por qué el súper pone la leche al fondo?",
+      "serie": "Curiosidad",
+      "duracion_s": 39.6,
+      "voz": "Daniela",
+      "drive": "https://drive.google.com/file/d/1sAfxGxFX4QtLvJKoNzsonTF78En6yAK9/view",
+      "primera_publicacion": "11 dic",
+      "estado": "Publicado",
+      "vistas_ig": 1317
+    },
+    {
+      "num": "3",
+      "titulo": "¿Por qué existe el café mediano?",
+      "serie": "Curiosidad",
+      "duracion_s": 36.9,
+      "voz": "Daniela",
+      "drive": "https://drive.google.com/file/d/1ot9jfnM1qA86L013dO1y1Ky5ch7IGJn4/view",
+      "primera_publicacion": "11 dic",
+      "estado": "Publicado",
+      "vistas_ig": 1310
+    },
+    {
+      "num": "4",
+      "titulo": "¿Por qué Netflix me muestra una portada diferente?",
+      "serie": "Curiosidad",
+      "duracion_s": 34.7,
+      "voz": "Nathalia",
+      "drive": "https://drive.google.com/file/d/1biNiwUYTSTop8bQUo881QPF2WixCS99m/view",
+      "primera_publicacion": "12 dic (YT/TikTok/FB) · IG se recupera dom 13 4:20",
+      "estado": "Programado",
+      "vistas_ig": null
+    },
+    {
+      "num": "5",
+      "titulo": "¿Por qué \"quedan solo 2\" te hace comprar?",
+      "serie": "Curiosidad",
+      "duracion_s": 39.6,
+      "voz": "Daniela",
+      "drive": "https://drive.google.com/file/d/1-fQV9gj2xVOu5QnWes8gdDNrc2t_LEij/view",
+      "primera_publicacion": "12 dic",
+      "estado": "Publicado",
+      "vistas_ig": null
+    },
+    {
+      "num": "6",
+      "titulo": "¿Juan Valdez existe o es un personaje inventado?",
+      "serie": "Curiosidad",
+      "duracion_s": 38.2,
+      "voz": "Daniela",
+      "drive": "https://drive.google.com/file/d/1yk-C5rxgS_hYdlhcRI0ew4kyDXuiRH9Q/view",
+      "primera_publicacion": "13 dic",
+      "estado": "Programado",
+      "vistas_ig": null
+    },
+    {
+      "num": "7",
+      "titulo": "¿Por qué el menú no tiene el signo $?",
+      "serie": "Curiosidad",
+      "duracion_s": 35.9,
+      "voz": "Daniela",
+      "drive": "https://drive.google.com/file/d/1qrb3W-mij21J8P6AQVlrYmUCKUeHDn0_/view",
+      "primera_publicacion": "13 dic",
+      "estado": "Programado",
+      "vistas_ig": null
+    },
+    {
+      "num": "8",
+      "titulo": "¿Por qué las tiendas huelen tan rico?",
+      "serie": "Curiosidad",
+      "duracion_s": 41.3,
+      "voz": "Daniela",
+      "drive": "https://drive.google.com/file/d/1fN7xfe6IO_haEC_wE0Sha0UAOjbAR09N/view",
+      "primera_publicacion": "14 dic",
+      "estado": "Programado",
+      "vistas_ig": null
+    },
+    {
+      "num": "9",
+      "titulo": "¿Por qué mi página web no aparece en Google?",
+      "serie": "Servicio",
+      "duracion_s": 42.2,
+      "voz": "Daniela",
+      "drive": "https://drive.google.com/file/d/1ez0TfaNHNbuRsEtQBnr3eUXVhUkoGgw0/view",
+      "primera_publicacion": "14 dic",
+      "estado": "Programado",
+      "vistas_ig": null
+    },
+    {
+      "num": "10",
+      "titulo": "¿Por qué en el supermercado ponen música lenta?",
+      "serie": "Curiosidad",
+      "duracion_s": 43.4,
+      "voz": "Daniela",
+      "drive": "https://drive.google.com/file/d/1LJ4ag84b69hYJtAAVHHhsQdaap923TO_/view",
+      "primera_publicacion": "15 dic",
+      "estado": "Programado",
+      "vistas_ig": null
+    },
+    {
+      "num": "11",
+      "titulo": "¿Página web o landing page?",
+      "serie": "Servicio",
+      "duracion_s": 44.1,
+      "voz": "Daniela",
+      "drive": "https://drive.google.com/file/d/1iakDZ6JLk9tFEjF0SDHg43T3xaa3qf9k/view",
+      "primera_publicacion": "15 dic",
+      "estado": "Programado",
+      "vistas_ig": null
+    },
+    {
+      "num": "12",
+      "titulo": "¿Con qué IA se hacen videos como este?",
+      "serie": "Servicio",
+      "duracion_s": 44.3,
+      "voz": "Daniela",
+      "drive": "https://drive.google.com/file/d/1DQsDhGHZ3Wf3AZsx0VjQzlY5_BfPCn2m/view",
+      "primera_publicacion": "reservado",
+      "estado": "Reservado",
+      "vistas_ig": null
+    },
+    {
+      "num": "13",
+      "titulo": "¿Por qué las papas de paquete suenan tan crujientes?",
+      "serie": "Curiosidad",
+      "duracion_s": 31.7,
+      "voz": "Valeria",
+      "drive": "https://drive.google.com/file/d/1482H39XTIVbD5tCyWP7ZH-rPry3BLv56/view",
+      "primera_publicacion": "16 dic",
+      "estado": "Programado",
+      "vistas_ig": null
+    },
+    {
+      "num": "14",
+      "titulo": "¿Qué es el efecto IKEA?",
+      "serie": "Curiosidad",
+      "duracion_s": 31.0,
+      "voz": "Kate",
+      "drive": "https://drive.google.com/file/d/1qt9-Ebp8cFCO6X7-e7Ndr8wSvBsOHqjZ/view",
+      "primera_publicacion": "17 dic",
+      "estado": "Programado",
+      "vistas_ig": null
+    },
+    {
+      "num": "15",
+      "titulo": "¿Cuánto espera alguien a que cargue tu página web?",
+      "serie": "Servicio",
+      "duracion_s": 30.2,
+      "voz": "Princesa (voz propia)",
+      "drive": "https://drive.google.com/file/d/1RuIPxI3IPx01ZVyq5OzoZiWvsdZmhB_3/view",
+      "primera_publicacion": "18 dic",
+      "estado": "Programado",
+      "vistas_ig": null
+    },
+    {
+      "num": "16",
+      "titulo": "¿Por qué el plato más caro va primero en el menú?",
+      "serie": "Curiosidad",
+      "duracion_s": 32.8,
+      "voz": "Daniela",
+      "drive": "https://drive.google.com/file/d/1PwSS4EYUtUB7_9tATYsYOAeuJfnBuC5I/view",
+      "primera_publicacion": "19 dic",
+      "estado": "Programado",
+      "vistas_ig": null
+    },
+    {
+      "num": "17",
+      "titulo": "¿Más opciones venden más? (mermeladas)",
+      "serie": "Curiosidad",
+      "duracion_s": 31.2,
+      "voz": "Valeria",
+      "drive": "https://drive.google.com/file/d/1iWmfkbplImDkcimqG6jnk_Mtwx7IP9If/view",
+      "primera_publicacion": "20 dic",
+      "estado": "Programado",
+      "vistas_ig": null
+    },
+    {
+      "num": "18",
+      "titulo": "¿La inteligencia artificial sirve para mi negocio?",
+      "serie": "Clientes · IA",
+      "duracion_s": 35.7,
+      "voz": "Kate",
+      "drive": "https://drive.google.com/file/d/1etVBNJSZxynBasMgODNExIgX1t18z_yY/view",
+      "primera_publicacion": "21 dic",
+      "estado": "Programado"
+    },
+    {
+      "num": "19",
+      "titulo": "¿Por qué te dan un dulce con la cuenta?",
+      "serie": "Curiosidad · Psicología del consumidor",
+      "duracion_s": 32.3,
+      "voz": "Princesa (diseñada)",
+      "drive": "https://drive.google.com/file/d/1Orn5d06m5o9z00z3z20CBdyK3sJNoWKY/view",
+      "primera_publicacion": "22 dic",
+      "estado": "Programado"
+    },
+    {
+      "num": "R01",
+      "titulo": "5 trucos de psicología de precios que usan las grandes marcas (horizontal)",
+      "serie": "Recopilación YouTube",
+      "duracion_s": 201.2,
+      "voz": "audio original",
+      "drive": "https://drive.google.com/file/d/1S70SSP6ch6qmMPVubZAZb9zqMcCZSrLG/view",
+      "primera_publicacion": "dom 20 dic 11:11 (YouTube)",
+      "estado": "Programado",
+      "vistas_ig": null
+    },
+    {
+      "num": "20",
+      "titulo": "¿Por qué gastas más cuando pagas con tarjeta?",
+      "serie": "Curiosidad",
+      "duracion_s": 33.5,
+      "voz": "Daniela",
+      "drive": "https://drive.google.com/file/d/1PVqE8seU3PLw0EBfZ8q5jHwZyJzFNekG/view",
+      "primera_publicacion": "23 dic",
+      "estado": "Programado"
+    }
+  ],
+  "bitacora": [
+    {
+      "fecha": "2026-12-14T04:30:00-05:00",
+      "quien": "verificador",
+      "hecho": "Ronda 4:20: revisadas las publicaciones del 13 y 14 dic en Instagram, YouTube, TikTok, Facebook, Threads, Pinterest, LinkedIn y Google Business. Todo lo del 13 salió (IG #006 y #007, YouTube #005 y #006, TikTok #005 y #006, FB #003 y #004, Threads y pin); recuperar vacío. Derivados del #020: Threads lun 11 ene 13:13 y Google Business mar 16 feb 10:10 (Metricool). LinkedIn del #020 espera al #021 (Buffer lleno, 10/10).",
+      "mejora": "Threads pasa de 8 a 11 ene y Google Business de 12 a 16 feb.",
+      "ventaja": 9
+    },
+    {
+      "fecha": "2026-12-14T02:40:00-05:00",
+      "quien": "animador",
+      "hecho": "Video #20 «¿Por qué gastas más cuando pagas con tarjeta?» (33,5 s, voz Daniela = control del A/B ronda 2, 240 créditos). IG y TikTok mié 23 18:18, FB jue 24 18:18, YouTube sáb 26 12:12, pin mié 30 20:20.",
+      "mejora": "Primera sacudida de cámara (martillo de subasta), tarjeta con brillo holográfico, datáfono con recibo que crece, dolorímetro efectivo vs tarjeta, QR que se dibuja y celular que lo escanea.",
+      "ventaja": 9
+    },
+    {
+      "fecha": "2026-12-13T18:22:00-05:00",
+      "quien": "animador",
+      "hecho": "Recopilación R01 v2: el panel derecho ahora es un minijuego animado: Princesa corre entre hoyos cazando topos con cartel «CLIENTE», con contador de clientes atrapados.",
+      "mejora": "Idea de Santiago: la parte derecha entretiene mientras se ve el video. 0 créditos.",
+      "ventaja": 9
+    },
+    {
+      "fecha": "2026-12-13T18:15:00-05:00",
+      "quien": "animador",
+      "hecho": "Primera recopilación horizontal para YouTube: «5 trucos de psicología de precios» (#1, #3, #7, #16, #17), 3:21, 1920x1080, con capítulos y portada propia. Programada para el dom 20 dic 12:02.",
+      "mejora": "Primer video largo del canal: suma horas de reproducción y aparece en búsquedas. 0 créditos de voz.",
+      "ventaja": 9
+    },
+    {
+      "fecha": "2026-12-13T17:05:00-05:00",
+      "quien": "verificador",
+      "hecho": "Ejecución manual 4:31 p. m.: no había nada nuevo que recuperar (IG #006 y YT #005 ya recuperados; YT #005 confirmado a las 16:50). Todos los videos hasta el #019 ya tienen pin. Quedó lista como BORRADOR la 1ª recopilación horizontal «5 trucos de psicología de precios» (#1, #3, #7, #16, #17; 3:21; 1920x1080; 0 créditos), con su portada y su descripción con capítulos. Falta la aprobación de Santiago para subirla, programarla para el dom 20 dic 12:02 y agregar la sección semanal a PROCESO.md.",
+      "mejora": "Primer formato horizontal largo (aprovecha los Shorts ya hechos para el buscador de YouTube).",
+      "ventaja": 9
+    },
+    {
+      "fecha": "2026-12-13T16:40:00-05:00",
+      "quien": "verificador",
+      "hecho": "Turno 4:20 (tarde): recuperados Instagram #006 (Reel por Windsor + comentario de votación) y YouTube #005 (Short por Metricool 16:50); ninguno salió hoy a las 12:12. Programados: pin #010 (29 dic), Threads #018 y #019 (6 y 8 ene), Google Business #018 y #019 (9 y 12 feb) y carrusel de LinkedIn #018 (19 ene). Buffer queda 10/10.",
+      "mejora": "Carrusel de LinkedIn #018 con la frontera irregular de la IA (5 láminas); todos los videos hasta el #019 ya tienen pin, Threads y Google Business.",
+      "ventaja": 9
+    },
+    {
+      "fecha": "2026-12-13T16:25:00-05:00",
+      "quien": "programador",
+      "hecho": "Turno 2:22: video #19 «¿Por qué te dan un dulce con la cuenta?» (reciprocidad, Strohmetz et al. 2002, 32,3 s, voz diseñada Princesa, 238 créditos). IG y TikTok mar 22 18:18, FB mié 23 18:18, YouTube vie 25 12:12, pin lun 28 20:20.",
+      "mejora": "Estrena el fondo azul-violeta del bloque #19–#27; dulces envueltos que giran con brillo y caen con rebote; frasco de propinas que se llena; barras con contador 3→14→21 %; mesero que se va y vuelve; ciclo de reciprocidad con regalo y moneda.",
+      "ventaja": 9
+    },
+    {
+      "fecha": "2026-12-13T04:55:00-05:00",
+      "quien": "programador",
+      "hecho": "Turno 4:44: video #18 «¿La IA sirve para tu negocio?» (estudio Harvard/BCG, 35,7 s, voz Kate, 255 créditos). IG y TikTok lun 21 18:18, FB mar 22 18:18, YouTube jue 24 12:12, pin dom 27 20:20.",
+      "mejora": "Chip de IA con pulsos que viajan por los circuitos, oleada de 758 consultores, tarjetas con contador e ícono animado y frontera irregular que se dibuja en vivo. Etiquetas más grandes (antes se veían pequeñas).",
+      "ventaja": 8
+    },
+    {
+      "fecha": "2026-12-13T04:31:00-05:00",
+      "quien": "verificador",
+      "hecho": "Turno 4:20: recuperados Instagram #004 (no salió el sáb 12:12) y YouTube #003 (Short vía Metricool). Programados 16 posts de Google Business (mar/vie hasta 5 feb), 11 de Threads (hasta 4 ene), pin #011 (26 dic) y 4 carruseles de LinkedIn (semanales hasta 12 ene).",
+      "mejora": "Google Business, Threads y LinkedIn ya pasan los 21 días; Google Business supera los 30 (hasta 5 feb).",
+      "ventaja": 7
+    },
+    {
+      "fecha": "2026-12-13T02:32:00-05:00",
+      "quien": "programador",
+      "hecho": "Video #17 «¿Más opciones venden más?» (31,2 s, voz Valeria) programado en IG, TikTok, Facebook, YouTube y Pinterest.",
+      "mejora": "Frascos que caen con rebote y se aplastan, multitud que llega y se va, cerebro mareado con batería que se descarga.",
+      "ventaja": 7
+    },
+    {
+      "fecha": "2026-12-12T22:45:00-05:00",
+      "quien": "verificador",
+      "hecho": "Nace el turno de recuperación y distribución (4:20): sube lo que no se publicó y convierte cada video en infografías y posts para todas las redes.",
+      "mejora": "Meta: mínimo 30 días programados en todos los canales.",
+      "ventaja": 7
+    },
+    {
+      "fecha": "2026-12-12T22:35:00-05:00",
+      "quien": "publicador",
+      "hecho": "Revisión de publicaciones: todo salió en TikTok, YouTube, Facebook, Threads y Pinterest. El #4 (Netflix) NO salió en Instagram a las 12:12; se recupera el dom 13 a las 4:20 (regla nueva: lo que falle se sube en el siguiente turno de recuperación).",
+      "mejora": "Verificación diaria de lo publicado.",
+      "ventaja": 7
+    },
+    {
+      "fecha": "2026-12-12T19:30:00-05:00",
+      "quien": "programador",
+      "hecho": "Video #16 «¿Por qué el plato más caro va primero en el menú?» (32,8 s, voz Daniela) programado en todas las redes.",
+      "mejora": "Dígitos tipo tablero de aeropuerto, ancla que cae sobre el plato caro.",
+      "ventaja": 7
+    },
+    {
+      "fecha": "2026-12-12T19:15:00-05:00",
+      "quien": "voz",
+      "hecho": "Video #15 «¿Cuánto espera alguien a que cargue tu página web?» (30,2 s) con la voz propia de Princesa, creada hoy.",
+      "mejora": "Cronómetro que se pone rojo, visitantes que se van, velocímetro de rojo a verde. El más corto hasta ahora.",
+      "ventaja": 6
+    },
+    {
+      "fecha": "2026-12-12T19:10:00-05:00",
+      "quien": "analista",
+      "hecho": "Dos sesiones produjeron el #15 a la vez; una descartó su versión sin publicar nada duplicado.",
+      "mejora": "Regla nueva: nunca lanzar dos turnos sobre el mismo video.",
+      "ventaja": 6
+    },
+    {
+      "fecha": "2026-12-12T19:00:00-05:00",
+      "quien": "animador",
+      "hecho": "Video #14 «¿Qué es el efecto IKEA?» (31,0 s, voz Kate) programado.",
+      "mejora": "El mueble se arma en pantalla con piezas que vuelan y encajan.",
+      "ventaja": 5
+    },
+    {
+      "fecha": "2026-12-12T18:50:00-05:00",
+      "quien": "guionista",
+      "hecho": "Video #13 «¿Por qué las papas de paquete suenan tan crujientes?» (31,7 s, voz Valeria) programado.",
+      "mejora": "CRUNCH tipo cómic, ecualizador que reacciona a la voz, final en loop.",
+      "ventaja": 4
+    },
+    {
+      "fecha": "2026-12-12T17:15:00-05:00",
+      "quien": "analista",
+      "hecho": "Producción automática activa (turnos 2:22 y 4:44), Bitácora, skill princesa-videos y #12 reservado.",
+      "mejora": "Checklist de mejora continua de 10 puntos.",
+      "ventaja": 4
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Aprobar la recopilación «5 trucos de psicología de precios» (borrador listo) para programarla en YouTube el dom 20 dic 12:02 y volverla semanal",
+      "responsable": "Santiago",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Decidir si Instagram y YouTube pasan a Metricool (Windsor falló 2 días seguidos a las 12:12)",
+      "responsable": "Santiago",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Pinterest solo llega al 29 dic (1 pin por video): decidir si se hace un 2º pin por video para llegar a 30 días",
+      "responsable": "Santiago",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Revisar los 4 carruseles de LinkedIn (salen desde el mar 22 dic) en la carpeta linkedin/ del repo",
+      "responsable": "Santiago",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Revisar videos #13 a #16 en Drive y dar feedback",
+      "responsable": "Santiago",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Escuchar la voz propia de Princesa (video #15) y decir si gusta",
+      "responsable": "Santiago",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Perfil en GoodFirms (goodfirms.co → Get Listed)",
+      "responsable": "Santiago",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Prompts de Lovable: videos en el blog y página /links",
+      "responsable": "Santiago",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Cambiar 'Más de 50 reseñas' por 'Más de 60' en la web",
+      "responsable": "Santiago",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Lun 15: sacar TikTok de Buffer y conectar la página de LinkedIn",
+      "responsable": "Santiago",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Video #17 (dom 20 dic)",
+      "responsable": "guionista",
+      "estado": "hecha"
+    },
+    {
+      "titulo": "3 posts de Threads y 1 carrusel de LinkedIn semana del 21 dic",
+      "responsable": "programador",
+      "estado": "pendiente"
+    },
+    {
+      "titulo": "Reporte semanal",
+      "responsable": "analista",
+      "estado": "programado",
+      "cuando": "dom 13 dic 17:17"
+    },
+    {
+      "titulo": "Video #18 (lun 21 dic)",
+      "responsable": "guionista",
+      "estado": "hecha"
+    },
+    {
+      "titulo": "Video #19 (mar 22 dic)",
+      "responsable": "guionista",
+      "estado": "hecha"
+    }
+  ],
+  "horarios": [
+    {
+      "hora": "02:22",
+      "agente": "guionista",
+      "texto": "Produce 1 video nuevo"
+    },
+    {
+      "hora": "04:44",
+      "agente": "animador",
+      "texto": "Video extra si falta ventaja"
+    },
+    {
+      "hora": "09:09",
+      "agente": "programador",
+      "texto": "LinkedIn (mar/jue)"
+    },
+    {
+      "hora": "10:10",
+      "agente": "local",
+      "texto": "Google Business (mar/vie)"
+    },
+    {
+      "hora": "12:12",
+      "agente": "publicador",
+      "texto": "Publica YouTube"
+    },
+    {
+      "hora": "13:13",
+      "agente": "programador",
+      "texto": "Threads"
+    },
+    {
+      "hora": "17:17",
+      "agente": "analista",
+      "texto": "Reporte semanal (domingo)"
+    },
+    {
+      "hora": "18:18",
+      "agente": "publicador",
+      "texto": "Publica Instagram, TikTok y Facebook"
+    },
+    {
+      "hora": "19:19",
+      "agente": "comunidad",
+      "texto": "Princesa responde comentarios"
+    },
+    {
+      "hora": "20:20",
+      "agente": "programador",
+      "texto": "Pinterest"
+    }
+  ],
+  "crm": {
+    "actualizado": "2026-12-12",
+    "leads_total": 1113,
+    "leads_por_estado": {
+      "nuevos": 935,
+      "contactados": 115,
+      "calificados": 31,
+      "clientes": 1,
+      "perdidos": 31
+    },
+    "tareas_ventas": {
+      "abiertas": 10,
+      "completadas": 84
+    },
+    "negocios_mapeados": 856,
+    "blog": {
+      "temas_en_cola": 12,
+      "articulos_publicados": 2
+    }
+  },
+  "cambios": [
+    {
+      "fecha": "2026-12-13",
+      "texto": "Nuevo formato: recopilación horizontal semanal en YouTube (domingos 11:11) con minijuego a la derecha que cambia cada semana"
+    },
+    {
+      "fecha": "2026-12-13",
+      "texto": "Derivados: Google Business por Metricool (mar/vie 10:10), Threads lun/mié/vie desde el 21 dic y 1 carrusel de LinkedIn por semana (ideas de Santiago); control en queue.json > derivados"
+    },
+    {
+      "fecha": "2026-12-12",
+      "texto": "Regla nueva: si algo no se publica, se sube en el turno de recuperación de las 4:20"
+    },
+    {
+      "fecha": "2026-12-12",
+      "texto": "Nace el centro de operaciones: El valle de Princesa"
+    },
+    {
+      "fecha": "2026-12-12",
+      "texto": "Voz propia de Princesa creada en ElevenLabs (prueba A/B con Valeria, Kate y Daniela)"
+    },
+    {
+      "fecha": "2026-12-12",
+      "texto": "Ritmo nuevo: 1 video por día por red desde el 17 dic; meta 30 días de ventaja"
+    },
+    {
+      "fecha": "2026-12-12",
+      "texto": "Video #12 (IA) reservado para cuando la comunidad crezca"
+    },
+    {
+      "fecha": "2026-12-12",
+      "texto": "Producción automática cada madrugada + skill princesa-videos"
+    },
+    {
+      "fecha": "2026-12-12",
+      "texto": "Pestañas Estadísticas y Bitácora en Sheets"
+    },
+    {
+      "fecha": "2026-12-11",
+      "texto": "Facebook, Threads y Pinterest conectados en Metricool"
+    },
+    {
+      "fecha": "2026-12-10",
+      "texto": "Primer video de Princesa publicado"
+    }
+  ],
+  "enlaces": {
+    "drive_videos": "https://drive.google.com/drive/folders/1UO3O8KRO1i2X2nOoL08x5F0ueypBTPZH",
+    "sheets": "https://docs.google.com/spreadsheets/d/1eKs8FdewpStJ4mac1z7ob3sGt-jcHxD_zFpCn3jROoA/edit",
+    "metricool": "https://app.metricool.com/?blogId=8759457",
+    "crm": "https://extrategyx.com",
+    "playbook": "https://github.com/extrategyx/extrategyx-media/blob/main/PLAYBOOK.md"
+  },
+  "equipo": {
+    "guionista": {
+      "apodo": "Don Plumas",
+      "animal": "búho",
+      "frase": "Si no tiene fuente, no va al guion."
+    },
+    "voz": {
+      "apodo": "Lorenza",
+      "animal": "lora",
+      "frase": "Hoy probé una voz nueva, ¿la escuchaste?"
+    },
+    "animador": {
+      "apodo": "Pulpi Pixel",
+      "animal": "pulpo",
+      "frase": "Ocho brazos, cero escenas aburridas."
+    },
+    "programador": {
+      "apodo": "Mapachín",
+      "animal": "mapache",
+      "frase": "Todo programado, nada se me escapa."
+    },
+    "publicador": {
+      "apodo": "Zumba",
+      "animal": "colibrí",
+      "frase": "12:12 y 18:18, puntual como siempre."
+    },
+    "comunidad": {
+      "apodo": "Orejitas",
+      "animal": "conejo",
+      "frase": "Cada patita en los comentarios cuenta."
+    },
+    "local": {
+      "apodo": "Doña Tortu",
+      "animal": "tortuga",
+      "frase": "Lento pero en el mapa de Google."
+    },
+    "analista": {
+      "apodo": "Zorro Datos",
+      "animal": "zorro",
+      "frase": "Los números no mienten, Santi."
+    },
+    "blog": {
+      "apodo": "Castorcito",
+      "animal": "castor",
+      "frase": "Un artículo más para la represa."
+    },
+    "verificador": {
+      "apodo": "Capitán Ojo",
+      "animal": "lechuza",
+      "frase": "Si algo no salió, lo subo a las 4:20."
+    }
+  },
+  "sugerencias": [
+    {
+      "de": "verificador",
+      "fecha": "2026-12-14",
+      "texto": "Hoy todos los videos ya tienen sus derivados, así que Pinterest se queda en 16 días (30 dic) y Threads en 28 días (11 ene) aunque el resto de redes de texto ya pasa de 30. Con un 2º pin por video (otro titular/ángulo del mismo tema) y un 2º post de Threads por video, Pinterest y Threads llegarían a 30 días hoy mismo sin producir videos nuevos.",
+      "pregunta": "¿Hago un 2º pin y un 2º Threads por video para llegar ya a 30 días en esas dos redes?"
+    },
+    {
+      "de": "verificador",
+      "fecha": "2026-12-13",
+      "texto": "Dos días seguidos (sáb 12 y dom 13) fallaron a las 12:12 Instagram y YouTube por Windsor, mientras Metricool y Buffer publicaron el 100 % de lo programado. Propongo programar también Instagram y YouTube en Metricool con anticipación (como TikTok y Facebook) y dejar Windsor solo como respaldo.",
+      "pregunta": "¿Pasamos Instagram y YouTube de las 12:12 a Metricool?"
+    },
+    {
+      "de": "verificador",
+      "texto": "El sáb 12 a las 12:12 fallaron a la vez Instagram (#004) y YouTube (#003) por Windsor; el resto de redes salió bien por Metricool y Buffer. Propongo que la tarea de 12:12 revise 10 minutos después y, si no salió, publique de inmediato por Metricool en vez de esperar al turno de 4:20.",
+      "fecha": "2026-12-13",
+      "pregunta": "¿Activamos esa verificación automática a los 10 minutos?"
+    },
+    {
+      "de": "analista",
+      "texto": "Los videos de menos de 40 s tienen 7 veces más vistas. Propongo apuntar a 30 s en todos.",
+      "fecha": "2026-12-12",
+      "pregunta": "¿Aprobamos 30 s como meta?"
+    },
+    {
+      "de": "comunidad",
+      "texto": "Casi nadie comenta todavía. Propongo cerrar con preguntas de una sola palabra.",
+      "fecha": "2026-12-12",
+      "pregunta": "¿Lo probamos en los próximos 3 videos?"
+    },
+    {
+      "de": "voz",
+      "texto": "Ya tenemos 4 voces en prueba (Daniela, Valeria, Kate y la voz propia de Princesa). Escucha el #15 y dime si te gusta.",
+      "fecha": "2026-12-12",
+      "pregunta": "¿Te gusta la voz propia de Princesa?"
+    },
+    {
+      "de": "programador",
+      "texto": "Con 16 videos podemos sacar 16 pines, 16 posts de Google Business y 16 hilos de Threads más: eso llena un mes en esas redes.",
+      "fecha": "2026-12-12",
+      "pregunta": "¿Arranco con eso esta madrugada?"
+    }
+  ]
 }

@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-14T04:21:08-05:00",
+  "actualizado": "2026-12-14T04:22:07-05:00",
   "empresa": "Extrategyx",
   "meta": {
     "texto": "30 días de contenido programado por adelantado",
@@ -81,8 +81,8 @@
           "nombre": "Capitán Ojo",
           "rol": "Recupera lo que no se publicó y distribuye infografías y posts en todas las redes",
           "horario": "4:20",
-          "estado": "trabajando",
-          "tarea": "Revisando qué debía salir ayer y hoy en todas las redes"
+          "estado": "en espera",
+          "tarea": ""
         }
       ]
     },
@@ -124,6 +124,16 @@
     }
   ],
   "actividad": [
+    {
+      "hora": "2026-12-14T04:22:07-05:00",
+      "agente": "verificador",
+      "texto": "Capitán Ojo: nada que recuperar, el 13 dic salió completo en todas las redes"
+    },
+    {
+      "hora": "2026-12-14T04:22:07-05:00",
+      "agente": "programador",
+      "texto": "Mapachín programó el #20 en Threads (lun 11 ene 13:13) y Google Business (mar 16 feb 10:10)"
+    },
     {
       "hora": "2026-12-14T04:21:08-05:00",
       "agente": "verificador",
@@ -263,16 +273,6 @@
       "hora": "2026-12-12T19:10:00-05:00",
       "agente": "programador",
       "texto": "#15 «¿Cuánto espera alguien a que cargue tu web?» listo (30 s, voz diseñada de Princesa). IG/TikTok vie 18, FB sáb 19, YouTube lun 21, pin mié 23. Ventaja: 6 días."
-    },
-    {
-      "hora": "2026-12-12T19:00:00-05:00",
-      "agente": "programador",
-      "texto": "#14 programado: IG y TikTok 17 dic, FB 18 dic, YouTube 20 dic, pin 22 dic"
-    },
-    {
-      "hora": "2026-12-12T18:55:00-05:00",
-      "agente": "animador",
-      "texto": "Video #14 listo: efecto IKEA, 31,0 s, voz Kate"
     }
   ]
 }

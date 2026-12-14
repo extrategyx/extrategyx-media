@@ -581,7 +581,7 @@
  "cambios": [
   {
    "fecha": "2026-12-14",
-   "texto": "Voces 100 % colombianas (Sofía, Marcela, Lina, Elisa María), temas latinoamericanos y gancho de 1–2 s reforzado"
+   "texto": "A/B permanente: voces colombianas y latinas neutras (regla 70/30), más pruebas de gancho, duración, cierre y portada"
   },
   {
    "fecha": "2026-12-13",
@@ -690,9 +690,9 @@
  "sugerencias": [
   {
    "de": "voz",
-   "texto": "Desde hoy solo voces colombianas: Sofía, Marcela, Lina y Elisa María, una por video. En 1 semana te digo cuál retiene más.",
+   "texto": "A/B permanente de voces: 7 de cada 10 videos con las 2 mejores del reporte y 3 de cada 10 probando otras (Nathalia, Sofía, Marcela, Lina, Elisa María, Sandra o nuevas de ElevenLabs). Nunca nos quedamos con una sola.",
    "fecha": "2026-12-14",
-   "pregunta": "¿Alguna te gusta ya de entrada?"
+   "pregunta": "¿Quieres escuchar alguna antes?"
   },
   {
    "de": "verificador",

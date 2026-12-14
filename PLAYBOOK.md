@@ -205,3 +205,9 @@ Objetivo: que se vea completo de principio a fin y den ganas de repetirlo.
 - Mejora visual vs #20: **primer push-in de cámara** (toda la escena del estudio se acerca poco a poco) con **destellos tipo flash** mientras pasan páginas cada 0,22 s; página web que se arma bloque a bloque (cada bloque cae y encaja con borde amarillo) guiada por una chispa de IA; URL que se escribe letra a letra con cursor; contador 0→50 ms; ojo que parpadea; burbujas ✓/✗ sobre cada persona; lupa que recorre la página; escudo de confianza con "?"; página "fea" (chillona y desalineada) vs "pro"; esqueleto de carga gris con brillo que recorre y barrido que la vuelve profesional. Final = misma página con chispa (loop).
 - Aprendizajes: (1) en la escena gancho con subtítulos de 2 líneas, el `headline` va en y≈780 (en 660 lo tapa el subtítulo); (2) personas y burbujas abajo: x ≤ 710 para no quedar detrás de la Princesa de la esquina; (3) en el cierre, Princesa más arriba (210,1440, 0.58) para que no la tape la píldora "Comenta"; (4) los barridos de brillo deben limitarse al ancho del objeto (si no, queda una barra blanca suelta).
 - Programado: IG y TikTok jue 24 18:18, FB vie 25 18:18, YouTube dom 27 12:12, pin jue 31 20:20.
+
+
+## Resultados A/B
+| Fecha | Video | Variable | Valor | Retención 3 s | Vistas 48 h | Comentarios | Conclusión |
+|---|---|---|---|---|---|---|---|
+| 12 dic | #4 | Voz | Nathalia | — | 3.642 (total sem.) | 58 YT | Mejor video de la semana 1: volver a probar Nathalia |

@@ -1,9 +1,9 @@
 {
-  "actualizado": "2026-12-14T04:52:00-05:00",
+  "actualizado": "2026-12-14T13:35:00-05:00",
   "empresa": "Extrategyx",
   "meta": {
     "texto": "30 días de contenido programado por adelantado",
-    "dias_ventaja": 10,
+    "dias_ventaja": 11,
     "objetivo": 30
   },
   "departamentos": [
@@ -124,6 +124,11 @@
     }
   ],
   "actividad": [
+    {
+      "hora": "2026-12-14T13:35:00-05:00",
+      "agente": "programador",
+      "texto": "Video #22 «¿Por qué el D1 es tan barato?» (29,4 s, voz Nathalia) programado: IG/TikTok vie 25, FB sáb 26, YouTube lun 28, pin vie 1 ene."
+    },
     {
       "hora": "2026-12-14T04:52:00-05:00",
       "agente": "programador",
@@ -268,11 +273,6 @@
       "hora": "2026-12-12T19:15:00-05:00",
       "agente": "animador",
       "texto": "Video #16 listo: efecto ancla, dígitos tipo tablero y ancla que cae"
-    },
-    {
-      "hora": "2026-12-12T19:07:00-05:00",
-      "agente": "voz",
-      "texto": "Grabó la voz del #16 con Daniela (control A/B, 254 créditos)"
     }
   ]
 }

@@ -207,6 +207,13 @@ Objetivo: que se vea completo de principio a fin y den ganas de repetirlo.
 - Programado: IG y TikTok jue 24 18:18, FB vie 25 18:18, YouTube dom 27 12:12, pin jue 31 20:20.
 
 
+### 022 – ¿Por qué el D1 es tan barato? (14 dic)
+- Curiosidad · Marcas por dentro (Colombia), tras el #21 de servicio. **Primer video con las reglas de oro del 14 dic** (tema de marca LatAm cotidiana, voz desde 0,0 s, golpe de sonido en 0,0 s, pregunta completa en 1,7 s, cierre con pregunta personal "¿Qué es lo primero que echas al carrito?"). **Voz Nathalia** (`tTQzD8U9VSnJgfwC6HbY`) = variable A/B de este video (voz del #4, el más comentado; inicio del pool colombiano 70/30). 240 créditos, 28,4 s sin acelerar (atempo 1.0) → **29,4 s** (el más corto hasta ahora). Guion de 89 palabras.
+- Fuentes: Forbes Colombia (17 may 2022): bodegas de no más de 250 m², estanterías con cajas a medio abrir, precios hasta 20 % por debajo de la competencia. La República (6 oct 2025): más del 80 % de las ventas de D1 son marcas propias (~90 marcas). NielsenIQ citado por Forbes Colombia (25 ago 2026): las cadenas de descuento duro concentran el 20,4 % de las ventas del retail colombiano ("casi 1 de cada 5 pesos").
+- Mejora visual vs #21: **transición whip pan** (barrido de cámara con desenfoque de movimiento horizontal en los primeros 0,22 s de cada escena, alternando dirección; `whip()` en `video22.py`) y **estelas de movimiento** en objetos que vuelan (monedas, lujos que salen disparados). Carrito de mercado con ruedas que giran (portada y final = loop), cajas de cartón medio abiertas que caen con "squash" en la estantería, tienda grande que se encoge a bodega pequeña, dona 0→80 % "marca propia", etiqueta $10.000 que se tacha y baja a $8.000. **`make_sfx.py` ahora pone un golpe (whoosh + bombo) en 0,0 s** en todos los videos. No se dibuja el logo de la marca (solo el nombre en texto).
+- Aprendizajes: (1) los objetos del gancho deben verse en el frame 0 (usar `max(0.75, pop(...))`, no `pop` desde 0); (2) la fuente no tiene "★": dibujar estrellas con polígono; (3) escenas con estantería de ancho completo van en `V.MAIN` (si no, la Princesa de la esquina tapa las cajas); (4) `drop_y` de `video19.py` devuelve una tupla (y, aplastamiento); (5) no repetir en el texto de pantalla la misma frase que el subtítulo del cierre.
+- Programado: IG y TikTok vie 25 18:18, FB sáb 26 18:18, YouTube lun 28 12:12, pin vie 1 ene 20:20.
+
 ## Resultados A/B
 | Fecha | Video | Variable | Valor | Retención 3 s | Vistas 48 h | Comentarios | Conclusión |
 |---|---|---|---|---|---|---|---|

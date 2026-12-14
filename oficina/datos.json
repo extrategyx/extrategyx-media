@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-14T04:55:00-05:00",
+ "actualizado": "2026-12-14T13:35:00-05:00",
  "resumen": {
-  "videos_listos": 21,
-  "dias_ventaja": 10,
-  "programado_hasta": "jue 24 dic",
+  "videos_listos": 22,
+  "dias_ventaja": 11,
+  "programado_hasta": "vie 25 dic",
   "objetivo_dias": 30,
-  "creditos_elevenlabs_restantes": 19818,
+  "creditos_elevenlabs_restantes": 18978,
   "creditos_elevenlabs_mes": 40000,
   "mejor_video": {
    "num": "2",
@@ -13,11 +13,11 @@
   },
   "canales_activos": 11,
   "cobertura": {
-   "instagram": "24 dic",
-   "tiktok": "24 dic",
-   "facebook": "25 dic",
-   "youtube": "27 dic",
-   "pinterest": "31 dic",
+   "instagram": "25 dic",
+   "tiktok": "25 dic",
+   "facebook": "26 dic",
+   "youtube": "28 dic",
+   "pinterest": "1 ene",
    "threads": "11 ene",
    "linkedin": "19 ene",
    "google_business": "16 feb"
@@ -27,7 +27,7 @@
   {
    "id": "ventaja",
    "texto": "30 días de contenido programado por adelantado",
-   "actual": 10,
+   "actual": 11,
    "meta": 30,
    "unidad": "días"
   },
@@ -291,9 +291,26 @@
    "drive": "https://drive.google.com/file/d/1YlHF-j2v9x5BN05oLdrgEh3CYgFRmylL/view",
    "primera_publicacion": "24 dic",
    "estado": "Programado"
+  },
+  {
+   "num": "22",
+   "titulo": "¿Por qué el D1 es tan barato?",
+   "serie": "Curiosidad",
+   "duracion_s": 29.4,
+   "voz": "Nathalia",
+   "drive": "https://drive.google.com/file/d/1cBG9Z7FT4jku82gR0AEGDkmMpvGBTY1v/view",
+   "primera_publicacion": "25 dic",
+   "estado": "Programado"
   }
  ],
  "bitacora": [
+  {
+   "fecha": "2026-12-14T13:35:00-05:00",
+   "quien": "programador",
+   "hecho": "Turno 2:22: video #22 «¿Por qué el D1 es tan barato?» (marcas LatAm, 29,4 s, voz Nathalia, 240 créditos, 1 sola toma). Programado: IG y TikTok vie 25 18:18, FB sáb 26 18:18, YouTube lun 28 12:12, pin vie 1 ene 20:20.",
+   "mejora": "Transición whip pan (barrido con desenfoque) al entrar a cada escena, estelas de movimiento en monedas y lujos que salen volando, golpe de sonido en 0,0 s y voz desde el primer frame.",
+   "ventaja": 11
+  },
   {
    "fecha": "2026-12-14T04:55:00-05:00",
    "quien": "programador",
@@ -579,6 +596,10 @@
   }
  },
  "cambios": [
+  {
+   "fecha": "2026-12-14T13:35:00-05:00",
+   "texto": "make_sfx.py: golpe de sonido (whoosh + bombo) en 0,0 s en todos los videos nuevos (regla de oro del 14 dic)."
+  },
   {
    "fecha": "2026-12-14",
    "texto": "A/B permanente: voces colombianas y latinas neutras (regla 70/30), más pruebas de gancho, duración, cierre y portada"

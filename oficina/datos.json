@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-13T17:05:00-05:00",
+ "actualizado": "2026-12-14T02:40:00-05:00",
  "resumen": {
-  "videos_listos": 19,
+  "videos_listos": 20,
   "dias_ventaja": 9,
-  "programado_hasta": "mar 22 dic",
+  "programado_hasta": "mié 23 dic",
   "objetivo_dias": 30,
-  "creditos_elevenlabs_restantes": 21722,
+  "creditos_elevenlabs_restantes": 20530,
   "creditos_elevenlabs_mes": 40000,
   "mejor_video": {
    "num": "2",
@@ -13,11 +13,11 @@
   },
   "canales_activos": 11,
   "cobertura": {
-   "instagram": "22 dic",
-   "tiktok": "22 dic",
-   "facebook": "23 dic",
-   "youtube": "25 dic",
-   "pinterest": "29 dic",
+   "instagram": "23 dic",
+   "tiktok": "23 dic",
+   "facebook": "24 dic",
+   "youtube": "26 dic",
+   "pinterest": "30 dic",
    "threads": "8 ene",
    "linkedin": "19 ene",
    "google_business": "12 feb"
@@ -271,9 +271,26 @@
    "primera_publicacion": "dom 20 dic 11:11 (YouTube)",
    "estado": "Programado",
    "vistas_ig": null
+  },
+  {
+   "num": "20",
+   "titulo": "¿Por qué gastas más cuando pagas con tarjeta?",
+   "serie": "Curiosidad",
+   "duracion_s": 33.5,
+   "voz": "Daniela",
+   "drive": "https://drive.google.com/file/d/1PVqE8seU3PLw0EBfZ8q5jHwZyJzFNekG/view",
+   "primera_publicacion": "23 dic",
+   "estado": "Programado"
   }
  ],
  "bitacora": [
+  {
+   "fecha": "2026-12-14T02:40:00-05:00",
+   "quien": "animador",
+   "hecho": "Video #20 «¿Por qué gastas más cuando pagas con tarjeta?» (33,5 s, voz Daniela = control del A/B ronda 2, 240 créditos). IG y TikTok mié 23 18:18, FB jue 24 18:18, YouTube sáb 26 12:12, pin mié 30 20:20.",
+   "mejora": "Primera sacudida de cámara (martillo de subasta), tarjeta con brillo holográfico, datáfono con recibo que crece, dolorímetro efectivo vs tarjeta, QR que se dibuja y celular que lo escanea.",
+   "ventaja": 9
+  },
   {
    "fecha": "2026-12-13T18:22:00-05:00",
    "quien": "animador",

@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T16:59:03-05:00",
+  "actualizado": "2026-12-14T02:40:00-05:00",
   "empresa": "Extrategyx",
   "meta": {
     "texto": "30 días de contenido programado por adelantado",
@@ -82,7 +82,7 @@
           "rol": "Recupera lo que no se publicó y distribuye infografías y posts en todas las redes",
           "horario": "4:20",
           "estado": "en espera",
-          "tarea": "Recopilación #1 lista, esperando aprobación"
+          "tarea": ""
         }
       ]
     },
@@ -124,6 +124,26 @@
     }
   ],
   "actividad": [
+    {
+      "hora": "2026-12-14T02:40:00-05:00",
+      "agente": "programador",
+      "texto": "Video #20 (tarjeta vs efectivo) programado: IG/TikTok 23 dic, FB 24 dic, YouTube 26 dic, pin 30 dic"
+    },
+    {
+      "hora": "2026-12-14T02:30:00-05:00",
+      "agente": "animador",
+      "texto": "Pulpi Pixel animó el #20: martillo de subasta con sacudida de cámara y dolorímetro (33,5 s)"
+    },
+    {
+      "hora": "2026-12-14T02:24:00-05:00",
+      "agente": "voz",
+      "texto": "Lorenza grabó el #20 con Daniela (control del A/B, 240 créditos, 1 toma)"
+    },
+    {
+      "hora": "2026-12-14T02:23:00-05:00",
+      "agente": "guionista",
+      "texto": "Don Plumas verificó la fuente del #20: Prelec y Simester 2001 (MIT)"
+    },
     {
       "hora": "2026-12-13T16:59:03-05:00",
       "agente": "verificador",
@@ -253,26 +273,6 @@
       "hora": "2026-12-12T18:50:00-05:00",
       "agente": "voz",
       "texto": "Grabando #14 con Kate (A/B de voces)"
-    },
-    {
-      "hora": "2026-12-12T18:50:00-05:00",
-      "agente": "guionista",
-      "texto": "Guion #14 (efecto IKEA) con fuente: Norton, Mochon y Ariely 2012"
-    },
-    {
-      "hora": "2026-12-12T18:50:00-05:00",
-      "agente": "programador",
-      "texto": "#13 programado: IG 16 dic, TikTok 16 dic, FB 17 dic, YouTube 19 dic, pin 21 dic"
-    },
-    {
-      "hora": "2026-12-12T18:45:00-05:00",
-      "agente": "animador",
-      "texto": "Video #13 listo: papas crujientes, 31,7 s, voz Valeria"
-    },
-    {
-      "hora": "2026-12-12T18:45:00-05:00",
-      "agente": "voz",
-      "texto": "Grabó la voz de #13 con Valeria (251 créditos)"
     }
   ]
 }

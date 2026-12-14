@@ -19,7 +19,7 @@ Mira `queue.json`: el siguiente número de video y los espacios marcados "pendie
 - **La calidad manda.** Si un cambio pone en riesgo la calidad de un video, no se hace: se mantiene lo probado.
 - **Cambios pequeños, casi imperceptibles**, uno a la vez. Nunca un cambio brusco de estilo.
 - **Nada es definitivo**: cada 3–4 semanas se prueba algo fuera de lo habitual (p. ej. una voz extranjera o de otro acento, otro ritmo, otro tipo de gancho) en 1–2 videos, y se mide.
-- **Red de seguridad**: el estilo ganador está guardado en el tag de git `estilo-vN` (hoy `estilo-v1`, ver `estilos/v1/`). Si una variante rinde peor durante 2 semanas en retención 3 s o vistas, se vuelve al último tag (`git checkout estilo-vN -- engine/`). Si una variante gana de forma clara durante 2 semanas, se consolida como nuevo tag `estilo-v(N+1)` con su carpeta `estilos/` (README + muestras).
+- **Red de seguridad**: el estilo ganador está guardado en la rama de git `estilo-vN` (copia congelada; no se toca) (hoy `estilo-v1`, ver `estilos/v1/`). Si una variante rinde peor durante 2 semanas en retención 3 s o vistas, se vuelve a la última rama de estilo (`git checkout estilo-vN -- engine/`). Si una variante gana de forma clara durante 2 semanas, se consolida como nueva rama `estilo-v(N+1)` con su carpeta `estilos/` (README + muestras).
 - Autocrítica: el reporte semanal decide qué se queda, qué se revierte y qué se prueba después, y lo anota en PLAYBOOK > Resultados A/B.
 
 ## 1. Tema y guion

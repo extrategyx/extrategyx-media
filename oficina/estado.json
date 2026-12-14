@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-14T02:40:00-05:00",
+  "actualizado": "2026-12-14T04:21:08-05:00",
   "empresa": "Extrategyx",
   "meta": {
     "texto": "30 días de contenido programado por adelantado",
@@ -81,8 +81,8 @@
           "nombre": "Capitán Ojo",
           "rol": "Recupera lo que no se publicó y distribuye infografías y posts en todas las redes",
           "horario": "4:20",
-          "estado": "en espera",
-          "tarea": ""
+          "estado": "trabajando",
+          "tarea": "Revisando qué debía salir ayer y hoy en todas las redes"
         }
       ]
     },
@@ -124,6 +124,11 @@
     }
   ],
   "actividad": [
+    {
+      "hora": "2026-12-14T04:21:08-05:00",
+      "agente": "verificador",
+      "texto": "Capitán Ojo empezó la ronda de las 4:20: revisa publicaciones del 13 y 14 dic"
+    },
     {
       "hora": "2026-12-14T02:40:00-05:00",
       "agente": "programador",
@@ -268,11 +273,6 @@
       "hora": "2026-12-12T18:55:00-05:00",
       "agente": "animador",
       "texto": "Video #14 listo: efecto IKEA, 31,0 s, voz Kate"
-    },
-    {
-      "hora": "2026-12-12T18:50:00-05:00",
-      "agente": "voz",
-      "texto": "Grabando #14 con Kate (A/B de voces)"
     }
   ]
 }

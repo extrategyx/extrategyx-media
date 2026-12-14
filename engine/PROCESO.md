@@ -10,6 +10,11 @@ git clone https://github.com/extrategyx/extrategyx-media && cd extrategyx-media/
 ```
 Mira `queue.json`: el siguiente número de video y los espacios marcados "pendiente de producir". Produce primero el que tenga el espacio más cercano.
 
+## 0.5 Reglas de oro (feedback de Santiago, 14 dic)
+- **Los primeros 1–2 segundos lo son todo** (meta: pasar de 1.000 a 100.000 vistas). En el frame 0 ya hay: titular grande de 2 líneas con la palabra gancho en amarillo, Princesa en movimiento, un objeto llamativo del tema y un sonido de impacto (whoosh/pop) que arranca en 0,0 s. La voz empieza en 0,0 s (cortar cualquier silencio inicial con ffmpeg `silenceremove=start_periods=1:start_threshold=-40dB`). La primera frase dice la pregunta completa en ≤ 1,5 s. Nada de logos ni intros.
+- **Temas latinoamericanos y cercanos**: marcas, lugares y costumbres que reconoce cualquier persona en Colombia/LatAm (Éxito, D1, Rappi, Juan Valdez, Postobón, la tienda de barrio, el corrientazo, el bus, Netflix, Mercado Libre…), con su aplicación al negocio. Lo que más vistas trae: preguntas sobre marcas/lugares cotidianos. Evitar conceptos abstractos sin escena concreta.
+- **Cierre con pregunta personal** fácil de responder ("¿cuál te salió a ti?") — fue lo que dio 58 comentarios.
+
 ## 1. Tema y guion
 - Tema del "Banco de temas" (Sheets) o `research/temas-banco.md`. Mezcla 2 curiosidad : 1 servicio (web, SEO, IA, marketing). Nada que revele cómo se hacen los videos (el #12 está reservado).
 - Fórmula: pregunta gancho → respuesta contraintuitiva → "Y lo PEOR…" → aplicación para negocios → cierre "¿…? Comenta una patita 🐾 y te respondo".
@@ -17,7 +22,7 @@ Mira `queue.json`: el siguiente número de video y los espacios marcados "pendie
 
 ## 2. Voz (ElevenLabs, ~350 créditos)
 - `creative_generate_speech`, model `eleven_v4`, `generations_count` 1, flow `nUJFFLYSpK2c2MoQpBbG`, texto que empieza con "[curiosa]".
-- A/B de voces (cambiar UNA variable por video): #13 Valeria `9oPKasc15pfAbMr7N6Gs`, #14 Kate `qWWAqFomnJ99VwQLREfT`, #15 voz diseñada para Princesa `ujP3SMqizlbLc4bJA3G8` (ya creada; no volver a diseñar), control Daniela `ajOR9IDAaubDK5qtLUqQ`. Después, la ganadora según el reporte semanal.
+- **Voces (desde el 14 dic, pedido de Santiago): SOLO voces colombianas/latinas cercanas.** Ronda 3 del A/B, rotando una por video: Sofía (Medellín, cálida, ventas en redes) `b2htR0pMe28pYwCY9gnP` · Marcela Positive (alegre, energía contagiosa) `KoIf2KgeJA8uoGcgKIao` · Lina Warm & Confident (paisa, redes sociales) `yfUfwZTRubVrsUZWqzwp` · Elisa María (enérgica, expresiva) `Pzocg9GZr24gNfKRHiyy`. Daniela/Valeria/Kate y la voz diseñada quedan fuera salvo que el reporte muestre que ganan. El reporte semanal compara retención de los primeros 3 s y vistas por voz y elige la ganadora.
 - Nunca repetir una llamada de generación para "reintentar".
 - `creative_get_flow_run_status` trae la URL del audio y los timestamps por palabra: descarga el audio a `engine/in/vozN.mp3` y escribe los timestamps compactos en `engine/in/wordsN.json` (lista de {"text","start","end"}).
 - Acelerar: `ffmpeg -i in/vozN.mp3 -af atempo=1.08 in/vozN_fast.wav` (1.06–1.10, hasta quedar < 40 s).

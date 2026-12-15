@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-14T19:15:00-05:00",
+  "actualizado": "2026-12-15T02:32:00-05:00",
   "empresa": "Extrategyx",
   "meta": {
     "texto": "30 días de contenido programado por adelantado",
@@ -124,6 +124,11 @@
     }
   ],
   "actividad": [
+    {
+      "hora": "2026-12-15T02:32:00-05:00",
+      "agente": "programador",
+      "texto": "#026 «¿Por qué 5 estrellas venden menos?» (30,6 s, voz Nathalia, cierre A/B «¿buenas o malas?») programado: IG/TikTok mar 29, FB mié 30, YT vie 1 ene, pin mar 5 ene. Ventaja: 14 días."
+    },
     {
       "hora": "2026-12-14T19:15:00-05:00",
       "agente": "programador",
@@ -268,11 +273,6 @@
       "hora": "2026-12-13T02:27:00-05:00",
       "agente": "animador",
       "texto": "Video #17 listo (31,2 s): frascos que caen y rebotan, multitud que se va, cerebro mareado"
-    },
-    {
-      "hora": "2026-12-13T02:25:00-05:00",
-      "agente": "voz",
-      "texto": "Voz Valeria (2ª ronda del A/B), 1 sola toma, 229 créditos"
     }
   ]
 }

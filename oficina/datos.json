@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-14T19:15:00-05:00",
+ "actualizado": "2026-12-15T02:32:00-05:00",
  "resumen": {
-  "videos_listos": 25,
+  "videos_listos": 26,
   "dias_ventaja": 14,
-  "programado_hasta": "lun 28 dic",
+  "programado_hasta": "mar 29 dic",
   "objetivo_dias": 30,
-  "creditos_elevenlabs_restantes": 17551,
+  "creditos_elevenlabs_restantes": 17307,
   "creditos_elevenlabs_mes": 40000,
   "mejor_video": {
    "num": "2",
@@ -13,11 +13,11 @@
   },
   "canales_activos": 11,
   "cobertura": {
-   "instagram": "28 dic",
-   "tiktok": "28 dic",
-   "facebook": "29 dic",
-   "youtube": "31 dic",
-   "pinterest": "4 ene",
+   "instagram": "29 dic",
+   "tiktok": "29 dic",
+   "facebook": "30 dic",
+   "youtube": "1 ene",
+   "pinterest": "5 ene",
    "threads": "11 ene",
    "linkedin": "19 ene",
    "google_business": "16 feb"
@@ -331,9 +331,26 @@
    "drive": "https://drive.google.com/file/d/1-bdThQHhjbr4-o-CC8bGp3sN8VLp3d0K/view",
    "primera_publicacion": "28 dic",
    "estado": "Programado"
+  },
+  {
+   "num": "26",
+   "titulo": "¿Por qué 5 estrellas venden menos?",
+   "serie": "Clientes",
+   "duracion_s": 30.6,
+   "voz": "Nathalia",
+   "drive": "https://drive.google.com/file/d/157MTH5PRAy1BPaDJmkuhGqai_R50c50F/view",
+   "primera_publicacion": "29 dic",
+   "estado": "Programado"
   }
  ],
  "bitacora": [
+  {
+   "fecha": "2026-12-15T02:32:00-05:00",
+   "quien": "programador",
+   "hecho": "Turno 2:22: video #26 «¿Por qué 5 estrellas venden menos?» (serie clientes · reseñas en Google, 30,6 s, voz Nathalia, 244 créditos, 1 sola toma). Programado: IG y TikTok mar 29 18:18, FB mié 30 18:18, YouTube vie 1 ene 12:12, pin mar 5 ene 20:20.",
+   "mejora": "Estrellas 3D facetadas que giran con luz; curva de compra tipo montaña rusa que se dibuja en vivo; reseña que se desintegra en partículas.",
+   "ventaja": 14
+  },
   {
    "fecha": "2026-12-14T19:15:00-05:00",
    "quien": "programador",

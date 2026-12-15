@@ -235,6 +235,13 @@ Objetivo: que se vea completo de principio a fin y den ganas de repetirlo.
 - Aprendizajes: (1) en el `FIRST`, palabras cortas repetidas ("es", "de", "se") casi siempre caen en la ocurrencia equivocada: usar la siguiente palabra larga del chunk; (2) con atempo ≠ 1, los tiempos internos de cada escena se calculan con (t − recorte) / atempo − inicio de escena; (3) al animar un rectángulo que crece desde el centro, el margen máximo debe ser menor que la mitad del lado (si no, PIL falla con "x1 must be greater than x0").
 - Programado: IG y TikTok lun 28 18:18, FB mar 29 18:18, YouTube jue 31 12:12, pin lun 4 ene 20:20.
 
+### 026 – ¿Por qué 5 estrellas venden menos? (15 dic)
+- Serie clientes · Reseñas en Google (servicio), opción B de la votación de los #24 y #25. **Voz Nathalia** (`tTQzD8U9VSnJgfwC6HbY`, voz del 70 %) se mantiene como control; **variable A/B = tipo de cierre**: pregunta de dos opciones ("¿las buenas o las malas?") en vez de pregunta abierta. 244 créditos, 30,9 s → atempo 1.04 → **30,6 s**. Guion de 83 palabras; pregunta del gancho de 6 palabras, completa en 2,0 s.
+- Fuentes: Spiegel Research Center, Northwestern University (2017), "How Online Reviews Influence Sales": la probabilidad de compra suele llegar al máximo entre 4,0 y 4,7 y baja al acercarse a 5,0 ("too good to be true"); estudio de productos en línea, por eso la curva lleva la nota "curva ilustrativa". Google, Ayuda del Perfil de Negocio (answer/3474122) y política de Maps (answer/7400114): ofrecer bienes o descuentos a cambio de reseñas está prohibido y se retiran; pedirlas con enlace o código QR sí se permite.
+- Mejora visual vs #25: **estrellas 3D facetadas** (`star3()` en `video26.py`: 10 caras con luz que cambia, canto dorado y bordes suavizados a 3x) que giran de verdad; **montaña rusa de datos** (`coaster()`): la curva se dibuja en vivo mientras una estrella la recorre con estela, cruza la zona verde 4,0–4,7 y se despeña; reseña que se **desintegra en partículas**; dos locales (5,0 vacío vs 4,6 con clientes); aviso de mesa con QR que se escanea. Final = mismos locales (loop).
+- Aprendizajes: (1) el canto 3D necesita tantas capas como píxeles de grosor (`int(2*thick)`); con 8 se ven dientes en estrellas grandes; (2) etiquetas encima de tarjetas: dejar ≥ 200 px entre centros; (3) curvas sin cifras publicadas exactas llevan la nota "curva ilustrativa" en pantalla.
+- Programado: IG y TikTok mar 29 18:18, FB mié 30 18:18, YouTube vie 1 ene 12:12, pin mar 5 ene 20:20.
+
 ## Resultados A/B
 | Fecha | Video | Variable | Valor | Retención 3 s | Vistas 48 h | Comentarios | Conclusión |
 |---|---|---|---|---|---|---|---|
@@ -243,3 +250,4 @@ Objetivo: que se vea completo de principio a fin y den ganas de repetirlo.
 | 14 dic | #23 | Voz | Sofía (pool colombiano; prueba 30 %) | — | — | — | Pendiente. Ojo: pregunta de gancho más larga (3,9 s) |
 | 14 dic | #24 | Gancho | Pregunta corta (8 palabras, 2,1 s) + voz Nathalia | — | — | — | Pendiente: comparar retención 3 s vs #23 (3,9 s) y #22 (1,7 s) |
 | 14 dic | #25 | Voz | Marcela Positive (prueba 30 %; gancho corto se mantiene) | — | — | — | Pendiente: comparar con Nathalia (#22, #24) y Sofía (#23) |
+| 15 dic | #26 | Cierre | Pregunta de dos opciones ("¿buenas o malas?"); voz Nathalia = control | — | — | — | Pendiente: comparar comentarios vs #24 (misma voz, cierre sí/no) y #22 (pregunta abierta) |

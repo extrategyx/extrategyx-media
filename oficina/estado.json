@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T04:24:20-05:00",
+  "actualizado": "2026-12-15T04:46:01-05:00",
   "empresa": "Extrategyx",
   "meta": {
     "texto": "30 días de contenido programado por adelantado",
@@ -17,24 +17,24 @@
           "nombre": "Guionista",
           "rol": "Elige tema, verifica datos y escribe el guion",
           "horario": "2:22 y 4:44",
-          "estado": "en espera",
-          "tarea": ""
+          "estado": "listo",
+          "tarea": "#027: ¿Cómo gana plata Nequi?"
         },
         {
           "id": "voz",
           "nombre": "Voz",
           "rol": "Graba la voz de Princesa (prueba A/B de voces)",
           "horario": "2:22 y 4:44",
-          "estado": "en espera",
-          "tarea": ""
+          "estado": "trabajando",
+          "tarea": "#027 con voz Lina"
         },
         {
           "id": "animador",
           "nombre": "Animador",
           "rol": "Anima el video (menos de 40 s) y aplica la lista de mejoras",
           "horario": "2:22 y 4:44",
-          "estado": "en espera",
-          "tarea": ""
+          "estado": "trabajando",
+          "tarea": "#027"
         },
         {
           "id": "programador",
@@ -124,6 +124,11 @@
     }
   ],
   "actividad": [
+    {
+      "hora": "2026-12-15T04:46:01-05:00",
+      "agente": "guionista",
+      "texto": "Empieza turno 4:44: video #027 «¿Cómo gana plata Nequi, si es gratis?», voz Lina (prueba A/B)"
+    },
     {
       "hora": "2026-12-15T04:24:20-05:00",
       "agente": "programador",
@@ -268,11 +273,6 @@
       "hora": "2026-12-13T04:23:31-05:00",
       "agente": "programador",
       "texto": "Mapachín empieza a convertir videos en Threads, Google Business, pines y carruseles de LinkedIn"
-    },
-    {
-      "hora": "2026-12-13T04:23:31-05:00",
-      "agente": "verificador",
-      "texto": "Capitán Ojo recuperó 2 publicaciones: Instagram #004 (no salió el sáb 12:12) y YouTube #003 (Short vía Metricool 4:40)"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T02:32:00-05:00",
+ "actualizado": "2026-12-15T04:24:20-05:00",
  "resumen": {
   "videos_listos": 26,
   "dias_ventaja": 14,
@@ -18,9 +18,9 @@
    "facebook": "30 dic",
    "youtube": "1 ene",
    "pinterest": "5 ene",
-   "threads": "11 ene",
-   "linkedin": "19 ene",
-   "google_business": "16 feb"
+   "threads": "25 ene",
+   "linkedin": "9 feb",
+   "google_business": "9 mar"
   }
  },
  "objetivos": [
@@ -345,6 +345,13 @@
  ],
  "bitacora": [
   {
+   "fecha": "2026-12-15T04:24:20-05:00",
+   "quien": "verificador",
+   "hecho": "Turno 4:20: nada que recuperar (el 14 dic salió completo en todas las redes). Programadas 15 piezas: Threads #021–#026 (13 a 25 ene, 13:13), Google Business #021–#026 (19 feb a 9 mar, 10:10) y 3 carruseles de LinkedIn (#020+#021 el 26 ene, #022+#023 el 2 feb, #024+#026 el 9 feb, 9:09).",
+   "mejora": "Threads pasa de 11 a 25 ene (41 días), LinkedIn de 19 ene a 9 feb y Google Business de 16 feb a 9 mar.",
+   "ventaja": 14
+  },
+  {
    "fecha": "2026-12-15T02:32:00-05:00",
    "quien": "programador",
    "hecho": "Turno 2:22: video #26 «¿Por qué 5 estrellas venden menos?» (serie clientes · reseñas en Google, 30,6 s, voz Nathalia, 244 créditos, 1 sola toma). Programado: IG y TikTok mar 29 18:18, FB mié 30 18:18, YouTube vie 1 ene 12:12, pin mar 5 ene 20:20.",
@@ -515,6 +522,11 @@
  ],
  "tareas": [
   {
+   "titulo": "Revisar en Instagram si el Reel #009 quedó sin descripción",
+   "responsable": "Santiago",
+   "estado": "pendiente"
+  },
+  {
    "titulo": "Aprobar la recopilación «5 trucos de psicología de precios» (borrador listo) para programarla en YouTube el dom 20 dic 12:02 y volverla semanal",
    "responsable": "Santiago",
    "estado": "pendiente"
@@ -525,12 +537,12 @@
    "estado": "pendiente"
   },
   {
-   "titulo": "Pinterest solo llega al 29 dic (1 pin por video): decidir si se hace un 2º pin por video para llegar a 30 días",
+   "titulo": "Pinterest llega al 5 ene (21 días, 1 pin por video): decidir si se hace un 2º pin por video para llegar a 30 días",
    "responsable": "Santiago",
    "estado": "pendiente"
   },
   {
-   "titulo": "Revisar los 4 carruseles de LinkedIn (salen desde el mar 22 dic) en la carpeta linkedin/ del repo",
+   "titulo": "Revisar los carruseles de LinkedIn programados (8 en total, del mar 22 dic al mar 9 feb) en la carpeta linkedin/ del repo",
    "responsable": "Santiago",
    "estado": "pendiente"
   },
@@ -572,7 +584,7 @@
   {
    "titulo": "3 posts de Threads y 1 carrusel de LinkedIn semana del 21 dic",
    "responsable": "programador",
-   "estado": "pendiente"
+   "estado": "hecha"
   },
   {
    "titulo": "Reporte semanal",
@@ -777,6 +789,12 @@
   }
  },
  "sugerencias": [
+  {
+   "de": "verificador",
+   "fecha": "2026-12-15",
+   "texto": "El Reel #009 (página web en Google) salió anoche en Instagram, pero la lectura de Instagram lo muestra sin texto de descripción, aunque se envió completo. Es el único de los 9 Reels con ese problema. Vale la pena abrirlo en la app y, si está vacío, pegar el texto desde queue.json (ig_caption del video 009): desde aquí no se puede editar la descripción de un Reel publicado.",
+   "pregunta": "¿Puedes revisar si el Reel #009 quedó con su descripción?"
+  },
   {
    "de": "voz",
    "texto": "A/B permanente de voces: 7 de cada 10 videos con las 2 mejores del reporte y 3 de cada 10 probando otras (Nathalia, Sofía, Marcela, Lina, Elisa María, Sandra o nuevas de ElevenLabs). Nunca nos quedamos con una sola.",

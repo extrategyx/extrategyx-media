@@ -778,6 +778,24 @@
         "video": "018",
         "cuando": "2027-01-19 09:09",
         "id": "6b1f0f9c5764005428a19a16"
+      },
+      {
+        "red": "linkedin",
+        "video": "020",
+        "cuando": "2027-01-26 09:09",
+        "id": "6b21071fe8a49a7f8b87499e"
+      },
+      {
+        "red": "linkedin",
+        "video": "022",
+        "cuando": "2027-02-02 09:09",
+        "id": "6b21071f86ed1d82475a05e0"
+      },
+      {
+        "red": "linkedin",
+        "video": "024",
+        "cuando": "2027-02-09 09:09",
+        "id": "6b21071fd3d776611191f4af"
       }
     ],
     "linkedin_perfil": "6b1c1cd45ead0a865d9788d8"
@@ -1157,6 +1175,78 @@
         "video": "026",
         "cuando": "2027-01-05 20:20",
         "id": 468995639
+      },
+      {
+        "red": "threads",
+        "video": "021",
+        "cuando": "2027-01-13 13:13",
+        "id": 469117601
+      },
+      {
+        "red": "threads",
+        "video": "022",
+        "cuando": "2027-01-15 13:13",
+        "id": 469117622
+      },
+      {
+        "red": "threads",
+        "video": "023",
+        "cuando": "2027-01-18 13:13",
+        "id": 469117635
+      },
+      {
+        "red": "threads",
+        "video": "024",
+        "cuando": "2027-01-20 13:13",
+        "id": 469117644
+      },
+      {
+        "red": "threads",
+        "video": "025",
+        "cuando": "2027-01-22 13:13",
+        "id": 469117662
+      },
+      {
+        "red": "threads",
+        "video": "026",
+        "cuando": "2027-01-25 13:13",
+        "id": 469117674
+      },
+      {
+        "red": "gmb",
+        "video": "021",
+        "cuando": "2027-02-19 10:10",
+        "id": 469117696
+      },
+      {
+        "red": "gmb",
+        "video": "022",
+        "cuando": "2027-02-23 10:10",
+        "id": 469117734
+      },
+      {
+        "red": "gmb",
+        "video": "023",
+        "cuando": "2027-02-26 10:10",
+        "id": 469117755
+      },
+      {
+        "red": "gmb",
+        "video": "024",
+        "cuando": "2027-03-02 10:10",
+        "id": 469117774
+      },
+      {
+        "red": "gmb",
+        "video": "025",
+        "cuando": "2027-03-05 10:10",
+        "id": 469117805
+      },
+      {
+        "red": "gmb",
+        "video": "026",
+        "cuando": "2027-03-09 10:10",
+        "id": 469117828
       }
     ]
   },
@@ -1312,43 +1402,43 @@
         "pin": "2026-12-30",
         "threads": "2027-01-11",
         "gbp": "2027-02-16",
-        "linkedin": "par con 021 (Buffer lleno 10/10)"
+        "linkedin": "2027-01-26"
       },
       "021": {
         "pin": "2026-12-31",
-        "threads": null,
-        "gbp": null,
+        "threads": "2027-01-13",
+        "gbp": "2027-02-19",
         "linkedin": "par con 020"
       },
       "022": {
         "pin": "2027-01-01",
-        "threads": null,
-        "gbp": null,
-        "linkedin": null
+        "threads": "2027-01-15",
+        "gbp": "2027-02-23",
+        "linkedin": "2027-02-02"
       },
       "023": {
         "pin": "2027-01-02",
-        "threads": null,
-        "gbp": null,
-        "linkedin": null
+        "threads": "2027-01-18",
+        "gbp": "2027-02-26",
+        "linkedin": "par con 022"
       },
       "024": {
         "pin": "2027-01-03",
-        "threads": null,
-        "gbp": null,
-        "linkedin": null
+        "threads": "2027-01-20",
+        "gbp": "2027-03-02",
+        "linkedin": "2027-02-09"
       },
       "025": {
         "pin": "2027-01-04",
-        "threads": null,
-        "gbp": null,
-        "linkedin": null
+        "threads": "2027-01-22",
+        "gbp": "2027-03-05",
+        "linkedin": "pendiente: par con 027"
       },
       "026": {
         "pin": "2027-01-05",
-        "threads": null,
-        "gbp": null,
-        "linkedin": null
+        "threads": "2027-01-25",
+        "gbp": "2027-03-09",
+        "linkedin": "par con 024"
       }
     },
     "cobertura": {
@@ -1357,12 +1447,12 @@
       "facebook": "2026-12-30",
       "youtube": "2027-01-01",
       "pinterest": "2027-01-05",
-      "threads": "2027-01-11",
-      "linkedin": "2027-01-19",
-      "google_business": "2027-02-16",
-      "actualizado": "2026-12-15T02:32:00-05:00"
+      "threads": "2027-01-25",
+      "linkedin": "2027-02-09",
+      "google_business": "2027-03-09",
+      "actualizado": "2026-12-15T04:24:20-05:00"
     },
-    "buffer_en_cola": 10
+    "buffer_en_cola": 9
   },
   "recopilaciones": [
     {

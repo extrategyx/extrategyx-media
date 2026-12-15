@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T04:21:57-05:00",
+  "actualizado": "2026-12-15T04:24:20-05:00",
   "empresa": "Extrategyx",
   "meta": {
     "texto": "30 días de contenido programado por adelantado",
@@ -41,8 +41,8 @@
           "nombre": "Programador de redes",
           "rol": "Deja cada video programado en todas las redes",
           "horario": "2:22 y 4:44",
-          "estado": "trabajando",
-          "tarea": "Programando derivados de los videos #020 a #026"
+          "estado": "en espera",
+          "tarea": ""
         },
         {
           "id": "publicador",
@@ -81,8 +81,8 @@
           "nombre": "Capitán Ojo",
           "rol": "Recupera lo que no se publicó y distribuye infografías y posts en todas las redes",
           "horario": "4:20",
-          "estado": "trabajando",
-          "tarea": "Revisando publicaciones del 14 y 15 dic"
+          "estado": "en espera",
+          "tarea": ""
         }
       ]
     },
@@ -124,6 +124,16 @@
     }
   ],
   "actividad": [
+    {
+      "hora": "2026-12-15T04:24:20-05:00",
+      "agente": "programador",
+      "texto": "Mapachín programó 15 piezas: Threads #021 a #026 (hasta 25 ene), Google Business #021 a #026 (hasta 9 mar) y 3 carruseles de LinkedIn (26 ene, 2 y 9 feb)"
+    },
+    {
+      "hora": "2026-12-15T04:24:20-05:00",
+      "agente": "verificador",
+      "texto": "Capitán Ojo: nada que recuperar, el 14 dic salió completo en todas las redes"
+    },
     {
       "hora": "2026-12-15T04:21:57-05:00",
       "agente": "verificador",
@@ -263,16 +273,6 @@
       "hora": "2026-12-13T04:23:31-05:00",
       "agente": "verificador",
       "texto": "Capitán Ojo recuperó 2 publicaciones: Instagram #004 (no salió el sáb 12:12) y YouTube #003 (Short vía Metricool 4:40)"
-    },
-    {
-      "hora": "2026-12-13T04:21:05-05:00",
-      "agente": "verificador",
-      "texto": "Capitán Ojo empieza el turno 4:20: revisa publicaciones de ayer y hoy en todas las redes"
-    },
-    {
-      "hora": "2026-12-13T02:32:00-05:00",
-      "agente": "programador",
-      "texto": "#17 programado: IG/TikTok dom 20 18:18, FB lun 21, YouTube mié 23, pin vie 25. Ventaja: 7 días."
     }
   ]
 }

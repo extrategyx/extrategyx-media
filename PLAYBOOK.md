@@ -221,9 +221,17 @@ Objetivo: que se vea completo de principio a fin y den ganas de repetirlo.
 - Aprendizajes: (1) la pregunta del gancho dura 3,9 s (más que el ideal de 1,5 s): en el siguiente, pregunta de ≤ 8 palabras; (2) cuadrículas y barras de ancho completo van en `V.MAIN` o a la izquierda de x≈720; (3) en `FIRST`, si una palabra se repite seguida ("no vende… vende"), usar la siguiente palabra única del chunk.
 - Programado: IG y TikTok sáb 26 18:18, FB dom 27 18:18, YouTube mar 29 12:12, pin sáb 2 ene 20:20.
 
+### 024 – ¿Por qué tu negocio no sale en Google Maps? (14 dic)
+- Serie clientes · SEO local / Google Maps (servicio), tras dos curiosidades LatAm (#22, #23). **Voz Nathalia** (`tTQzD8U9VSnJgfwC6HbY`, voz ganadora del pool 70/30) y **variable A/B = gancho corto**: pregunta de 8 palabras completa en 2,1 s (vs 3,9 s del #23). 226 créditos, 27,5 s sin acelerar (atempo 1.0, silencio inicial recortado) → **28,4 s** (el más corto hasta ahora). Guion de 86 palabras. Cierre con pregunta personal: "¿Tu negocio ya sale en el mapa?".
+- Fuente: Google, Ayuda del Perfil de Negocio (support.google.com/business/answer/10515606): con un Perfil de Negocio completo, los clientes tienen 2,7 veces más probabilidad de considerar confiable el negocio y 70 % más de visitarlo (50 % más de considerar comprarle). Google no nombra el estudio: se cita como "según Google".
+- Mejora visual vs #23: **mapa en perspectiva 3D** (vista cenital inclinada con `Image.PERSPECTIVE` y homografía; clase `Cam` en `video24.py`) que se desliza y se acerca, con **pines que caen con sombra que se encoge y onda al aterrizar** y quedan de pie sobre el mapa; perfil que se llena casilla a casilla con barra 0→100 %; barras 1x vs 2,7x con contador y destellos; personas que entran a la tienda con +70 %; **reja metálica que baja** con sacudida de cámara; buscador que escribe letra a letra. Final = mismo mapa con el "?" (loop). Sin logo de Google (solo texto).
+- Aprendizajes: (1) para puntos sobre el mapa inclinado se calculan dos homografías (dst→src para PIL y src→dst para ubicar pines) y los pines se dibujan después de la transformación para que no se deformen; (2) la barra de progreso encima del celular va en y≈700 (en y≈820 choca con el borde del teléfono); (3) etiquetas al lado de una barra que crece hacia arriba: ponerlas a la izquierda y más abajo que el número final; (4) `fr.py` (scratch) para mirar fotogramas sueltos a 432 px antes de renderizar ahorra tiempo frente a la hoja de contacto.
+- Programado: IG y TikTok dom 27 18:18, FB lun 28 18:18, YouTube mié 30 12:12, pin dom 3 ene 20:20.
+
 ## Resultados A/B
 | Fecha | Video | Variable | Valor | Retención 3 s | Vistas 48 h | Comentarios | Conclusión |
 |---|---|---|---|---|---|---|---|
 | 12 dic | #4 | Voz | Nathalia | — | 3.642 (total sem.) | 58 YT | Mejor video de la semana 1: volver a probar Nathalia |
 | 14 dic | #22 | Voz | Nathalia (pool colombiano; regla 70/30: voz ganadora) | — | — | — | Pendiente: medir vs #4 y #23 en el reporte del dom 20 dic |
 | 14 dic | #23 | Voz | Sofía (pool colombiano; prueba 30 %) | — | — | — | Pendiente. Ojo: pregunta de gancho más larga (3,9 s) |
+| 14 dic | #24 | Gancho | Pregunta corta (8 palabras, 2,1 s) + voz Nathalia | — | — | — | Pendiente: comparar retención 3 s vs #23 (3,9 s) y #22 (1,7 s) |

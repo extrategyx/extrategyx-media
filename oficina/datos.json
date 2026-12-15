@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-14T13:42:00-05:00",
+ "actualizado": "2026-12-14T19:10:00-05:00",
  "resumen": {
-  "videos_listos": 23,
-  "dias_ventaja": 12,
-  "programado_hasta": "sáb 26 dic",
+  "videos_listos": 24,
+  "dias_ventaja": 13,
+  "programado_hasta": "dom 27 dic",
   "objetivo_dias": 30,
-  "creditos_elevenlabs_restantes": 18726,
+  "creditos_elevenlabs_restantes": 17793,
   "creditos_elevenlabs_mes": 40000,
   "mejor_video": {
    "num": "2",
@@ -13,11 +13,11 @@
   },
   "canales_activos": 11,
   "cobertura": {
-   "instagram": "26 dic",
-   "tiktok": "26 dic",
-   "facebook": "27 dic",
-   "youtube": "29 dic",
-   "pinterest": "2 ene",
+   "instagram": "27 dic",
+   "tiktok": "27 dic",
+   "facebook": "28 dic",
+   "youtube": "30 dic",
+   "pinterest": "3 ene",
    "threads": "11 ene",
    "linkedin": "19 ene",
    "google_business": "16 feb"
@@ -27,7 +27,7 @@
   {
    "id": "ventaja",
    "texto": "30 días de contenido programado por adelantado",
-   "actual": 12,
+   "actual": 13,
    "meta": 30,
    "unidad": "días"
   },
@@ -311,9 +311,26 @@
    "drive": "https://drive.google.com/file/d/185_xJ5Bn2WC71hZZmD55e1Q_o1Mt0VYS/view",
    "primera_publicacion": "26 dic",
    "estado": "Programado"
+  },
+  {
+   "num": "24",
+   "titulo": "¿Por qué tu negocio no sale en Google Maps?",
+   "serie": "Clientes",
+   "duracion_s": 28.4,
+   "voz": "Nathalia",
+   "drive": "https://drive.google.com/file/d/13vk15BoMe3rgZ5NuSVBE3dKREVUYlxFk/view",
+   "primera_publicacion": "27 dic",
+   "estado": "Programado"
   }
  ],
  "bitacora": [
+  {
+   "fecha": "2026-12-14T19:10:00-05:00",
+   "quien": "programador",
+   "hecho": "Turno 4:44: video #24 «¿Por qué tu negocio no sale en Google Maps?» (serie clientes · SEO local, 28,4 s, voz Nathalia, 226 créditos, 1 sola toma). Programado: IG y TikTok dom 27 18:18, FB lun 28 18:18, YouTube mié 30 12:12, pin dom 3 ene 20:20.",
+   "mejora": "Mapa en perspectiva 3D con pines que caen con sombra y onda; perfil que se llena casilla a casilla; barras 1x vs 2,7x; reja metálica que baja con sacudida; buscador que escribe. Gancho corto: pregunta completa en 2,1 s (vs 3,9 s del #23).",
+   "ventaja": 13
+  },
   {
    "fecha": "2026-12-14T13:42:00-05:00",
    "quien": "programador",

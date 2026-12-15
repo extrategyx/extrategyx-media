@@ -10,6 +10,10 @@ git clone https://github.com/extrategyx/extrategyx-media && cd extrategyx-media/
 ```
 Mira `queue.json`: el siguiente número de video y los espacios marcados "pendiente de producir". Produce primero el que tenga el espacio más cercano.
 
+## 0.4 Errores: primero corregir, después avisar
+Si algo falla (publicación caída, video roto, conexión vencida, dato faltante), primero intenta resolverlo tú (republicar, reprogramar, reintentar una vez, rehacer el archivo). Después repórtalo en la Bitácora y en el resumen diario: qué falló, qué hiciste y si quedó resuelto. Solo se escala a Santiago lo que de verdad requiere de él (contraseñas, aprobaciones, pagos).
+- Horizonte: no hay tope de ventaja; si la calidad se mantiene, se puede avanzar a 3, 6 o 12 meses. La calidad siempre manda sobre la cantidad.
+
 ## 0.5 Reglas de oro (feedback de Santiago, 14 dic)
 - **Los primeros 1–2 segundos lo son todo** (meta: pasar de 1.000 a 100.000 vistas). En el frame 0 ya hay: titular grande de 2 líneas con la palabra gancho en amarillo, Princesa en movimiento, un objeto llamativo del tema y un sonido de impacto (whoosh/pop) que arranca en 0,0 s. La voz empieza en 0,0 s (cortar cualquier silencio inicial con ffmpeg `silenceremove=start_periods=1:start_threshold=-40dB`). La primera frase dice la pregunta completa en ≤ 1,5 s. Nada de logos ni intros.
 - **Temas latinoamericanos y cercanos**: marcas, lugares y costumbres que reconoce cualquier persona en Colombia/LatAm (Éxito, D1, Rappi, Juan Valdez, Postobón, la tienda de barrio, el corrientazo, el bus, Netflix, Mercado Libre…), con su aplicación al negocio. Lo que más vistas trae: preguntas sobre marcas/lugares cotidianos. Evitar conceptos abstractos sin escena concreta.

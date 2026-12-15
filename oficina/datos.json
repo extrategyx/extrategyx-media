@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-14T19:10:00-05:00",
+ "actualizado": "2026-12-14T19:15:00-05:00",
  "resumen": {
-  "videos_listos": 24,
-  "dias_ventaja": 13,
-  "programado_hasta": "dom 27 dic",
+  "videos_listos": 25,
+  "dias_ventaja": 14,
+  "programado_hasta": "lun 28 dic",
   "objetivo_dias": 30,
-  "creditos_elevenlabs_restantes": 17793,
+  "creditos_elevenlabs_restantes": 17551,
   "creditos_elevenlabs_mes": 40000,
   "mejor_video": {
    "num": "2",
@@ -13,11 +13,11 @@
   },
   "canales_activos": 11,
   "cobertura": {
-   "instagram": "27 dic",
-   "tiktok": "27 dic",
-   "facebook": "28 dic",
-   "youtube": "30 dic",
-   "pinterest": "3 ene",
+   "instagram": "28 dic",
+   "tiktok": "28 dic",
+   "facebook": "29 dic",
+   "youtube": "31 dic",
+   "pinterest": "4 ene",
    "threads": "11 ene",
    "linkedin": "19 ene",
    "google_business": "16 feb"
@@ -27,7 +27,7 @@
   {
    "id": "ventaja",
    "texto": "30 días de contenido programado por adelantado",
-   "actual": 13,
+   "actual": 14,
    "meta": 30,
    "unidad": "días"
   },
@@ -321,9 +321,26 @@
    "drive": "https://drive.google.com/file/d/13vk15BoMe3rgZ5NuSVBE3dKREVUYlxFk/view",
    "primera_publicacion": "27 dic",
    "estado": "Programado"
+  },
+  {
+   "num": "25",
+   "titulo": "¿Por qué en Crepes casi todas son mujeres?",
+   "serie": "Curiosidad",
+   "duracion_s": 29.9,
+   "voz": "Marcela",
+   "drive": "https://drive.google.com/file/d/1-bdThQHhjbr4-o-CC8bGp3sN8VLp3d0K/view",
+   "primera_publicacion": "28 dic",
+   "estado": "Programado"
   }
  ],
  "bitacora": [
+  {
+   "fecha": "2026-12-14T19:15:00-05:00",
+   "quien": "programador",
+   "hecho": "Ejecución manual («avanza con los videos»): video #25 «¿Por qué en Crepes casi todas son mujeres?» (marcas por dentro · Colombia, 29,9 s, voz Marcela = prueba A/B, 242 créditos, 1 sola toma). Programado: IG y TikTok lun 28 18:18, FB mar 29 18:18, YouTube jue 31 12:12, pin lun 4 ene 20:20.",
+   "mejora": "«Waffle chart» que es un waffle de verdad: 100 cuadritos que se llenan de salsa de fresa hasta 91 %; plato con vapor en inicio y final (loop); multitud con contador 0→9.300; mamás con su hijo.",
+   "ventaja": 14
+  },
   {
    "fecha": "2026-12-14T19:10:00-05:00",
    "quien": "programador",

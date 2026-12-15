@@ -1,9 +1,9 @@
 {
-  "actualizado": "2026-12-14T19:10:00-05:00",
+  "actualizado": "2026-12-14T19:15:00-05:00",
   "empresa": "Extrategyx",
   "meta": {
     "texto": "30 días de contenido programado por adelantado",
-    "dias_ventaja": 13,
+    "dias_ventaja": 14,
     "objetivo": 30
   },
   "departamentos": [
@@ -124,6 +124,11 @@
     }
   ],
   "actividad": [
+    {
+      "hora": "2026-12-14T19:15:00-05:00",
+      "agente": "programador",
+      "texto": "#025 «¿Por qué en Crepes casi todas son mujeres?» (voz Marcela, prueba A/B) programado: IG/TikTok lun 28, FB mar 29, YT jue 31, pin lun 4 ene. Ventaja: 14 días."
+    },
     {
       "hora": "2026-12-14T19:10:00-05:00",
       "agente": "programador",
@@ -268,11 +273,6 @@
       "hora": "2026-12-13T02:25:00-05:00",
       "agente": "voz",
       "texto": "Voz Valeria (2ª ronda del A/B), 1 sola toma, 229 créditos"
-    },
-    {
-      "hora": "2026-12-13T02:24:00-05:00",
-      "agente": "guionista",
-      "texto": "Guion #17: ¿Más opciones venden más? (experimento de las mermeladas, Iyengar y Lepper 2000)"
     }
   ]
 }

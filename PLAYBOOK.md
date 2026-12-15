@@ -228,6 +228,13 @@ Objetivo: que se vea completo de principio a fin y den ganas de repetirlo.
 - Aprendizajes: (1) para puntos sobre el mapa inclinado se calculan dos homografías (dst→src para PIL y src→dst para ubicar pines) y los pines se dibujan después de la transformación para que no se deformen; (2) la barra de progreso encima del celular va en y≈700 (en y≈820 choca con el borde del teléfono); (3) etiquetas al lado de una barra que crece hacia arriba: ponerlas a la izquierda y más abajo que el número final; (4) `fr.py` (scratch) para mirar fotogramas sueltos a 432 px antes de renderizar ahorra tiempo frente a la hoja de contacto.
 - Programado: IG y TikTok dom 27 18:18, FB lun 28 18:18, YouTube mié 30 12:12, pin dom 3 ene 20:20.
 
+### 025 – ¿Por qué en Crepes casi todas son mujeres? (14 dic)
+- Curiosidad · Marcas por dentro (Colombia), tras el #24 de servicio. **Voz Marcela Positive** (`KoIf2KgeJA8uoGcgKIao`, alegre) = variable A/B de este video (prueba del 30 % del pool). 242 créditos, 30,1 s → atempo 1.04 → **29,9 s**. Guion de 88 palabras; gancho corto (8 palabras, pregunta completa en 2,4 s). Cierre: "¿Cuál es tu plato favorito de Crepes?".
+- Fuentes: Valora Analitik (10 jul 2025, entrevista): el 91 % de las 9.300 personas que trabajan en Crepes & Waffles en Colombia son mujeres y el 85 % de ellas son madres cabeza de familia ("más de ocho de cada diez"). Bloomberg Línea (19 sep 2022): 90 % de personal femenino. "No hace publicidad" NO está verificado: no se dijo.
+- Mejora visual vs #24: **"waffle chart" que es un waffle de verdad** (`waffle()` en `video25.py`): 100 cuadritos de un waffle dorado que se llenan uno a uno de salsa de fresa (crecen con rebote, gota que cae y brillo) hasta 91. Plato con waffle inclinado, helado, fresas que flotan y vapor (inicio y final = loop); multitud con contador 0→9.300; diana con dardo y destello; mamás con su hijo de la mano y corazones; megáfono tachado ("no se copia con publicidad"); equipo que orbita una estrella. Sin logo de la marca.
+- Aprendizajes: (1) en el `FIRST`, palabras cortas repetidas ("es", "de", "se") casi siempre caen en la ocurrencia equivocada: usar la siguiente palabra larga del chunk; (2) con atempo ≠ 1, los tiempos internos de cada escena se calculan con (t − recorte) / atempo − inicio de escena; (3) al animar un rectángulo que crece desde el centro, el margen máximo debe ser menor que la mitad del lado (si no, PIL falla con "x1 must be greater than x0").
+- Programado: IG y TikTok lun 28 18:18, FB mar 29 18:18, YouTube jue 31 12:12, pin lun 4 ene 20:20.
+
 ## Resultados A/B
 | Fecha | Video | Variable | Valor | Retención 3 s | Vistas 48 h | Comentarios | Conclusión |
 |---|---|---|---|---|---|---|---|
@@ -235,3 +242,4 @@ Objetivo: que se vea completo de principio a fin y den ganas de repetirlo.
 | 14 dic | #22 | Voz | Nathalia (pool colombiano; regla 70/30: voz ganadora) | — | — | — | Pendiente: medir vs #4 y #23 en el reporte del dom 20 dic |
 | 14 dic | #23 | Voz | Sofía (pool colombiano; prueba 30 %) | — | — | — | Pendiente. Ojo: pregunta de gancho más larga (3,9 s) |
 | 14 dic | #24 | Gancho | Pregunta corta (8 palabras, 2,1 s) + voz Nathalia | — | — | — | Pendiente: comparar retención 3 s vs #23 (3,9 s) y #22 (1,7 s) |
+| 14 dic | #25 | Voz | Marcela Positive (prueba 30 %; gancho corto se mantiene) | — | — | — | Pendiente: comparar con Nathalia (#22, #24) y Sofía (#23) |

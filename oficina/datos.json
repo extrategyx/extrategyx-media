@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-15T04:24:20-05:00",
+ "actualizado": "2026-12-15T04:54:00-05:00",
  "resumen": {
-  "videos_listos": 26,
-  "dias_ventaja": 14,
-  "programado_hasta": "mar 29 dic",
+  "videos_listos": 27,
+  "dias_ventaja": 15,
+  "programado_hasta": "mié 30 dic",
   "objetivo_dias": 30,
-  "creditos_elevenlabs_restantes": 17307,
+  "creditos_elevenlabs_restantes": 17059,
   "creditos_elevenlabs_mes": 40000,
   "mejor_video": {
    "num": "2",
@@ -13,11 +13,11 @@
   },
   "canales_activos": 11,
   "cobertura": {
-   "instagram": "29 dic",
-   "tiktok": "29 dic",
-   "facebook": "30 dic",
-   "youtube": "1 ene",
-   "pinterest": "5 ene",
+   "instagram": "30 dic",
+   "tiktok": "30 dic",
+   "facebook": "31 dic",
+   "youtube": "2 ene",
+   "pinterest": "6 ene",
    "threads": "25 ene",
    "linkedin": "9 feb",
    "google_business": "9 mar"
@@ -27,7 +27,7 @@
   {
    "id": "ventaja",
    "texto": "30 días de contenido programado por adelantado",
-   "actual": 14,
+   "actual": 15,
    "meta": 30,
    "unidad": "días"
   },
@@ -341,9 +341,26 @@
    "drive": "https://drive.google.com/file/d/157MTH5PRAy1BPaDJmkuhGqai_R50c50F/view",
    "primera_publicacion": "29 dic",
    "estado": "Programado"
+  },
+  {
+   "num": "27",
+   "titulo": "¿Cómo gana plata Nequi, si es gratis?",
+   "serie": "Curiosidad",
+   "duracion_s": 30.3,
+   "voz": "Lina",
+   "drive": "https://drive.google.com/file/d/1_aNlJAo4HZSpH_ioQ-r2HxCBYaywYrC9/view",
+   "primera_publicacion": "30 dic",
+   "estado": "Programado"
   }
  ],
  "bitacora": [
+  {
+   "fecha": "2026-12-15T04:54:00-05:00",
+   "quien": "programador",
+   "hecho": "Turno 4:44: video #27 «¿Cómo gana plata Nequi, si es gratis?» (marcas por dentro, 30,3 s, voz Lina, 248 créditos, 1 sola toma). Programado: IG y TikTok mié 30 18:18, FB jue 31 18:18, YouTube sáb 2 ene 12:12, pin mié 6 ene 20:20.",
+   "mejora": "Monedas con física que se apilan, contador tipo odómetro y calendarios 2016–2024 tachados.",
+   "ventaja": 15
+  },
   {
    "fecha": "2026-12-15T04:24:20-05:00",
    "quien": "verificador",

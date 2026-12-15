@@ -1,9 +1,9 @@
 {
-  "actualizado": "2026-12-15T04:46:01-05:00",
+  "actualizado": "2026-12-15T04:52:06-05:00",
   "empresa": "Extrategyx",
   "meta": {
     "texto": "30 días de contenido programado por adelantado",
-    "dias_ventaja": 14,
+    "dias_ventaja": 15,
     "objetivo": 30
   },
   "departamentos": [
@@ -17,24 +17,24 @@
           "nombre": "Guionista",
           "rol": "Elige tema, verifica datos y escribe el guion",
           "horario": "2:22 y 4:44",
-          "estado": "listo",
-          "tarea": "#027: ¿Cómo gana plata Nequi?"
+          "estado": "en espera",
+          "tarea": ""
         },
         {
           "id": "voz",
           "nombre": "Voz",
           "rol": "Graba la voz de Princesa (prueba A/B de voces)",
           "horario": "2:22 y 4:44",
-          "estado": "trabajando",
-          "tarea": "#027 con voz Lina"
+          "estado": "en espera",
+          "tarea": ""
         },
         {
           "id": "animador",
           "nombre": "Animador",
           "rol": "Anima el video (menos de 40 s) y aplica la lista de mejoras",
           "horario": "2:22 y 4:44",
-          "estado": "trabajando",
-          "tarea": "#027"
+          "estado": "en espera",
+          "tarea": ""
         },
         {
           "id": "programador",
@@ -124,6 +124,11 @@
     }
   ],
   "actividad": [
+    {
+      "hora": "2026-12-15T04:52:06-05:00",
+      "agente": "programador",
+      "texto": "#027 «¿Cómo gana plata Nequi, si es gratis?» (30,3 s, voz Lina = prueba A/B) programado: IG/TikTok mié 30, FB jue 31, YT sáb 2 ene, pin mié 6 ene. Ventaja: 15 días."
+    },
     {
       "hora": "2026-12-15T04:46:01-05:00",
       "agente": "guionista",
@@ -268,11 +273,6 @@
       "hora": "2026-12-13T04:27:54-05:00",
       "agente": "programador",
       "texto": "Mapachín programó 16 Google Business, 11 Threads, 1 pin y 4 carruseles de LinkedIn sin choques de horario"
-    },
-    {
-      "hora": "2026-12-13T04:23:31-05:00",
-      "agente": "programador",
-      "texto": "Mapachín empieza a convertir videos en Threads, Google Business, pines y carruseles de LinkedIn"
     }
   ]
 }

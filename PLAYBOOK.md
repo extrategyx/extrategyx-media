@@ -242,6 +242,13 @@ Objetivo: que se vea completo de principio a fin y den ganas de repetirlo.
 - Aprendizajes: (1) el canto 3D necesita tantas capas como píxeles de grosor (`int(2*thick)`); con 8 se ven dientes en estrellas grandes; (2) etiquetas encima de tarjetas: dejar ≥ 200 px entre centros; (3) curvas sin cifras publicadas exactas llevan la nota "curva ilustrativa" en pantalla.
 - Programado: IG y TikTok mar 29 18:18, FB mié 30 18:18, YouTube vie 1 ene 12:12, pin mar 5 ene 20:20.
 
+### 027 – ¿Cómo gana plata Nequi, si es gratis? (15 dic)
+- Curiosidad · Marcas por dentro (Colombia), tras el #26 de servicio. **Voz Lina Warm & Confident** (`yfUfwZTRubVrsUZWqzwp`, paisa) = variable A/B de este video (prueba del 30 % del pool). 248 créditos, 31,2 s → atempo 1.06 → **30,3 s**. Guion de 89 palabras; gancho de 8 palabras, completo en 2,4 s. Cierre con pregunta personal: "¿Tú para qué usas más Nequi?".
+- Fuentes: La República (31 ago 2026, entrevista al CEO Andrés Vásquez): 29–29,5 millones de clientes, foco en el crédito, punto de equilibrio en septiembre de 2025. La República (10 nov 2026, Grupo Cibest): cartera de $2,469 billones al cierre del 3T 2026. El Colombiano (7 may 2023): ingresos = intereses del crédito + comisiones; sin cuota de manejo. Valora Analitik (28 mar 2026): cumple 10 años (nació en 2016; 2016 → sept. 2025 = nueve años sin ganancias). No hay cifra pública de qué porcentaje de los ingresos viene del crédito: no se dijo ninguna.
+- Mejora visual vs #26: **monedas con física** (`coin_sim()` en `video27.py`: gravedad, rebote, choques y paredes): salen del celular como fuente y se apilan; `coin3()` con canto y brillo fijo. Contador tipo **odómetro** hasta $2.000.000.000.000; 30 personas = 30 millones (la última a medias: 29,5); calendarios 2016–2024 que se tachan y 2025 en verde; embudo gratis → cobra. Final = misma fuente de monedas (loop). Sin logo ni colores de la marca.
+- Aprendizajes: (1) **`at("palabra","escena")`** lee del plan el segundo de cada palabra: ya no hay que calcular tiempos a mano (copiarlo en los siguientes); (2) en la simulación los choques deben ser inelásticos (limitar la velocidad hacia arriba), si no las monedas flotan; (3) objetos que caen detrás del subtítulo: que aparezcan creciendo desde y≈560; (4) textos de fuente sobre fondos llenos llevan una píldora oscura detrás.
+- Programado: IG y TikTok mié 30 18:18, FB jue 31 18:18, YouTube sáb 2 ene 12:12, pin mié 6 ene 20:20.
+
 ## Resultados A/B
 | Fecha | Video | Variable | Valor | Retención 3 s | Vistas 48 h | Comentarios | Conclusión |
 |---|---|---|---|---|---|---|---|
@@ -251,3 +258,4 @@ Objetivo: que se vea completo de principio a fin y den ganas de repetirlo.
 | 14 dic | #24 | Gancho | Pregunta corta (8 palabras, 2,1 s) + voz Nathalia | — | — | — | Pendiente: comparar retención 3 s vs #23 (3,9 s) y #22 (1,7 s) |
 | 14 dic | #25 | Voz | Marcela Positive (prueba 30 %; gancho corto se mantiene) | — | — | — | Pendiente: comparar con Nathalia (#22, #24) y Sofía (#23) |
 | 15 dic | #26 | Cierre | Pregunta de dos opciones ("¿buenas o malas?"); voz Nathalia = control | — | — | — | Pendiente: comparar comentarios vs #24 (misma voz, cierre sí/no) y #22 (pregunta abierta) |
+| 15 dic | #27 | Voz | Lina (pool colombiano; prueba 30 %) | — | — | — | Pendiente: comparar con Nathalia (#22, #24, #26), Sofía (#23) y Marcela (#25) |

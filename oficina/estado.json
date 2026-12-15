@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T02:32:00-05:00",
+  "actualizado": "2026-12-15T04:21:57-05:00",
   "empresa": "Extrategyx",
   "meta": {
     "texto": "30 días de contenido programado por adelantado",
@@ -41,8 +41,8 @@
           "nombre": "Programador de redes",
           "rol": "Deja cada video programado en todas las redes",
           "horario": "2:22 y 4:44",
-          "estado": "en espera",
-          "tarea": ""
+          "estado": "trabajando",
+          "tarea": "Programando derivados de los videos #020 a #026"
         },
         {
           "id": "publicador",
@@ -81,8 +81,8 @@
           "nombre": "Capitán Ojo",
           "rol": "Recupera lo que no se publicó y distribuye infografías y posts en todas las redes",
           "horario": "4:20",
-          "estado": "en espera",
-          "tarea": ""
+          "estado": "trabajando",
+          "tarea": "Revisando publicaciones del 14 y 15 dic"
         }
       ]
     },
@@ -124,6 +124,11 @@
     }
   ],
   "actividad": [
+    {
+      "hora": "2026-12-15T04:21:57-05:00",
+      "agente": "verificador",
+      "texto": "Capitán Ojo empezó la ronda de las 4:20: revisa publicaciones del 14 y 15 dic"
+    },
     {
       "hora": "2026-12-15T02:32:00-05:00",
       "agente": "programador",
@@ -268,11 +273,6 @@
       "hora": "2026-12-13T02:32:00-05:00",
       "agente": "programador",
       "texto": "#17 programado: IG/TikTok dom 20 18:18, FB lun 21, YouTube mié 23, pin vie 25. Ventaja: 7 días."
-    },
-    {
-      "hora": "2026-12-13T02:27:00-05:00",
-      "agente": "animador",
-      "texto": "Video #17 listo (31,2 s): frascos que caen y rebotan, multitud que se va, cerebro mareado"
     }
   ]
 }

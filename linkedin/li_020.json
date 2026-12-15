@@ -1,0 +1,7 @@
+[
+ {"k":"cover","tag":"VENDER Y COBRAR","title":"¿Por qué gastas más con *tarjeta*?","sub":"Y qué tiene que ver con tu página web."},
+ {"k":"big","title":"Con tarjeta, pagar duele *menos*","body":"En un experimento del MIT subastaron boletas agotadas de baloncesto. Quienes iban a pagar con tarjeta ofrecieron más del doble que quienes pagarían en efectivo.","stat":"Más de 2x","statlab":"ofrecido al pagar con tarjeta","src":"Prelec y Simester (2001), Marketing Letters"},
+ {"k":"big","title":"Pero primero tienen que *confiar*","body":"Las personas se forman una opinión visual de una página web en una fracción de segundo. Si se ve descuidada, la venta se complica antes de llegar al pago.","stat":"50 ms","statlab":"bastan para juzgar una página","src":"Lindgaard et al. (2006), Carleton University"},
+ {"k":"steps","title":"Quita la fricción","steps":[["Cobra fácil","Tarjeta y código QR, sin pasos de más."],["Primera impresión","Diseño limpio y legible en el celular."],["IA con criterio","Arranca rápido y revisa tú el final."]]},
+ {"k":"cta","title":"¿Tu web genera *confianza*?","body":"En Extrategyx hacemos páginas web que se ven profesionales desde el primer segundo.","btn":"extrategyx.com","swipe":false}
+]

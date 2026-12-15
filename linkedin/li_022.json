@@ -1,0 +1,7 @@
+[
+ {"k":"cover","tag":"ESTRATEGIA","title":"Si el D1 es más barato, ¿por qué la tienda de barrio no se *muere*?","sub":"Dos modelos opuestos que funcionan."},
+ {"k":"big","title":"D1: quitar lo que el cliente no *paga*","body":"Productos en su propia caja, tiendas pequeñas y mucha marca propia. Así puede vender hasta 20 % por debajo de la competencia.","stat":"+80 %","statlab":"de sus ventas son marcas propias","src":"La República (2025), Forbes Colombia (2022)"},
+ {"k":"big","title":"La tienda: vender *cercanía*","body":"Compras poquito, pero a una cuadra de tu casa. No gana por precio: gana por estar ahí cuando la necesitas.","stat":"37 %","statlab":"del consumo masivo en Colombia","src":"NielsenIQ, en La República (2026)"},
+ {"k":"steps","title":"Elige tu ventaja","steps":[["¿Precio?","Quita lo que tu cliente no valora."],["¿Cercanía?","WhatsApp rápido, domicilio y buen trato."],["No te quedes en medio","Ni barato ni cercano: nadie te recuerda."]]},
+ {"k":"cta","title":"¿Por qué te *eligen* a ti?","body":"En Extrategyx te ayudamos a que tu web y tu marketing lo digan claro.","btn":"extrategyx.com","swipe":false}
+]

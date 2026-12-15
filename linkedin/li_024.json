@@ -1,0 +1,7 @@
+[
+ {"k":"cover","tag":"NEGOCIOS LOCALES","title":"¿Tu negocio sale en *Google Maps*?","sub":"Es gratis, pero Google no lo completa por ti."},
+ {"k":"big","title":"Un perfil completo genera *confianza*","body":"Según Google, con el Perfil de Negocio completo los clientes son 2,7 veces más propensos a considerarte confiable.","stat":"+70 %","statlab":"más propensos a visitarte","src":"Google, Ayuda del Perfil de Negocio"},
+ {"k":"big","title":"¿Y las reseñas? No busques el *5,0*","body":"En un estudio de productos en línea, la probabilidad de compra llegó a su punto más alto con notas altas, pero no perfectas.","stat":"4,0 a 4,7","statlab":"la zona donde más se compra","src":"Spiegel Research Center, Northwestern (2017)"},
+ {"k":"steps","title":"Hazlo esta semana","steps":[["Completa tu perfil","Fotos, horario, teléfono y dirección al día."],["Pide reseñas reales","Con código QR, nunca a cambio de regalos."],["Responde todas","Hasta las malas, con calma y una solución."]]},
+ {"k":"cta","title":"¿Te *encuentran* tus clientes?","body":"En Extrategyx te ayudamos a aparecer en Google con tu perfil y tu página web.","btn":"extrategyx.com","swipe":false}
+]

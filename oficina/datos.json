@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T04:54:00-05:00",
+ "actualizado": "2026-12-15T07:18:00-05:00",
  "resumen": {
   "videos_listos": 27,
   "dias_ventaja": 15,
@@ -8,8 +8,8 @@
   "creditos_elevenlabs_restantes": 17059,
   "creditos_elevenlabs_mes": 40000,
   "mejor_video": {
-   "num": "2",
-   "vistas": 1317
+   "num": "4",
+   "vistas": 4001
   },
   "canales_activos": 11,
   "cobertura": {
@@ -21,7 +21,9 @@
    "threads": "25 ene",
    "linkedin": "9 feb",
    "google_business": "9 mar"
-  }
+  },
+  "vistas_ayer": 2780,
+  "vistas_total": 18274
  },
  "objetivos": [
   {
@@ -34,7 +36,7 @@
   {
    "id": "viral",
    "texto": "Un video con 1.000.000 de vistas",
-   "actual": 1317,
+   "actual": 4001,
    "meta": 1000000,
    "unidad": "vistas"
   },
@@ -48,7 +50,7 @@
   {
    "id": "resenas",
    "texto": "Reseñas en Google",
-   "actual": 60,
+   "actual": 64,
    "meta": 100,
    "unidad": "reseñas"
   }
@@ -63,7 +65,7 @@
    "drive": "https://drive.google.com/file/d/17LwbBGpK9NlmS-vcOK2BcZxYQYpZRiik/view",
    "primera_publicacion": "10 dic",
    "estado": "Publicado",
-   "vistas_ig": 173
+   "vistas_ig": 177
   },
   {
    "num": "2",
@@ -74,7 +76,7 @@
    "drive": "https://drive.google.com/file/d/1sAfxGxFX4QtLvJKoNzsonTF78En6yAK9/view",
    "primera_publicacion": "11 dic",
    "estado": "Publicado",
-   "vistas_ig": 1317
+   "vistas_ig": 1350
   },
   {
    "num": "3",
@@ -85,7 +87,7 @@
    "drive": "https://drive.google.com/file/d/1ot9jfnM1qA86L013dO1y1Ky5ch7IGJn4/view",
    "primera_publicacion": "11 dic",
    "estado": "Publicado",
-   "vistas_ig": 1310
+   "vistas_ig": 1318
   },
   {
    "num": "4",
@@ -95,8 +97,8 @@
    "voz": "Nathalia",
    "drive": "https://drive.google.com/file/d/1biNiwUYTSTop8bQUo881QPF2WixCS99m/view",
    "primera_publicacion": "12 dic (YT/TikTok/FB) · IG se recupera dom 13 4:20",
-   "estado": "Programado",
-   "vistas_ig": null
+   "estado": "Publicado",
+   "vistas_ig": 1300
   },
   {
    "num": "5",
@@ -107,7 +109,7 @@
    "drive": "https://drive.google.com/file/d/1-fQV9gj2xVOu5QnWes8gdDNrc2t_LEij/view",
    "primera_publicacion": "12 dic",
    "estado": "Publicado",
-   "vistas_ig": null
+   "vistas_ig": 151
   },
   {
    "num": "6",
@@ -117,8 +119,8 @@
    "voz": "Daniela",
    "drive": "https://drive.google.com/file/d/1yk-C5rxgS_hYdlhcRI0ew4kyDXuiRH9Q/view",
    "primera_publicacion": "13 dic",
-   "estado": "Programado",
-   "vistas_ig": null
+   "estado": "Publicado",
+   "vistas_ig": 340
   },
   {
    "num": "7",
@@ -128,8 +130,8 @@
    "voz": "Daniela",
    "drive": "https://drive.google.com/file/d/1qrb3W-mij21J8P6AQVlrYmUCKUeHDn0_/view",
    "primera_publicacion": "13 dic",
-   "estado": "Programado",
-   "vistas_ig": null
+   "estado": "Publicado",
+   "vistas_ig": 1265
   },
   {
    "num": "8",
@@ -139,8 +141,8 @@
    "voz": "Daniela",
    "drive": "https://drive.google.com/file/d/1fN7xfe6IO_haEC_wE0Sha0UAOjbAR09N/view",
    "primera_publicacion": "14 dic",
-   "estado": "Programado",
-   "vistas_ig": null
+   "estado": "Publicado",
+   "vistas_ig": 149
   },
   {
    "num": "9",
@@ -150,8 +152,8 @@
    "voz": "Daniela",
    "drive": "https://drive.google.com/file/d/1ez0TfaNHNbuRsEtQBnr3eUXVhUkoGgw0/view",
    "primera_publicacion": "14 dic",
-   "estado": "Programado",
-   "vistas_ig": null
+   "estado": "Publicado",
+   "vistas_ig": 130
   },
   {
    "num": "10",
@@ -354,6 +356,13 @@
   }
  ],
  "bitacora": [
+  {
+   "fecha": "2026-12-15T07:18:00-05:00",
+   "quien": "analista",
+   "hecho": "Resumen diario enviado. Ayer (14 dic): ≈2.800 vistas (YouTube ≈1.650, Facebook ≈475, Instagram 446, TikTok ≈205) y todo lo programado se publicó. Mejor: #7 (menú sin $). Más flojo: #9 (página web en Google).",
+   "mejora": "Vistas por video actualizadas en el Sheets; 20 prospectos nuevos en la lista de ventas.",
+   "ventaja": 15
+  },
   {
    "fecha": "2026-12-15T04:54:00-05:00",
    "quien": "programador",
@@ -806,6 +815,12 @@
   }
  },
  "sugerencias": [
+  {
+   "de": "analista",
+   "fecha": "2026-12-15",
+   "texto": "En Instagram, los 3 Reels de más de 41 s (#1, #8 y #9) no pasan de 180 vistas, y 4 de los 6 de menos de 40 s pasan de 1.260. Son pocos videos para asegurarlo, pero el #11 (44 s) sale en YouTube el 18 dic y el #10 (43 s) el 17: se pueden acelerar un poco para dejarlos en menos de 40 s, sin gastar créditos, y comparar.",
+   "pregunta": "¿Acelero el #10 y el #11 para YouTube y los dejo en menos de 40 s?"
+  },
   {
    "de": "verificador",
    "fecha": "2026-12-15",

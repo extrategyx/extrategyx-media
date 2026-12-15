@@ -406,6 +406,25 @@
         "Shorts"
       ],
       "tiktok_caption": "¿Por qué en Crepes casi todas son mujeres? 🥞 91 % de su equipo en Colombia son mujeres 💛 ¿Cuál es tu plato favorito? Comenta 🐾 #crepesandwaffles #colombia #negocios #emprendedores #marketing #marcas #parati"
+    },
+    "026": {
+      "file": "princesa-026-cinco-estrellas.mp4",
+      "ig_caption": "¿Por qué 5 estrellas venden menos? ⭐🐶\n\nPorque nadie les cree 😅 Según el Spiegel Research Center (Universidad Northwestern), la gente es más propensa a comprar cuando la nota está entre 4,0 y 4,7. Cerca del 5,0, la compra baja: parece demasiado perfecto.\n\n😬 Y regalar un postre a cambio de una reseña está prohibido: Google la puede borrar.\n\n💡 En tu negocio: pide reseñas reales con un código QR y responde hasta las malas.\n\n📌 Guárdalo\n📤 Envíaselo a alguien que tenga negocio\n\n👇 ¿Tú qué lees primero: las buenas o las malas? Comenta 🐾 y Princesa te responde\n\n#reseñas #googlemaps #negocioslocales #marketingdigital #Extrategyx",
+      "ig_comment": "¿Qué analiza Princesa en el próximo? 🐶\nA) ¿Por qué Rappi es naranja? 🧡\nB) ¿Por qué Juan Valdez cobra más por el mismo tinto? ☕\n¡Vota aquí abajo! 👇",
+      "yt_title": "¿Cómo conseguir reseñas en Google? Por qué 5 estrellas venden menos #Shorts",
+      "yt_description": "¿Cómo conseguir reseñas en Google y por qué 5 estrellas venden menos? Pide reseñas reales con un enlace o código QR, nunca a cambio de regalos, y responde hasta las malas. Según el Spiegel Research Center de la Universidad Northwestern, la probabilidad de compra suele llegar a su punto más alto con notas entre 4,0 y 4,7, y empieza a bajar al acercarse a 5,0, porque parece demasiado bueno para ser verdad. (El estudio analizó productos vendidos en línea; la curva del video es ilustrativa.) Y ofrecer descuentos o productos gratis a cambio de reseñas está prohibido por Google, que las puede retirar.\n\nFuentes:\n- Spiegel Research Center, Northwestern University (2017): \"How Online Reviews Influence Sales\" (spiegel.medill.northwestern.edu).\n- Google, Ayuda del Perfil de Negocio: consejos para obtener opiniones (support.google.com/business/answer/3474122).\n- Google Maps, contenido prohibido y restringido: interacciones falsas (support.google.com/contributionpolicy/answer/7400114).\n\n👉 Suscríbete: Princesa, CEO de Extrategyx 🐶, explica un secreto de marketing en menos de 1 minuto.\n🌐 Páginas web, IA y marketing para negocios: extrategyx.com\n\n#reseñas #googlemaps #marketing",
+      "yt_tags": [
+        "cómo conseguir reseñas en Google",
+        "cómo pedir reseñas a mis clientes",
+        "reseñas de Google para negocios",
+        "código QR reseñas Google",
+        "por qué 5 estrellas venden menos",
+        "cómo responder reseñas negativas",
+        "SEO local",
+        "Extrategyx",
+        "Shorts"
+      ],
+      "tiktok_caption": "¿Por qué 5 estrellas venden menos? ⭐ Porque nadie les cree 😅 ¿Tú qué lees primero: las buenas o las malas? Comenta 🐾 #reseñas #negocios #emprendedores #marketingdigital #colombia #googlemaps #parati"
     }
   },
   "schedule": [
@@ -650,6 +669,18 @@
       "slot": "mediodia",
       "ig": null,
       "youtube": "025"
+    },
+    {
+      "date": "2026-12-29",
+      "slot": "noche",
+      "ig": "026",
+      "youtube": null
+    },
+    {
+      "date": "2027-01-01",
+      "slot": "mediodia",
+      "ig": null,
+      "youtube": "026"
     }
   ],
   "horarios": {

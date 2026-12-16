@@ -1423,6 +1423,24 @@
         "cuando": "2026-12-16 09:09",
         "id": 470621653,
         "nota": "recuperación: falló el 15 dic 13:13 (id 464175452); ya estaba reprogramado desde las 00:45"
+      },
+      {
+        "red": "tiktok",
+        "video": "029",
+        "cuando": "2027-01-01 18:18",
+        "id": 470854910
+      },
+      {
+        "red": "facebook",
+        "video": "029",
+        "cuando": "2027-01-02 18:18",
+        "id": 470854936
+      },
+      {
+        "red": "pinterest",
+        "video": "029",
+        "cuando": "2027-01-08 20:20",
+        "id": 470855757
       }
     ]
   },
@@ -1627,18 +1645,24 @@
         "threads": "2027-01-29",
         "gbp": "2027-03-16",
         "linkedin": "pendiente: par con el siguiente de servicio"
+      },
+      "029": {
+        "pin": "2027-01-08",
+        "threads": null,
+        "gbp": null,
+        "linkedin": null
       }
     },
     "cobertura": {
-      "instagram": "2026-12-31",
-      "tiktok": "2026-12-31",
-      "facebook": "2027-01-01",
-      "youtube": "2027-01-03",
-      "pinterest": "2027-01-07",
+      "instagram": "2027-01-01",
+      "tiktok": "2027-01-01",
+      "facebook": "2027-01-02",
+      "youtube": "2027-01-04",
+      "pinterest": "2027-01-08",
       "threads": "2027-01-29",
       "linkedin": "2027-02-16",
       "google_business": "2027-03-16",
-      "actualizado": "2026-12-16T04:23:55-05:00"
+      "actualizado": "2026-12-16T04:53:59-05:00"
     },
     "buffer_en_cola": 9
   },

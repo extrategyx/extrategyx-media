@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-16T04:23:55-05:00",
+ "actualizado": "2026-12-16T04:53:59-05:00",
  "resumen": {
-  "videos_listos": 28,
-  "dias_ventaja": 15,
-  "programado_hasta": "jue 31 dic",
+  "videos_listos": 29,
+  "dias_ventaja": 16,
+  "programado_hasta": "vie 1 ene",
   "objetivo_dias": 30,
-  "creditos_elevenlabs_restantes": 16593,
+  "creditos_elevenlabs_restantes": 16329,
   "creditos_elevenlabs_mes": 40000,
   "mejor_video": {
    "num": "4",
@@ -13,11 +13,11 @@
   },
   "canales_activos": 11,
   "cobertura": {
-   "instagram": "31 dic",
-   "tiktok": "31 dic",
-   "facebook": "1 ene",
-   "youtube": "3 ene",
-   "pinterest": "7 ene",
+   "instagram": "1 ene",
+   "tiktok": "1 ene",
+   "facebook": "2 ene",
+   "youtube": "4 ene",
+   "pinterest": "8 ene",
    "threads": "29 ene",
    "linkedin": "16 feb",
    "google_business": "16 mar"
@@ -29,7 +29,7 @@
   {
    "id": "ventaja",
    "texto": "30 días de contenido programado por adelantado",
-   "actual": 15,
+   "actual": 16,
    "meta": 30,
    "unidad": "días"
   },
@@ -363,9 +363,26 @@
    "drive": "https://drive.google.com/file/d/14hkCAqJ75HRVT4dkVMPhjWhzS-0e_mAU/view",
    "primera_publicacion": "31 dic",
    "estado": "Programado"
+  },
+  {
+   "num": "29",
+   "titulo": "¿Por qué la chocolatina Jet trae láminas?",
+   "serie": "Curiosidad",
+   "duracion_s": 34.5,
+   "voz": "Elisa María",
+   "drive": "https://drive.google.com/file/d/1ZKfo9UtsedGzVYqXlvdwX5EeAW7kn6Av/view",
+   "primera_publicacion": "1 ene",
+   "estado": "Programado"
   }
  ],
  "bitacora": [
+  {
+   "fecha": "2026-12-16T04:53:59-05:00",
+   "quien": "programador",
+   "hecho": "Turno 4:44: video #29 «¿Por qué la chocolatina Jet trae láminas?» (marcas por dentro · Colombia, 34,5 s, voz Elisa María = prueba A/B, 264 créditos, 1 sola toma). Programado: IG y TikTok vie 1 ene 18:18, FB sáb 2 ene 18:18, YouTube lun 4 ene 12:12, pin vie 8 ene 20:20.",
+   "mejora": "Álbum 3D con hojas que se doblan, láminas propias con brillo holográfico, alfombra infinita de láminas y sello que golpea la tarjeta.",
+   "ventaja": 16
+  },
   {
    "fecha": "2026-12-16T04:23:55-05:00",
    "quien": "verificador",

@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-16T04:46:03-05:00",
+ "actualizado": "2026-12-16T04:53:59-05:00",
  "empresa": "Extrategyx",
  "meta": {
   "texto": "30 días de contenido programado por adelantado",
-  "dias_ventaja": 15,
+  "dias_ventaja": 16,
   "objetivo": 30
  },
  "departamentos": [
@@ -33,8 +33,8 @@
      "nombre": "Animador",
      "rol": "Anima el video (menos de 40 s) y aplica la lista de mejoras",
      "horario": "2:22 y 4:44",
-     "estado": "trabajando",
-     "tarea": "Anima el video #029: ¿Por qué la chocolatina Jet trae láminas?"
+     "estado": "en espera",
+     "tarea": ""
     },
     {
      "id": "programador",
@@ -124,6 +124,11 @@
   }
  ],
  "actividad": [
+  {
+   "hora": "2026-12-16T04:53:59-05:00",
+   "agente": "programador",
+   "texto": "#029 «¿Por qué la chocolatina Jet trae láminas?» (34,5 s, voz Elisa María = prueba A/B) programado: IG/TikTok vie 1 ene, FB sáb 2, YT lun 4, pin vie 8 ene. Ventaja: 16 días."
+  },
   {
    "hora": "2026-12-16T04:46:03-05:00",
    "agente": "animador",
@@ -268,11 +273,6 @@
    "hora": "2026-12-13T16:34:14-05:00",
    "agente": "verificador",
    "texto": "Capitán Ojo recuperó 2 publicaciones de hoy 12:12: Instagram #006 (Reel por Windsor) y YouTube #005 (Short por Metricool 16:50)"
-  },
-  {
-   "hora": "2026-12-13T16:32:26-05:00",
-   "agente": "verificador",
-   "texto": "Capitán Ojo inicia el turno 4:20: revisa publicaciones del 12 y 13 dic"
   }
  ]
 }

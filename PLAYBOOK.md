@@ -256,6 +256,13 @@ Objetivo: que se vea completo de principio a fin y den ganas de repetirlo.
 - Aprendizajes: (1) `img.putalpha(255)` después de `particles()` quita los puntos negros del fondo; las sombras con transparencia van en capa aparte; (2) dentro del celular, letra ≥ 48 (≥ 100 si el celular va pequeño); (3) `price_tag` con montos largos necesita `w=680`; (4) en la imagen del pin, título de máximo 3 líneas (con 5, Princesa tapa el texto).
 - Programado: IG y TikTok jue 31 dic 18:18, FB vie 1 ene 18:18, YouTube dom 3 ene 12:12, pin jue 7 ene 20:20.
 
+### 029 – ¿Por qué la chocolatina Jet trae láminas? (16 dic)
+- Curiosidad · Marcas por dentro (Colombia), tras el #28 de servicio. **Voz Elisa María** (`Pzocg9GZr24gNfKRHiyy`, enérgica) = variable A/B de este video (prueba del 30 % del pool). 264 créditos, 37,0 s → atempo 1.10 → **34,5 s**. Guion de ~88 palabras; gancho de 7 palabras, completo en 2,5 s. Cierre con pregunta personal de nostalgia: "¿Cuál lámina nunca te salió?".
+- Fuentes: El Universal (24 oct 2012): más de 3.100 millones de láminas y más de 12 millones de álbumes desde 1962. Nunes y Drèze (2006), "The Endowed Progress Effect", Journal of Consumer Research 32(4), 504–512: 300 clientes de un lavadero de carros; tarjeta de 8 sellos vacía = 19 % la completó; de 10 con 2 puestos = 34 %. Los porcentajes salen de un resumen que cita el artículo (Coglode); el original no abrió. El estudio es de tarjetas, no de Jet (aclarado en YouTube).
+- Mejora visual vs #28: **álbum 3D con hojas que se doblan al pasar** (clase `Book` en `video29.py`: hoja curva por tiras en perspectiva, `flip()` y `slot()` para saber dónde cae cada casilla); **9 láminas ilustradas propias con brillo holográfico** (`sticker()`); `card3d()` gira cualquier capa en perspectiva; alfombra infinita de láminas (`carpet()`); autolavado con rodillos y espuma; sello que golpea (`stamp()`); torres de tarjetas 19 vs 34. Final = misma chocolatina (loop). Sin logo, empaque ni láminas de la marca.
+- Aprendizajes: (1) las tarjetas que giran 360° muestran casi siempre el reverso: que oscilen ±58° y solo 1 de cada 5 dé la vuelta; (2) un contador que sube al lado de un año que también sube parece un dato anual falso: dejar fijo el rango de años; (3) la X roja sobre un objeto rojo necesita borde blanco; (4) en `carousel.py`, un *resaltado* de varias palabras que cae entre dos líneas invierte los colores: marcar cada palabra por separado; (5) esta voz es más lenta: con ella, guion de ≤ 80 palabras.
+- Programado: IG y TikTok vie 1 ene 18:18, FB sáb 2 ene 18:18, YouTube lun 4 ene 12:12, pin vie 8 ene 20:20.
+
 ## Resultados A/B
 | Fecha | Video | Variable | Valor | Retención 3 s | Vistas 48 h | Comentarios | Conclusión |
 |---|---|---|---|---|---|---|---|
@@ -267,3 +274,4 @@ Objetivo: que se vea completo de principio a fin y den ganas de repetirlo.
 | 15 dic | #26 | Cierre | Pregunta de dos opciones ("¿buenas o malas?"); voz Nathalia = control | — | — | — | Pendiente: comparar comentarios vs #24 (misma voz, cierre sí/no) y #22 (pregunta abierta) |
 | 15 dic | #27 | Voz | Lina (pool colombiano; prueba 30 %) | — | — | — | Pendiente: comparar con Nathalia (#22, #24, #26), Sofía (#23) y Marcela (#25) |
 | 16 dic | #28 | Velocidad de voz | 1.12 (voz Nathalia = control) | — | — | — | Pendiente: comparar retención y % visto vs #22, #24 y #26 (misma voz, 1.0–1.04) |
+| 16 dic | #29 | Voz | Elisa María (pool colombiano; prueba 30 %) | — | — | — | Pendiente: comparar con Nathalia (#22, #24, #26), Sofía (#23), Marcela (#25) y Lina (#27) |

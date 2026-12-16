@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T02:31:09-05:00",
+  "actualizado": "2026-12-16T04:21:36-05:00",
   "empresa": "Extrategyx",
   "meta": {
     "texto": "30 días de contenido programado por adelantado",
@@ -41,8 +41,8 @@
           "nombre": "Programador de redes",
           "rol": "Deja cada video programado en todas las redes",
           "horario": "2:22 y 4:44",
-          "estado": "en espera",
-          "tarea": ""
+          "estado": "trabajando",
+          "tarea": "Threads, Google Business y LinkedIn de #025, #027 y #028"
         },
         {
           "id": "publicador",
@@ -81,8 +81,8 @@
           "nombre": "Capitán Ojo",
           "rol": "Recupera lo que no se publicó y distribuye infografías y posts en todas las redes",
           "horario": "4:20",
-          "estado": "en espera",
-          "tarea": ""
+          "estado": "trabajando",
+          "tarea": "Revisa publicaciones del 15 y 16 dic"
         }
       ]
     },
@@ -124,6 +124,11 @@
     }
   ],
   "actividad": [
+    {
+      "hora": "2026-12-16T04:21:36-05:00",
+      "agente": "verificador",
+      "texto": "Capitán Ojo empezó la ronda de las 4:20: revisa publicaciones del 15 y 16 dic"
+    },
     {
       "hora": "2026-12-16T02:31:09-05:00",
       "agente": "programador",
@@ -268,11 +273,6 @@
       "hora": "2026-12-13T04:52:12-05:00",
       "agente": "programador",
       "texto": "Turno 4:44 terminado: #018 «¿La IA sirve para tu negocio?» (35,7 s, voz Kate) programado en IG, TikTok, FB, YouTube y Pinterest. Ventaja: 8 días. Todo el equipo en espera."
-    },
-    {
-      "hora": "2026-12-13T04:46:00-05:00",
-      "agente": "guionista",
-      "texto": "Turno 4:44: ventaja 7 días (<30) → #018 «¿La IA sirve para tu negocio?» (estudio Harvard/BCG). Voz: Kate."
     }
   ]
 }

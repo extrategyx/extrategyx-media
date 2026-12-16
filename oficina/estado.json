@@ -1,278 +1,278 @@
 {
-  "actualizado": "2026-12-16T04:23:55-05:00",
-  "empresa": "Extrategyx",
-  "meta": {
-    "texto": "30 días de contenido programado por adelantado",
-    "dias_ventaja": 15,
-    "objetivo": 30
+ "actualizado": "2026-12-16T04:46:03-05:00",
+ "empresa": "Extrategyx",
+ "meta": {
+  "texto": "30 días de contenido programado por adelantado",
+  "dias_ventaja": 15,
+  "objetivo": 30
+ },
+ "departamentos": [
+  {
+   "id": "inbound",
+   "nombre": "Creación y publicación orgánica (Inbound)",
+   "color": "#FFD23F",
+   "agentes": [
+    {
+     "id": "guionista",
+     "nombre": "Guionista",
+     "rol": "Elige tema, verifica datos y escribe el guion",
+     "horario": "2:22 y 4:44",
+     "estado": "en espera",
+     "tarea": ""
+    },
+    {
+     "id": "voz",
+     "nombre": "Voz",
+     "rol": "Graba la voz de Princesa (prueba A/B de voces)",
+     "horario": "2:22 y 4:44",
+     "estado": "en espera",
+     "tarea": ""
+    },
+    {
+     "id": "animador",
+     "nombre": "Animador",
+     "rol": "Anima el video (menos de 40 s) y aplica la lista de mejoras",
+     "horario": "2:22 y 4:44",
+     "estado": "trabajando",
+     "tarea": "Anima el video #029: ¿Por qué la chocolatina Jet trae láminas?"
+    },
+    {
+     "id": "programador",
+     "nombre": "Programador de redes",
+     "rol": "Deja cada video programado en todas las redes",
+     "horario": "2:22 y 4:44",
+     "estado": "en espera",
+     "tarea": ""
+    },
+    {
+     "id": "publicador",
+     "nombre": "Publicador",
+     "rol": "Publica en Instagram y YouTube",
+     "horario": "12:12 y 18:18",
+     "estado": "en espera",
+     "tarea": ""
+    },
+    {
+     "id": "comunidad",
+     "nombre": "Comunidad (Princesa)",
+     "rol": "Responde comentarios",
+     "horario": "19:19",
+     "estado": "en espera",
+     "tarea": ""
+    },
+    {
+     "id": "local",
+     "nombre": "Google Business",
+     "rol": "Publica tips y responde reseñas",
+     "horario": "mar y vie 10:10",
+     "estado": "en espera",
+     "tarea": ""
+    },
+    {
+     "id": "analista",
+     "nombre": "Analista",
+     "rol": "Reporte semanal: qué ganó y qué cambiar",
+     "horario": "dom 17:17",
+     "estado": "en espera",
+     "tarea": ""
+    },
+    {
+     "id": "verificador",
+     "nombre": "Capitán Ojo",
+     "rol": "Recupera lo que no se publicó y distribuye infografías y posts en todas las redes",
+     "horario": "4:20",
+     "estado": "en espera",
+     "tarea": ""
+    }
+   ]
   },
-  "departamentos": [
+  {
+   "id": "ventas",
+   "nombre": "Ventas",
+   "color": "#E63946",
+   "agentes": [],
+   "proximamente": true
+  },
+  {
+   "id": "clientes",
+   "nombre": "Servicio al cliente",
+   "color": "#4CC9F0",
+   "agentes": [],
+   "proximamente": true
+  },
+  {
+   "id": "web",
+   "nombre": "Web y SEO (blog automático)",
+   "color": "#2EC4B6",
+   "agentes": [
     {
-      "id": "inbound",
-      "nombre": "Creación y publicación orgánica (Inbound)",
-      "color": "#FFD23F",
-      "agentes": [
-        {
-          "id": "guionista",
-          "nombre": "Guionista",
-          "rol": "Elige tema, verifica datos y escribe el guion",
-          "horario": "2:22 y 4:44",
-          "estado": "en espera",
-          "tarea": ""
-        },
-        {
-          "id": "voz",
-          "nombre": "Voz",
-          "rol": "Graba la voz de Princesa (prueba A/B de voces)",
-          "horario": "2:22 y 4:44",
-          "estado": "en espera",
-          "tarea": ""
-        },
-        {
-          "id": "animador",
-          "nombre": "Animador",
-          "rol": "Anima el video (menos de 40 s) y aplica la lista de mejoras",
-          "horario": "2:22 y 4:44",
-          "estado": "en espera",
-          "tarea": ""
-        },
-        {
-          "id": "programador",
-          "nombre": "Programador de redes",
-          "rol": "Deja cada video programado en todas las redes",
-          "horario": "2:22 y 4:44",
-          "estado": "en espera",
-          "tarea": ""
-        },
-        {
-          "id": "publicador",
-          "nombre": "Publicador",
-          "rol": "Publica en Instagram y YouTube",
-          "horario": "12:12 y 18:18",
-          "estado": "en espera",
-          "tarea": ""
-        },
-        {
-          "id": "comunidad",
-          "nombre": "Comunidad (Princesa)",
-          "rol": "Responde comentarios",
-          "horario": "19:19",
-          "estado": "en espera",
-          "tarea": ""
-        },
-        {
-          "id": "local",
-          "nombre": "Google Business",
-          "rol": "Publica tips y responde reseñas",
-          "horario": "mar y vie 10:10",
-          "estado": "en espera",
-          "tarea": ""
-        },
-        {
-          "id": "analista",
-          "nombre": "Analista",
-          "rol": "Reporte semanal: qué ganó y qué cambiar",
-          "horario": "dom 17:17",
-          "estado": "en espera",
-          "tarea": ""
-        },
-        {
-          "id": "verificador",
-          "nombre": "Capitán Ojo",
-          "rol": "Recupera lo que no se publicó y distribuye infografías y posts en todas las redes",
-          "horario": "4:20",
-          "estado": "en espera",
-          "tarea": ""
-        }
-      ]
-    },
-    {
-      "id": "ventas",
-      "nombre": "Ventas",
-      "color": "#E63946",
-      "agentes": [],
-      "proximamente": true
-    },
-    {
-      "id": "clientes",
-      "nombre": "Servicio al cliente",
-      "color": "#4CC9F0",
-      "agentes": [],
-      "proximamente": true
-    },
-    {
-      "id": "web",
-      "nombre": "Web y SEO (blog automático)",
-      "color": "#2EC4B6",
-      "agentes": [
-        {
-          "id": "blog",
-          "nombre": "Redactor del blog",
-          "rol": "Publica artículos 2 veces por semana",
-          "horario": "2 veces por semana",
-          "estado": "en espera",
-          "tarea": ""
-        }
-      ]
-    },
-    {
-      "id": "finanzas",
-      "nombre": "Administración y finanzas",
-      "color": "#9B5DE5",
-      "agentes": [],
-      "proximamente": true
+     "id": "blog",
+     "nombre": "Redactor del blog",
+     "rol": "Publica artículos 2 veces por semana",
+     "horario": "2 veces por semana",
+     "estado": "en espera",
+     "tarea": ""
     }
-  ],
-  "actividad": [
-    {
-      "hora": "2026-12-16T04:23:55-05:00",
-      "agente": "programador",
-      "texto": "Mapachín programó 5 piezas: Threads #027 y #028 (hasta 29 ene), Google Business #027 y #028 (hasta 16 mar) y carrusel de LinkedIn #025+#027 (16 feb)"
-    },
-    {
-      "hora": "2026-12-16T04:23:55-05:00",
-      "agente": "verificador",
-      "texto": "Capitán Ojo: el 15 dic salió todo menos el Threads del #009, que ya está reprogramado para hoy 9:09"
-    },
-    {
-      "hora": "2026-12-16T04:21:36-05:00",
-      "agente": "verificador",
-      "texto": "Capitán Ojo empezó la ronda de las 4:20: revisa publicaciones del 15 y 16 dic"
-    },
-    {
-      "hora": "2026-12-16T02:31:09-05:00",
-      "agente": "programador",
-      "texto": "#028 «¿Por qué tus clientes te dejan en visto?» (31,2 s, voz Nathalia, A/B velocidad 1.12) programado: IG/TikTok jue 31, FB vie 1 ene, YT dom 3 ene, pin jue 7 ene. Ventaja: 15 días."
-    },
-    {
-      "hora": "2026-12-16T02:23:54-05:00",
-      "agente": "guionista",
-      "texto": "Empieza turno 2:22: video #028 «¿Por qué tus clientes te dejan en visto?» (estudio en Harvard Business Review), voz Nathalia"
-    },
-    {
-      "hora": "2026-12-15T04:52:06-05:00",
-      "agente": "programador",
-      "texto": "#027 «¿Cómo gana plata Nequi, si es gratis?» (30,3 s, voz Lina = prueba A/B) programado: IG/TikTok mié 30, FB jue 31, YT sáb 2 ene, pin mié 6 ene. Ventaja: 15 días."
-    },
-    {
-      "hora": "2026-12-15T04:46:01-05:00",
-      "agente": "guionista",
-      "texto": "Empieza turno 4:44: video #027 «¿Cómo gana plata Nequi, si es gratis?», voz Lina (prueba A/B)"
-    },
-    {
-      "hora": "2026-12-15T04:24:20-05:00",
-      "agente": "programador",
-      "texto": "Mapachín programó 15 piezas: Threads #021 a #026 (hasta 25 ene), Google Business #021 a #026 (hasta 9 mar) y 3 carruseles de LinkedIn (26 ene, 2 y 9 feb)"
-    },
-    {
-      "hora": "2026-12-15T04:24:20-05:00",
-      "agente": "verificador",
-      "texto": "Capitán Ojo: nada que recuperar, el 14 dic salió completo en todas las redes"
-    },
-    {
-      "hora": "2026-12-15T04:21:57-05:00",
-      "agente": "verificador",
-      "texto": "Capitán Ojo empezó la ronda de las 4:20: revisa publicaciones del 14 y 15 dic"
-    },
-    {
-      "hora": "2026-12-15T02:32:00-05:00",
-      "agente": "programador",
-      "texto": "#026 «¿Por qué 5 estrellas venden menos?» (30,6 s, voz Nathalia, cierre A/B «¿buenas o malas?») programado: IG/TikTok mar 29, FB mié 30, YT vie 1 ene, pin mar 5 ene. Ventaja: 14 días."
-    },
-    {
-      "hora": "2026-12-14T19:15:00-05:00",
-      "agente": "programador",
-      "texto": "#025 «¿Por qué en Crepes casi todas son mujeres?» (voz Marcela, prueba A/B) programado: IG/TikTok lun 28, FB mar 29, YT jue 31, pin lun 4 ene. Ventaja: 14 días."
-    },
-    {
-      "hora": "2026-12-14T19:10:00-05:00",
-      "agente": "programador",
-      "texto": "#024 «¿Por qué tu negocio no sale en Google Maps?» listo y programado (IG/TikTok dom 27, FB lun 28, YT mié 30, pin dom 3 ene). Ventaja: 13 días."
-    },
-    {
-      "hora": "2026-12-14T13:42:00-05:00",
-      "agente": "programador",
-      "texto": "Video #23 «¿Por qué la tienda de barrio no se muere?» (30,2 s, voz Sofía) programado: IG/TikTok sáb 26, FB dom 27, YouTube mar 29, pin sáb 2 ene. Ventaja: 12 días"
-    },
-    {
-      "hora": "2026-12-14T13:35:00-05:00",
-      "agente": "programador",
-      "texto": "Video #22 «¿Por qué el D1 es tan barato?» (29,4 s, voz Nathalia) programado: IG/TikTok vie 25, FB sáb 26, YouTube lun 28, pin vie 1 ene."
-    },
-    {
-      "hora": "2026-12-14T04:52:00-05:00",
-      "agente": "programador",
-      "texto": "Mapachín programó el #21 (IG/TikTok jue 24, FB vie 25, YouTube dom 27, pin jue 31). Ventaja: 10 días"
-    },
-    {
-      "hora": "2026-12-14T04:46:01-05:00",
-      "agente": "guionista",
-      "texto": "Guionista: turno 4:44, ventaja 9 días → #21 «¿Se puede crear una página web con IA?» (Lindgaard 2006, Stanford 2002)"
-    },
-    {
-      "hora": "2026-12-14T04:22:07-05:00",
-      "agente": "verificador",
-      "texto": "Capitán Ojo: nada que recuperar, el 13 dic salió completo en todas las redes"
-    },
-    {
-      "hora": "2026-12-14T04:22:07-05:00",
-      "agente": "programador",
-      "texto": "Mapachín programó el #20 en Threads (lun 11 ene 13:13) y Google Business (mar 16 feb 10:10)"
-    },
-    {
-      "hora": "2026-12-14T04:21:08-05:00",
-      "agente": "verificador",
-      "texto": "Capitán Ojo empezó la ronda de las 4:20: revisa publicaciones del 13 y 14 dic"
-    },
-    {
-      "hora": "2026-12-14T02:40:00-05:00",
-      "agente": "programador",
-      "texto": "Video #20 (tarjeta vs efectivo) programado: IG/TikTok 23 dic, FB 24 dic, YouTube 26 dic, pin 30 dic"
-    },
-    {
-      "hora": "2026-12-14T02:30:00-05:00",
-      "agente": "animador",
-      "texto": "Pulpi Pixel animó el #20: martillo de subasta con sacudida de cámara y dolorímetro (33,5 s)"
-    },
-    {
-      "hora": "2026-12-14T02:24:00-05:00",
-      "agente": "voz",
-      "texto": "Lorenza grabó el #20 con Daniela (control del A/B, 240 créditos, 1 toma)"
-    },
-    {
-      "hora": "2026-12-14T02:23:00-05:00",
-      "agente": "guionista",
-      "texto": "Don Plumas verificó la fuente del #20: Prelec y Simester 2001 (MIT)"
-    },
-    {
-      "hora": "2026-12-13T16:59:03-05:00",
-      "agente": "verificador",
-      "texto": "Capitán Ojo armó el borrador de la 1ª recopilación horizontal «5 trucos de psicología de precios» (3:21). Espera el visto bueno de Santiago para programarla el dom 20 dic 12:02"
-    },
-    {
-      "hora": "2026-12-13T16:35:47-05:00",
-      "agente": "verificador",
-      "texto": "Turno 4:20 terminado. Cobertura: IG/TikTok 22 dic, FB 23 dic, YT 25 dic, Pinterest 29 dic, Threads 8 ene, LinkedIn 19 ene, Google Business 12 feb"
-    },
-    {
-      "hora": "2026-12-13T16:35:47-05:00",
-      "agente": "programador",
-      "texto": "Mapachín programó: pin #010 (29 dic), Threads #018/#019 (6 y 8 ene), Google Business #018/#019 (9 y 12 feb), LinkedIn #018 (19 ene)"
-    },
-    {
-      "hora": "2026-12-13T16:34:14-05:00",
-      "agente": "verificador",
-      "texto": "Capitán Ojo recuperó 2 publicaciones de hoy 12:12: Instagram #006 (Reel por Windsor) y YouTube #005 (Short por Metricool 16:50)"
-    },
-    {
-      "hora": "2026-12-13T16:32:26-05:00",
-      "agente": "verificador",
-      "texto": "Capitán Ojo inicia el turno 4:20: revisa publicaciones del 12 y 13 dic"
-    },
-    {
-      "hora": "2026-12-13T16:22:31-05:00",
-      "agente": "programador",
-      "texto": "Turno 2:22 terminado: #019 «¿Por qué te dan un dulce con la cuenta?» (32,3 s, voz Princesa) programado en IG, TikTok, FB, YouTube y Pinterest. Ventaja: 9 días. Todo el equipo en espera."
-    }
-  ]
+   ]
+  },
+  {
+   "id": "finanzas",
+   "nombre": "Administración y finanzas",
+   "color": "#9B5DE5",
+   "agentes": [],
+   "proximamente": true
+  }
+ ],
+ "actividad": [
+  {
+   "hora": "2026-12-16T04:46:03-05:00",
+   "agente": "animador",
+   "texto": "Empieza turno 4:44: video #029 «¿Por qué la chocolatina Jet trae láminas?», voz Elisa María (prueba A/B)"
+  },
+  {
+   "hora": "2026-12-16T04:23:55-05:00",
+   "agente": "programador",
+   "texto": "Mapachín programó 5 piezas: Threads #027 y #028 (hasta 29 ene), Google Business #027 y #028 (hasta 16 mar) y carrusel de LinkedIn #025+#027 (16 feb)"
+  },
+  {
+   "hora": "2026-12-16T04:23:55-05:00",
+   "agente": "verificador",
+   "texto": "Capitán Ojo: el 15 dic salió todo menos el Threads del #009, que ya está reprogramado para hoy 9:09"
+  },
+  {
+   "hora": "2026-12-16T04:21:36-05:00",
+   "agente": "verificador",
+   "texto": "Capitán Ojo empezó la ronda de las 4:20: revisa publicaciones del 15 y 16 dic"
+  },
+  {
+   "hora": "2026-12-16T02:31:09-05:00",
+   "agente": "programador",
+   "texto": "#028 «¿Por qué tus clientes te dejan en visto?» (31,2 s, voz Nathalia, A/B velocidad 1.12) programado: IG/TikTok jue 31, FB vie 1 ene, YT dom 3 ene, pin jue 7 ene. Ventaja: 15 días."
+  },
+  {
+   "hora": "2026-12-16T02:23:54-05:00",
+   "agente": "guionista",
+   "texto": "Empieza turno 2:22: video #028 «¿Por qué tus clientes te dejan en visto?» (estudio en Harvard Business Review), voz Nathalia"
+  },
+  {
+   "hora": "2026-12-15T04:52:06-05:00",
+   "agente": "programador",
+   "texto": "#027 «¿Cómo gana plata Nequi, si es gratis?» (30,3 s, voz Lina = prueba A/B) programado: IG/TikTok mié 30, FB jue 31, YT sáb 2 ene, pin mié 6 ene. Ventaja: 15 días."
+  },
+  {
+   "hora": "2026-12-15T04:46:01-05:00",
+   "agente": "guionista",
+   "texto": "Empieza turno 4:44: video #027 «¿Cómo gana plata Nequi, si es gratis?», voz Lina (prueba A/B)"
+  },
+  {
+   "hora": "2026-12-15T04:24:20-05:00",
+   "agente": "programador",
+   "texto": "Mapachín programó 15 piezas: Threads #021 a #026 (hasta 25 ene), Google Business #021 a #026 (hasta 9 mar) y 3 carruseles de LinkedIn (26 ene, 2 y 9 feb)"
+  },
+  {
+   "hora": "2026-12-15T04:24:20-05:00",
+   "agente": "verificador",
+   "texto": "Capitán Ojo: nada que recuperar, el 14 dic salió completo en todas las redes"
+  },
+  {
+   "hora": "2026-12-15T04:21:57-05:00",
+   "agente": "verificador",
+   "texto": "Capitán Ojo empezó la ronda de las 4:20: revisa publicaciones del 14 y 15 dic"
+  },
+  {
+   "hora": "2026-12-15T02:32:00-05:00",
+   "agente": "programador",
+   "texto": "#026 «¿Por qué 5 estrellas venden menos?» (30,6 s, voz Nathalia, cierre A/B «¿buenas o malas?») programado: IG/TikTok mar 29, FB mié 30, YT vie 1 ene, pin mar 5 ene. Ventaja: 14 días."
+  },
+  {
+   "hora": "2026-12-14T19:15:00-05:00",
+   "agente": "programador",
+   "texto": "#025 «¿Por qué en Crepes casi todas son mujeres?» (voz Marcela, prueba A/B) programado: IG/TikTok lun 28, FB mar 29, YT jue 31, pin lun 4 ene. Ventaja: 14 días."
+  },
+  {
+   "hora": "2026-12-14T19:10:00-05:00",
+   "agente": "programador",
+   "texto": "#024 «¿Por qué tu negocio no sale en Google Maps?» listo y programado (IG/TikTok dom 27, FB lun 28, YT mié 30, pin dom 3 ene). Ventaja: 13 días."
+  },
+  {
+   "hora": "2026-12-14T13:42:00-05:00",
+   "agente": "programador",
+   "texto": "Video #23 «¿Por qué la tienda de barrio no se muere?» (30,2 s, voz Sofía) programado: IG/TikTok sáb 26, FB dom 27, YouTube mar 29, pin sáb 2 ene. Ventaja: 12 días"
+  },
+  {
+   "hora": "2026-12-14T13:35:00-05:00",
+   "agente": "programador",
+   "texto": "Video #22 «¿Por qué el D1 es tan barato?» (29,4 s, voz Nathalia) programado: IG/TikTok vie 25, FB sáb 26, YouTube lun 28, pin vie 1 ene."
+  },
+  {
+   "hora": "2026-12-14T04:52:00-05:00",
+   "agente": "programador",
+   "texto": "Mapachín programó el #21 (IG/TikTok jue 24, FB vie 25, YouTube dom 27, pin jue 31). Ventaja: 10 días"
+  },
+  {
+   "hora": "2026-12-14T04:46:01-05:00",
+   "agente": "guionista",
+   "texto": "Guionista: turno 4:44, ventaja 9 días → #21 «¿Se puede crear una página web con IA?» (Lindgaard 2006, Stanford 2002)"
+  },
+  {
+   "hora": "2026-12-14T04:22:07-05:00",
+   "agente": "verificador",
+   "texto": "Capitán Ojo: nada que recuperar, el 13 dic salió completo en todas las redes"
+  },
+  {
+   "hora": "2026-12-14T04:22:07-05:00",
+   "agente": "programador",
+   "texto": "Mapachín programó el #20 en Threads (lun 11 ene 13:13) y Google Business (mar 16 feb 10:10)"
+  },
+  {
+   "hora": "2026-12-14T04:21:08-05:00",
+   "agente": "verificador",
+   "texto": "Capitán Ojo empezó la ronda de las 4:20: revisa publicaciones del 13 y 14 dic"
+  },
+  {
+   "hora": "2026-12-14T02:40:00-05:00",
+   "agente": "programador",
+   "texto": "Video #20 (tarjeta vs efectivo) programado: IG/TikTok 23 dic, FB 24 dic, YouTube 26 dic, pin 30 dic"
+  },
+  {
+   "hora": "2026-12-14T02:30:00-05:00",
+   "agente": "animador",
+   "texto": "Pulpi Pixel animó el #20: martillo de subasta con sacudida de cámara y dolorímetro (33,5 s)"
+  },
+  {
+   "hora": "2026-12-14T02:24:00-05:00",
+   "agente": "voz",
+   "texto": "Lorenza grabó el #20 con Daniela (control del A/B, 240 créditos, 1 toma)"
+  },
+  {
+   "hora": "2026-12-14T02:23:00-05:00",
+   "agente": "guionista",
+   "texto": "Don Plumas verificó la fuente del #20: Prelec y Simester 2001 (MIT)"
+  },
+  {
+   "hora": "2026-12-13T16:59:03-05:00",
+   "agente": "verificador",
+   "texto": "Capitán Ojo armó el borrador de la 1ª recopilación horizontal «5 trucos de psicología de precios» (3:21). Espera el visto bueno de Santiago para programarla el dom 20 dic 12:02"
+  },
+  {
+   "hora": "2026-12-13T16:35:47-05:00",
+   "agente": "verificador",
+   "texto": "Turno 4:20 terminado. Cobertura: IG/TikTok 22 dic, FB 23 dic, YT 25 dic, Pinterest 29 dic, Threads 8 ene, LinkedIn 19 ene, Google Business 12 feb"
+  },
+  {
+   "hora": "2026-12-13T16:35:47-05:00",
+   "agente": "programador",
+   "texto": "Mapachín programó: pin #010 (29 dic), Threads #018/#019 (6 y 8 ene), Google Business #018/#019 (9 y 12 feb), LinkedIn #018 (19 ene)"
+  },
+  {
+   "hora": "2026-12-13T16:34:14-05:00",
+   "agente": "verificador",
+   "texto": "Capitán Ojo recuperó 2 publicaciones de hoy 12:12: Instagram #006 (Reel por Windsor) y YouTube #005 (Short por Metricool 16:50)"
+  },
+  {
+   "hora": "2026-12-13T16:32:26-05:00",
+   "agente": "verificador",
+   "texto": "Capitán Ojo inicia el turno 4:20: revisa publicaciones del 12 y 13 dic"
+  }
+ ]
 }

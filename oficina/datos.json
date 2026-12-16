@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T04:53:59-05:00",
+ "actualizado": "2026-12-16T07:24:37-05:00",
  "resumen": {
   "videos_listos": 29,
   "dias_ventaja": 16,
@@ -9,7 +9,7 @@
   "creditos_elevenlabs_mes": 40000,
   "mejor_video": {
    "num": "4",
-   "vistas": 4001
+   "vistas": 4019
   },
   "canales_activos": 11,
   "cobertura": {
@@ -22,8 +22,9 @@
    "linkedin": "16 feb",
    "google_business": "16 mar"
   },
-  "vistas_ayer": 2780,
-  "vistas_total": 18274
+  "vistas_ayer": 2218,
+  "vistas_total": 20613,
+  "vistas_ayer_pct": -23
  },
  "objetivos": [
   {
@@ -36,7 +37,7 @@
   {
    "id": "viral",
    "texto": "Un video con 1.000.000 de vistas",
-   "actual": 4001,
+   "actual": 4019,
    "meta": 1000000,
    "unidad": "vistas"
   },
@@ -50,7 +51,7 @@
   {
    "id": "resenas",
    "texto": "Reseñas en Google",
-   "actual": 64,
+   "actual": 65,
    "meta": 100,
    "unidad": "reseñas"
   }
@@ -65,7 +66,7 @@
    "drive": "https://drive.google.com/file/d/17LwbBGpK9NlmS-vcOK2BcZxYQYpZRiik/view",
    "primera_publicacion": "10 dic",
    "estado": "Publicado",
-   "vistas_ig": 177
+   "vistas_ig": 179
   },
   {
    "num": "2",
@@ -76,7 +77,7 @@
    "drive": "https://drive.google.com/file/d/1sAfxGxFX4QtLvJKoNzsonTF78En6yAK9/view",
    "primera_publicacion": "11 dic",
    "estado": "Publicado",
-   "vistas_ig": 1350
+   "vistas_ig": 1353
   },
   {
    "num": "3",
@@ -87,7 +88,7 @@
    "drive": "https://drive.google.com/file/d/1ot9jfnM1qA86L013dO1y1Ky5ch7IGJn4/view",
    "primera_publicacion": "11 dic",
    "estado": "Publicado",
-   "vistas_ig": 1318
+   "vistas_ig": 1321
   },
   {
    "num": "4",
@@ -98,7 +99,7 @@
    "drive": "https://drive.google.com/file/d/1biNiwUYTSTop8bQUo881QPF2WixCS99m/view",
    "primera_publicacion": "12 dic (YT/TikTok/FB) · IG se recupera dom 13 4:20",
    "estado": "Publicado",
-   "vistas_ig": 1300
+   "vistas_ig": 1304
   },
   {
    "num": "5",
@@ -109,7 +110,7 @@
    "drive": "https://drive.google.com/file/d/1-fQV9gj2xVOu5QnWes8gdDNrc2t_LEij/view",
    "primera_publicacion": "12 dic",
    "estado": "Publicado",
-   "vistas_ig": 151
+   "vistas_ig": 152
   },
   {
    "num": "6",
@@ -120,7 +121,7 @@
    "drive": "https://drive.google.com/file/d/1yk-C5rxgS_hYdlhcRI0ew4kyDXuiRH9Q/view",
    "primera_publicacion": "13 dic",
    "estado": "Publicado",
-   "vistas_ig": 340
+   "vistas_ig": 344
   },
   {
    "num": "7",
@@ -131,7 +132,7 @@
    "drive": "https://drive.google.com/file/d/1qrb3W-mij21J8P6AQVlrYmUCKUeHDn0_/view",
    "primera_publicacion": "13 dic",
    "estado": "Publicado",
-   "vistas_ig": 1265
+   "vistas_ig": 1266
   },
   {
    "num": "8",
@@ -142,7 +143,7 @@
    "drive": "https://drive.google.com/file/d/1fN7xfe6IO_haEC_wE0Sha0UAOjbAR09N/view",
    "primera_publicacion": "14 dic",
    "estado": "Publicado",
-   "vistas_ig": 149
+   "vistas_ig": 161
   },
   {
    "num": "9",
@@ -153,7 +154,7 @@
    "drive": "https://drive.google.com/file/d/1ez0TfaNHNbuRsEtQBnr3eUXVhUkoGgw0/view",
    "primera_publicacion": "14 dic",
    "estado": "Publicado",
-   "vistas_ig": 130
+   "vistas_ig": 131
   },
   {
    "num": "10",
@@ -163,8 +164,8 @@
    "voz": "Daniela",
    "drive": "https://drive.google.com/file/d/1LJ4ag84b69hYJtAAVHHhsQdaap923TO_/view",
    "primera_publicacion": "15 dic",
-   "estado": "Programado",
-   "vistas_ig": null
+   "estado": "Publicado",
+   "vistas_ig": 140
   },
   {
    "num": "11",
@@ -174,8 +175,8 @@
    "voz": "Daniela",
    "drive": "https://drive.google.com/file/d/1iakDZ6JLk9tFEjF0SDHg43T3xaa3qf9k/view",
    "primera_publicacion": "15 dic",
-   "estado": "Programado",
-   "vistas_ig": null
+   "estado": "Publicado",
+   "vistas_ig": 85
   },
   {
    "num": "12",
@@ -376,6 +377,13 @@
   }
  ],
  "bitacora": [
+  {
+   "fecha": "2026-12-16T07:24:37-05:00",
+   "quien": "analista",
+   "hecho": "Resumen diario ampliado enviado. Ayer (15 dic): ≈2.220 vistas, −23 % vs. el lunes (YouTube ≈1.227, Facebook 455, TikTok 283, Instagram 253). Mejor: #8 (tiendas que huelen rico). Más flojo: #11 (web o landing).",
+   "mejora": "Pestaña nueva de crecimiento diario por red; la Maratón ya incluye los videos #20 a #29.",
+   "ventaja": 16
+  },
   {
    "fecha": "2026-12-16T04:53:59-05:00",
    "quien": "programador",
@@ -865,6 +873,12 @@
   }
  },
  "sugerencias": [
+  {
+   "de": "analista",
+   "fecha": "2026-12-16",
+   "texto": "Los 2 videos de servicio publicados en Instagram son los que más gente pierden en los primeros 3 segundos: #9 (48 %) y #11 (64 %). Los de curiosidad pierden entre 22 % y 40 %. Los próximos de servicio podrían abrir con una escena cotidiana (un cliente que se va de la tienda) y dejar el tema técnico para después. Son solo 2 videos, así que hay que confirmarlo con el #15, que sale el 18 dic.",
+   "pregunta": "¿Abrimos el próximo video de servicio con una escena cotidiana?"
+  },
   {
    "de": "verificador",
    "fecha": "2026-12-16",

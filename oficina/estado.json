@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T12:20:00-05:00",
+  "actualizado": "2026-12-16T02:23:54-05:00",
   "empresa": "Extrategyx",
   "meta": {
     "texto": "30 días de contenido programado por adelantado",
@@ -17,24 +17,24 @@
           "nombre": "Guionista",
           "rol": "Elige tema, verifica datos y escribe el guion",
           "horario": "2:22 y 4:44",
-          "estado": "en espera",
-          "tarea": ""
+          "estado": "listo",
+          "tarea": "#028: ¿Por qué tus clientes te dejan en visto?"
         },
         {
           "id": "voz",
           "nombre": "Voz",
           "rol": "Graba la voz de Princesa (prueba A/B de voces)",
           "horario": "2:22 y 4:44",
-          "estado": "en espera",
-          "tarea": ""
+          "estado": "trabajando",
+          "tarea": "#028 con voz Nathalia"
         },
         {
           "id": "animador",
           "nombre": "Animador",
           "rol": "Anima el video (menos de 40 s) y aplica la lista de mejoras",
           "horario": "2:22 y 4:44",
-          "estado": "en espera",
-          "tarea": ""
+          "estado": "trabajando",
+          "tarea": "#028"
         },
         {
           "id": "programador",
@@ -124,6 +124,11 @@
     }
   ],
   "actividad": [
+    {
+      "hora": "2026-12-16T02:23:54-05:00",
+      "agente": "guionista",
+      "texto": "Empieza turno 2:22: video #028 «¿Por qué tus clientes te dejan en visto?» (estudio en Harvard Business Review), voz Nathalia"
+    },
     {
       "hora": "2026-12-15T04:52:06-05:00",
       "agente": "programador",
@@ -268,11 +273,6 @@
       "hora": "2026-12-13T04:43:21-05:00",
       "agente": "verificador",
       "texto": "Turno 4:20 terminado: YouTube #003 confirmado (youtube.com/shorts/yRnPQuoWsfY). Todo el equipo en espera."
-    },
-    {
-      "hora": "2026-12-13T04:27:54-05:00",
-      "agente": "programador",
-      "texto": "Mapachín programó 16 Google Business, 11 Threads, 1 pin y 4 carruseles de LinkedIn sin choques de horario"
     }
   ]
 }

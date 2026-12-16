@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-15T07:18:00-05:00",
+ "actualizado": "2026-12-16T02:31:09-05:00",
  "resumen": {
-  "videos_listos": 27,
+  "videos_listos": 28,
   "dias_ventaja": 15,
-  "programado_hasta": "mié 30 dic",
+  "programado_hasta": "jue 31 dic",
   "objetivo_dias": 30,
-  "creditos_elevenlabs_restantes": 17059,
+  "creditos_elevenlabs_restantes": 16593,
   "creditos_elevenlabs_mes": 40000,
   "mejor_video": {
    "num": "4",
@@ -13,11 +13,11 @@
   },
   "canales_activos": 11,
   "cobertura": {
-   "instagram": "30 dic",
-   "tiktok": "30 dic",
-   "facebook": "31 dic",
-   "youtube": "2 ene",
-   "pinterest": "6 ene",
+   "instagram": "31 dic",
+   "tiktok": "31 dic",
+   "facebook": "1 ene",
+   "youtube": "3 ene",
+   "pinterest": "7 ene",
    "threads": "25 ene",
    "linkedin": "9 feb",
    "google_business": "9 mar"
@@ -353,9 +353,26 @@
    "drive": "https://drive.google.com/file/d/1_aNlJAo4HZSpH_ioQ-r2HxCBYaywYrC9/view",
    "primera_publicacion": "30 dic",
    "estado": "Programado"
+  },
+  {
+   "num": "28",
+   "titulo": "¿Por qué tus clientes te dejan en visto?",
+   "serie": "Clientes",
+   "duracion_s": 31.2,
+   "voz": "Nathalia",
+   "drive": "https://drive.google.com/file/d/14hkCAqJ75HRVT4dkVMPhjWhzS-0e_mAU/view",
+   "primera_publicacion": "31 dic",
+   "estado": "Programado"
   }
  ],
  "bitacora": [
+  {
+   "fecha": "2026-12-16T02:31:09-05:00",
+   "quien": "programador",
+   "hecho": "Turno 2:22: video #28 «¿Por qué tus clientes te dejan en visto?» (serie clientes · WhatsApp, 31,2 s, voz Nathalia, 274 créditos, 1 sola toma). Programado: IG y TikTok jue 31 18:18, FB vie 1 ene 18:18, YouTube dom 3 ene 12:12, pin jue 7 ene 20:20.",
+   "mejora": "Celular en 3D con chat vivo, túnel de mensajes y cielo que pasa de día a noche; fondo azul petróleo del bloque #28–#36.",
+   "ventaja": 15
+  },
   {
    "fecha": "2026-12-15T07:18:00-05:00",
    "quien": "analista",
@@ -702,6 +719,10 @@
   }
  },
  "cambios": [
+  {
+   "fecha": "2026-12-16T02:31:09-05:00",
+   "texto": "Desde el #28, fondo azul petróleo sutil (bloque #28–#36) y prueba A/B de velocidad de voz (1.12)."
+  },
   {
    "fecha": "2026-12-14T13:35:00-05:00",
    "texto": "make_sfx.py: golpe de sonido (whoosh + bombo) en 0,0 s en todos los videos nuevos (regla de oro del 14 dic)."

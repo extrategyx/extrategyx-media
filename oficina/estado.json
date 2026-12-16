@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T02:23:54-05:00",
+  "actualizado": "2026-12-16T02:31:09-05:00",
   "empresa": "Extrategyx",
   "meta": {
     "texto": "30 días de contenido programado por adelantado",
@@ -17,24 +17,24 @@
           "nombre": "Guionista",
           "rol": "Elige tema, verifica datos y escribe el guion",
           "horario": "2:22 y 4:44",
-          "estado": "listo",
-          "tarea": "#028: ¿Por qué tus clientes te dejan en visto?"
+          "estado": "en espera",
+          "tarea": ""
         },
         {
           "id": "voz",
           "nombre": "Voz",
           "rol": "Graba la voz de Princesa (prueba A/B de voces)",
           "horario": "2:22 y 4:44",
-          "estado": "trabajando",
-          "tarea": "#028 con voz Nathalia"
+          "estado": "en espera",
+          "tarea": ""
         },
         {
           "id": "animador",
           "nombre": "Animador",
           "rol": "Anima el video (menos de 40 s) y aplica la lista de mejoras",
           "horario": "2:22 y 4:44",
-          "estado": "trabajando",
-          "tarea": "#028"
+          "estado": "en espera",
+          "tarea": ""
         },
         {
           "id": "programador",
@@ -124,6 +124,11 @@
     }
   ],
   "actividad": [
+    {
+      "hora": "2026-12-16T02:31:09-05:00",
+      "agente": "programador",
+      "texto": "#028 «¿Por qué tus clientes te dejan en visto?» (31,2 s, voz Nathalia, A/B velocidad 1.12) programado: IG/TikTok jue 31, FB vie 1 ene, YT dom 3 ene, pin jue 7 ene. Ventaja: 15 días."
+    },
     {
       "hora": "2026-12-16T02:23:54-05:00",
       "agente": "guionista",
@@ -268,11 +273,6 @@
       "hora": "2026-12-13T04:46:00-05:00",
       "agente": "guionista",
       "texto": "Turno 4:44: ventaja 7 días (<30) → #018 «¿La IA sirve para tu negocio?» (estudio Harvard/BCG). Voz: Kate."
-    },
-    {
-      "hora": "2026-12-13T04:43:21-05:00",
-      "agente": "verificador",
-      "texto": "Turno 4:20 terminado: YouTube #003 confirmado (youtube.com/shorts/yRnPQuoWsfY). Todo el equipo en espera."
     }
   ]
 }

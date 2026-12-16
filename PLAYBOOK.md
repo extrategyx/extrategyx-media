@@ -249,6 +249,13 @@ Objetivo: que se vea completo de principio a fin y den ganas de repetirlo.
 - Aprendizajes: (1) **`at("palabra","escena")`** lee del plan el segundo de cada palabra: ya no hay que calcular tiempos a mano (copiarlo en los siguientes); (2) en la simulación los choques deben ser inelásticos (limitar la velocidad hacia arriba), si no las monedas flotan; (3) objetos que caen detrás del subtítulo: que aparezcan creciendo desde y≈560; (4) textos de fuente sobre fondos llenos llevan una píldora oscura detrás.
 - Programado: IG y TikTok mié 30 18:18, FB jue 31 18:18, YouTube sáb 2 ene 12:12, pin mié 6 ene 20:20.
 
+### 028 – ¿Por qué tus clientes te dejan en visto? (16 dic)
+- Serie clientes · WhatsApp / atención al cliente (servicio), tras el #27 de curiosidad. **Voz Nathalia** (`tTQzD8U9VSnJgfwC6HbY`, control) y **variable A/B = velocidad de voz 1.12** (antes 1.0–1.04 con la misma voz). 274 créditos, 33,8 s → **31,2 s**. Guion de ~90 palabras; gancho de 8 palabras, completo en 1,8 s. Cierre: "¿Tú cuánto te demoras en responder? Comenta una patita, y yo sí te respondo" (la promesa es el mismo tema del video: hay que responder esos comentarios).
+- Fuente: Oldroyd, McElheran y Elkington (2011), "The Short Life of Online Sales Leads", Harvard Business Review 89(3): 1,25 millones de contactos de 42 empresas de EE. UU.; en la primera hora, casi 7 veces más probabilidad de conversación útil que una hora después. Auditoría aparte de 2.241 empresas: 23 % nunca respondió. Cifras confirmadas en dos artículos que citan el estudio (SmartCompany y Cience); no se abrió el original. Son contactos por internet, no mensajes de WhatsApp (aclarado en YouTube). El estudio no mide por qué dejan en visto: por eso "no siempre es el precio".
+- Mejora visual vs #27: **celular en 3D real** (`phone3d()` en `video28.py`: perspectiva con canto, sombra y reflejo que recorre el vidrio) con **chat vivo** adentro (`chat()`: burbujas con resorte, chulitos azules, "escribiendo…"); túnel de mensajes hacia la cámara; cielo de día a noche detrás del reloj; interruptor del saludo automático. **Estrena el fondo azul petróleo del bloque #28–#36** (`bg28`). Final = mismo celular con chulitos (loop). Sin logo de WhatsApp.
+- Aprendizajes: (1) `img.putalpha(255)` después de `particles()` quita los puntos negros del fondo; las sombras con transparencia van en capa aparte; (2) dentro del celular, letra ≥ 48 (≥ 100 si el celular va pequeño); (3) `price_tag` con montos largos necesita `w=680`; (4) en la imagen del pin, título de máximo 3 líneas (con 5, Princesa tapa el texto).
+- Programado: IG y TikTok jue 31 dic 18:18, FB vie 1 ene 18:18, YouTube dom 3 ene 12:12, pin jue 7 ene 20:20.
+
 ## Resultados A/B
 | Fecha | Video | Variable | Valor | Retención 3 s | Vistas 48 h | Comentarios | Conclusión |
 |---|---|---|---|---|---|---|---|
@@ -259,3 +266,4 @@ Objetivo: que se vea completo de principio a fin y den ganas de repetirlo.
 | 14 dic | #25 | Voz | Marcela Positive (prueba 30 %; gancho corto se mantiene) | — | — | — | Pendiente: comparar con Nathalia (#22, #24) y Sofía (#23) |
 | 15 dic | #26 | Cierre | Pregunta de dos opciones ("¿buenas o malas?"); voz Nathalia = control | — | — | — | Pendiente: comparar comentarios vs #24 (misma voz, cierre sí/no) y #22 (pregunta abierta) |
 | 15 dic | #27 | Voz | Lina (pool colombiano; prueba 30 %) | — | — | — | Pendiente: comparar con Nathalia (#22, #24, #26), Sofía (#23) y Marcela (#25) |
+| 16 dic | #28 | Velocidad de voz | 1.12 (voz Nathalia = control) | — | — | — | Pendiente: comparar retención y % visto vs #22, #24 y #26 (misma voz, 1.0–1.04) |

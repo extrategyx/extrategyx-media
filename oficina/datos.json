@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T02:31:09-05:00",
+ "actualizado": "2026-12-16T04:23:55-05:00",
  "resumen": {
   "videos_listos": 28,
   "dias_ventaja": 15,
@@ -18,9 +18,9 @@
    "facebook": "1 ene",
    "youtube": "3 ene",
    "pinterest": "7 ene",
-   "threads": "25 ene",
-   "linkedin": "9 feb",
-   "google_business": "9 mar"
+   "threads": "29 ene",
+   "linkedin": "16 feb",
+   "google_business": "16 mar"
   },
   "vistas_ayer": 2780,
   "vistas_total": 18274
@@ -367,6 +367,13 @@
  ],
  "bitacora": [
   {
+   "fecha": "2026-12-16T04:23:55-05:00",
+   "quien": "verificador",
+   "hecho": "Turno 4:20: el 15 dic salió completo menos el Threads del #009 (error de Threads al crear el post); ya está reprogramado para hoy 9:09. Programadas 5 piezas: Threads #027 y #028 (27 y 29 ene, 13:13), Google Business #027 y #028 (12 y 16 mar, 10:10) y carrusel de LinkedIn #025+#027 (16 feb, 9:09).",
+   "mejora": "Threads pasa del 25 al 29 ene, LinkedIn del 9 al 16 feb y Google Business del 9 al 16 mar.",
+   "ventaja": 15
+  },
+  {
    "fecha": "2026-12-16T02:31:09-05:00",
    "quien": "programador",
    "hecho": "Turno 2:22: video #28 «¿Por qué tus clientes te dejan en visto?» (serie clientes · WhatsApp, 31,2 s, voz Nathalia, 274 créditos, 1 sola toma). Programado: IG y TikTok jue 31 18:18, FB vie 1 ene 18:18, YouTube dom 3 ene 12:12, pin jue 7 ene 20:20.",
@@ -565,6 +572,11 @@
  ],
  "tareas": [
   {
+   "titulo": "Revisar si el video de viajes de Ucrania debe seguir en el canal de YouTube xtrategyx (salió hoy 00:21 por Buffer)",
+   "responsable": "Santiago",
+   "estado": "pendiente"
+  },
+  {
    "titulo": "Revisar en Instagram si el Reel #009 quedó sin descripción",
    "responsable": "Santiago",
    "estado": "pendiente"
@@ -580,7 +592,7 @@
    "estado": "pendiente"
   },
   {
-   "titulo": "Pinterest llega al 5 ene (21 días, 1 pin por video): decidir si se hace un 2º pin por video para llegar a 30 días",
+   "titulo": "Pinterest llega al 7 ene (22 días, 1 pin por video): decidir si se hace un 2º pin por video para llegar a 30 días",
    "responsable": "Santiago",
    "estado": "pendiente"
   },
@@ -836,6 +848,12 @@
   }
  },
  "sugerencias": [
+  {
+   "de": "verificador",
+   "fecha": "2026-12-16",
+   "texto": "A las 00:21 de hoy salió por Buffer, en el canal de YouTube xtrategyx, el video de viajes «¿Qué piensan las UCRANIANAS de los LATINOS?». Los demás clips de ese viaje están en Metricool como borradores «NO PUBLICAR» y no saldrán solos. No lo toqué. Para que no se repita, conviene conectar el canal de viajes por separado.",
+   "pregunta": "¿Dejo ese video en el canal de Extrategyx o lo quitas?"
+  },
   {
    "de": "analista",
    "fecha": "2026-12-15",

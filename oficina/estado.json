@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T04:21:36-05:00",
+  "actualizado": "2026-12-16T04:23:55-05:00",
   "empresa": "Extrategyx",
   "meta": {
     "texto": "30 días de contenido programado por adelantado",
@@ -41,8 +41,8 @@
           "nombre": "Programador de redes",
           "rol": "Deja cada video programado en todas las redes",
           "horario": "2:22 y 4:44",
-          "estado": "trabajando",
-          "tarea": "Threads, Google Business y LinkedIn de #025, #027 y #028"
+          "estado": "en espera",
+          "tarea": ""
         },
         {
           "id": "publicador",
@@ -81,8 +81,8 @@
           "nombre": "Capitán Ojo",
           "rol": "Recupera lo que no se publicó y distribuye infografías y posts en todas las redes",
           "horario": "4:20",
-          "estado": "trabajando",
-          "tarea": "Revisa publicaciones del 15 y 16 dic"
+          "estado": "en espera",
+          "tarea": ""
         }
       ]
     },
@@ -124,6 +124,16 @@
     }
   ],
   "actividad": [
+    {
+      "hora": "2026-12-16T04:23:55-05:00",
+      "agente": "programador",
+      "texto": "Mapachín programó 5 piezas: Threads #027 y #028 (hasta 29 ene), Google Business #027 y #028 (hasta 16 mar) y carrusel de LinkedIn #025+#027 (16 feb)"
+    },
+    {
+      "hora": "2026-12-16T04:23:55-05:00",
+      "agente": "verificador",
+      "texto": "Capitán Ojo: el 15 dic salió todo menos el Threads del #009, que ya está reprogramado para hoy 9:09"
+    },
     {
       "hora": "2026-12-16T04:21:36-05:00",
       "agente": "verificador",
@@ -263,16 +273,6 @@
       "hora": "2026-12-13T16:22:31-05:00",
       "agente": "programador",
       "texto": "Turno 2:22 terminado: #019 «¿Por qué te dan un dulce con la cuenta?» (32,3 s, voz Princesa) programado en IG, TikTok, FB, YouTube y Pinterest. Ventaja: 9 días. Todo el equipo en espera."
-    },
-    {
-      "hora": "2026-12-13T16:15:55-05:00",
-      "agente": "guionista",
-      "texto": "Turno 2:22: #019 «¿Por qué te dan un dulce con la cuenta?» (Strohmetz et al. 2002). Voz: Princesa (diseñada)."
-    },
-    {
-      "hora": "2026-12-13T04:52:12-05:00",
-      "agente": "programador",
-      "texto": "Turno 4:44 terminado: #018 «¿La IA sirve para tu negocio?» (35,7 s, voz Kate) programado en IG, TikTok, FB, YouTube y Pinterest. Ventaja: 8 días. Todo el equipo en espera."
     }
   ]
 }

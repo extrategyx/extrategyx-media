@@ -263,6 +263,13 @@ Objetivo: que se vea completo de principio a fin y den ganas de repetirlo.
 - Aprendizajes: (1) las tarjetas que giran 360° muestran casi siempre el reverso: que oscilen ±58° y solo 1 de cada 5 dé la vuelta; (2) un contador que sube al lado de un año que también sube parece un dato anual falso: dejar fijo el rango de años; (3) la X roja sobre un objeto rojo necesita borde blanco; (4) en `carousel.py`, un *resaltado* de varias palabras que cae entre dos líneas invierte los colores: marcar cada palabra por separado; (5) esta voz es más lenta: con ella, guion de ≤ 80 palabras.
 - Programado: IG y TikTok vie 1 ene 18:18, FB sáb 2 ene 18:18, YouTube lun 4 ene 12:12, pin vie 8 ene 20:20.
 
+### 030 – ¿Cómo hacer que un cliente vuelva a comprar? (17 dic)
+- Serie clientes · Servicio al cliente / fidelización (servicio), tras el #29 de curiosidad; opción A de la votación del #29. **Voz Nathalia** (`tTQzD8U9VSnJgfwC6HbY`, control, atempo 1.04) y **variable A/B = tipo de gancho**: afirmación provocadora ("¡Deja de sorprender a tus clientes!", completa en 2,0 s) en vez de pregunta. 249 créditos, 32,1 s → **31,8 s**. Guion de ~87 palabras. Cierre: "¿Cuántas veces te ha tocado repetirla [la cédula]?".
+- Fuente: Dixon, Freeman y Toman (2010), "Stop Trying to Delight Your Customers", Harvard Business Review (cifras confirmadas en una copia del artículo): más de 75.000 personas que usaron servicio al cliente; con poco esfuerzo, 94 % pensaba volver a comprar; con dificultad, 81 % pensaba hablar mal. Son intenciones declaradas: por eso el guion dice "pensaban". El famoso "96 % vs 9 %" NO está en el artículo: no usarlo con esta fuente.
+- Mejora visual vs #29: **maqueta 3D con cámara que orbita** (clase `Iso` en `video30.py`: cajas con luz por cara, sombras proyectadas, orden de profundidad, suavizado 2x) con laberinto real cuyas paredes suben y se hunden (`maze()`), **muñequitos 3D** con emociones (`peep()`), tienda 3D (`shop3d()`), regalo 3D con confeti que gira (`gift3d()`, `confetti()`); 100 muñequitos que se ponen verdes en ola hasta 94. Inicio y final = mismo regalo (loop).
+- Aprendizajes: (1) la puntuación va DENTRO de los asteriscos (`*clientes!*`): por fuera queda separada de la palabra; (2) `at(palabra, escena, n)` ahora busca cualquier palabra hablada y su repetición; (3) `Iso` es rápido (~0,1 s por fotograma): video completo en 45 s; (4) globos sobre muñequitos: z ≥ 1,4 para no tapar la cara; (5) en transiciones de "varios → uno", el objeto final debe empezar antes de que desaparezcan los otros (si no, hay un instante vacío).
+- Programado: IG y TikTok sáb 2 ene 18:18, FB dom 3 ene 18:18, YouTube mar 5 ene 12:12, pin sáb 9 ene 20:20.
+
 ## Resultados A/B
 | Fecha | Video | Variable | Valor | Retención 3 s | Vistas 48 h | Comentarios | Conclusión |
 |---|---|---|---|---|---|---|---|
@@ -275,3 +282,4 @@ Objetivo: que se vea completo de principio a fin y den ganas de repetirlo.
 | 15 dic | #27 | Voz | Lina (pool colombiano; prueba 30 %) | — | — | — | Pendiente: comparar con Nathalia (#22, #24, #26), Sofía (#23) y Marcela (#25) |
 | 16 dic | #28 | Velocidad de voz | 1.12 (voz Nathalia = control) | — | — | — | Pendiente: comparar retención y % visto vs #22, #24 y #26 (misma voz, 1.0–1.04) |
 | 16 dic | #29 | Voz | Elisa María (pool colombiano; prueba 30 %) | — | — | — | Pendiente: comparar con Nathalia (#22, #24, #26), Sofía (#23), Marcela (#25) y Lina (#27) |
+| 17 dic | #30 | Gancho | Afirmación provocadora en vez de pregunta (voz Nathalia = control) | — | — | — | Pendiente: comparar retención 3 s vs #24, #26 y #28 (misma voz, con pregunta) |

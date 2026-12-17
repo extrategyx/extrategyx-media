@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-16T07:24:37-05:00",
+ "actualizado": "2026-12-17T02:30:57-05:00",
  "resumen": {
-  "videos_listos": 29,
+  "videos_listos": 30,
   "dias_ventaja": 16,
-  "programado_hasta": "vie 1 ene",
+  "programado_hasta": "sáb 2 ene",
   "objetivo_dias": 30,
-  "creditos_elevenlabs_restantes": 16329,
+  "creditos_elevenlabs_restantes": 15898,
   "creditos_elevenlabs_mes": 40000,
   "mejor_video": {
    "num": "4",
@@ -13,11 +13,11 @@
   },
   "canales_activos": 11,
   "cobertura": {
-   "instagram": "1 ene",
-   "tiktok": "1 ene",
-   "facebook": "2 ene",
-   "youtube": "4 ene",
-   "pinterest": "8 ene",
+   "instagram": "2 ene",
+   "tiktok": "2 ene",
+   "facebook": "3 ene",
+   "youtube": "5 ene",
+   "pinterest": "9 ene",
    "threads": "29 ene",
    "linkedin": "16 feb",
    "google_business": "16 mar"
@@ -374,9 +374,26 @@
    "drive": "https://drive.google.com/file/d/1ZKfo9UtsedGzVYqXlvdwX5EeAW7kn6Av/view",
    "primera_publicacion": "1 ene",
    "estado": "Programado"
+  },
+  {
+   "num": "30",
+   "titulo": "¿Cómo hacer que un cliente vuelva a comprar?",
+   "serie": "Clientes",
+   "duracion_s": 31.8,
+   "voz": "Nathalia",
+   "drive": "https://drive.google.com/file/d/146ub351o9T10JGpoZI4OJ1a8XfSzKyZd/view",
+   "primera_publicacion": "2 ene",
+   "estado": "Programado"
   }
  ],
  "bitacora": [
+  {
+   "fecha": "2026-12-17T02:30:57-05:00",
+   "quien": "programador",
+   "hecho": "Turno 2:22: video #30 «¿Cómo hacer que un cliente vuelva a comprar?» (serie clientes, 31,8 s, voz Nathalia, 249 créditos, 1 sola toma). Programado: IG y TikTok sáb 2 ene 18:18, FB dom 3 ene 18:18, YouTube mar 5 ene 12:12, pin sáb 9 ene 20:20.",
+   "mejora": "Maqueta 3D con cámara que orbita: laberinto cuyas paredes suben y se hunden, 100 muñequitos 3D, tienda y regalo 3D con confeti.",
+   "ventaja": 16
+  },
   {
    "fecha": "2026-12-16T07:24:37-05:00",
    "quien": "analista",
@@ -756,6 +773,10 @@
   }
  },
  "cambios": [
+  {
+   "fecha": "2026-12-17T02:30:57-05:00",
+   "texto": "Prueba A/B en el #30: gancho con afirmación («¡Deja de sorprender a tus clientes!») en vez de pregunta."
+  },
   {
    "fecha": "2026-12-16T02:31:09-05:00",
    "texto": "Desde el #28, fondo azul petróleo sutil (bloque #28–#36) y prueba A/B de velocidad de voz (1.12)."

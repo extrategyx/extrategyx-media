@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T04:29:45-05:00",
+ "actualizado": "2026-12-17T04:46:07-05:00",
  "empresa": "Extrategyx",
  "meta": {
   "texto": "30 días de contenido programado por adelantado",
@@ -33,8 +33,8 @@
      "nombre": "Animador",
      "rol": "Anima el video (menos de 40 s) y aplica la lista de mejoras",
      "horario": "2:22 y 4:44",
-     "estado": "en espera",
-     "tarea": ""
+     "estado": "trabajando",
+     "tarea": "Anima el #031: crispetas del cine"
     },
     {
      "id": "programador",
@@ -124,6 +124,11 @@
   }
  ],
  "actividad": [
+  {
+   "hora": "2026-12-17T04:46:07-05:00",
+   "agente": "animador",
+   "texto": "Empieza turno 4:44: video #031 «¿Por qué las crispetas del cine son tan caras?» (estudio de Stanford), voz Sandra (prueba A/B)"
+  },
   {
    "hora": "2026-12-17T04:29:45-05:00",
    "agente": "programador",
@@ -268,11 +273,6 @@
    "hora": "2026-12-14T02:30:00-05:00",
    "agente": "animador",
    "texto": "Pulpi Pixel animó el #20: martillo de subasta con sacudida de cámara y dolorímetro (33,5 s)"
-  },
-  {
-   "hora": "2026-12-14T02:24:00-05:00",
-   "agente": "voz",
-   "texto": "Lorenza grabó el #20 con Daniela (control del A/B, 240 créditos, 1 toma)"
   }
  ]
 }

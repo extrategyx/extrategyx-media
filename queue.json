@@ -492,6 +492,30 @@
         "Shorts"
       ],
       "tiktok_caption": "¿Por qué la chocolatina Jet trae láminas? 🍫 No es un simple regalo… ¿Cuál nunca te salió? Comenta 🐾 y te respondo #chocolatinajet #albumjet #nostalgia #colombia #marketing #emprendedores #parati"
+    },
+    "030": {
+      "file": "princesa-030-como-hacer-que-un-cliente-vuelva.mp4",
+      "ig_caption": "¡Deja de sorprender a tus clientes! 🎁🐶\n\nSuena raro, pero sorprenderlos casi no los hace volver. Lo que sí: ponérsela fácil.\n\n🔬 Harvard Business Review publicó un estudio con más de 75.000 clientes que necesitaron servicio al cliente:\n▫️ Con poco esfuerzo: el 94 % pensaba volver a comprar\n▫️ Con dificultad: el 81 % pensaba hablar mal de la empresa\n\n💡 Para que un cliente vuelva a comprar, quita pasos:\n1️⃣ Precio a la vista\n2️⃣ Un solo chat\n3️⃣ Nunca pidas el mismo dato dos veces\n\n📌 Guárdalo y revisa hoy cuántos pasos tiene comprarte\n📤 Envíaselo a quien atiende clientes\n\n👇 ¿Cuántas veces te ha tocado repetir la cédula? Comenta 🐾 y Princesa te responde\n\n#servicioalcliente #emprendimiento #marketing #colombia #Extrategyx",
+      "ig_comment": "¿Qué analiza Princesa en el próximo? 🐶\nA) ¿Por qué Rappi es naranja? 🧡\nB) ¿Por qué en el cine las crispetas son tan caras? 🍿\n¡Vota aquí abajo! 👇",
+      "yt_title": "¿Cómo hacer que un cliente vuelva a comprar? #Shorts",
+      "yt_description": "¿Cómo hacer que un cliente vuelva a comprar? Poniéndosela fácil: reducir su esfuerzo influye más en la lealtad que sorprenderlo.\n\nUn estudio publicado en Harvard Business Review encuestó a más de 75.000 clientes que contactaron el servicio al cliente de una empresa. De quienes reportaron poco esfuerzo, el 94 % dijo que pensaba volver a comprar. De quienes tuvieron dificultad para resolver su problema, el 81 % dijo que pensaba hablar mal de la empresa. Superar las expectativas tuvo un efecto mínimo en la lealtad.\n\nQué hacer en tu negocio: quita pasos. Precio a la vista, un solo chat de atención y nunca pidas el mismo dato dos veces.\n\nFuente: Dixon, Freeman y Toman (2010), \"Stop Trying to Delight Your Customers\", Harvard Business Review. Son intenciones que declararon los clientes después de usar el servicio al cliente, no compras medidas.\n\n👉 Suscríbete: Princesa, CEO de Extrategyx 🐶, explica un secreto de marketing en menos de 1 minuto.\n🌐 Páginas web, IA y marketing para negocios: extrategyx.com\n\n#servicioalcliente #marketing #emprendedores",
+      "yt_tags": [
+        "cómo hacer que un cliente vuelva a comprar",
+        "cómo fidelizar clientes",
+        "fidelización de clientes",
+        "servicio al cliente",
+        "cómo hacer que un cliente regrese",
+        "lealtad del cliente",
+        "experiencia del cliente",
+        "esfuerzo del cliente",
+        "customer effort score",
+        "cómo retener clientes",
+        "atención al cliente",
+        "marketing para negocios",
+        "Extrategyx",
+        "Shorts"
+      ],
+      "tiktok_caption": "¡Deja de sorprender a tus clientes! 🎁 Vuelven por otra cosa… ¿Cuántas veces te ha tocado repetir la cédula? Comenta 🐾 y te respondo #servicioalcliente #emprendedores #negocios #marketing #colombia #ventas #parati"
     }
   },
   "schedule": [
@@ -784,6 +808,18 @@
       "slot": "mediodia",
       "ig": null,
       "youtube": "029"
+    },
+    {
+      "date": "2027-01-02",
+      "slot": "noche",
+      "ig": "030",
+      "youtube": null
+    },
+    {
+      "date": "2027-01-05",
+      "slot": "mediodia",
+      "ig": null,
+      "youtube": "030"
     }
   ],
   "horarios": {
@@ -1648,6 +1684,12 @@
       },
       "029": {
         "pin": "2027-01-08",
+        "threads": null,
+        "gbp": null,
+        "linkedin": null
+      },
+      "030": {
+        "pin": "2027-01-09",
         "threads": null,
         "gbp": null,
         "linkedin": null

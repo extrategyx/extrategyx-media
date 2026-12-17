@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T02:30:57-05:00",
+ "actualizado": "2026-12-17T04:21:11-05:00",
  "empresa": "Extrategyx",
  "meta": {
   "texto": "30 días de contenido programado por adelantado",
@@ -81,8 +81,8 @@
      "nombre": "Capitán Ojo",
      "rol": "Recupera lo que no se publicó y distribuye infografías y posts en todas las redes",
      "horario": "4:20",
-     "estado": "en espera",
-     "tarea": ""
+     "estado": "trabajando",
+     "tarea": "Revisando lo que salió el 16 y 17 dic"
     }
    ]
   },
@@ -124,6 +124,11 @@
   }
  ],
  "actividad": [
+  {
+   "hora": "2026-12-17T04:21:11-05:00",
+   "agente": "verificador",
+   "texto": "Capitán Ojo empezó la ronda de las 4:20: revisa publicaciones del 16 y 17 dic"
+  },
   {
    "hora": "2026-12-17T02:30:57-05:00",
    "agente": "programador",
@@ -268,11 +273,6 @@
    "hora": "2026-12-13T16:59:03-05:00",
    "agente": "verificador",
    "texto": "Capitán Ojo armó el borrador de la 1ª recopilación horizontal «5 trucos de psicología de precios» (3:21). Espera el visto bueno de Santiago para programarla el dom 20 dic 12:02"
-  },
-  {
-   "hora": "2026-12-13T16:35:47-05:00",
-   "agente": "verificador",
-   "texto": "Turno 4:20 terminado. Cobertura: IG/TikTok 22 dic, FB 23 dic, YT 25 dic, Pinterest 29 dic, Threads 8 ene, LinkedIn 19 ene, Google Business 12 feb"
   }
  ]
 }

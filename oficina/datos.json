@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T04:53:01-05:00",
+ "actualizado": "2026-12-17T07:23:21-05:00",
  "resumen": {
   "videos_listos": 31,
   "dias_ventaja": 17,
@@ -9,7 +9,7 @@
   "creditos_elevenlabs_mes": 40000,
   "mejor_video": {
    "num": "4",
-   "vistas": 4019
+   "vistas": 4023
   },
   "canales_activos": 11,
   "cobertura": {
@@ -22,9 +22,9 @@
    "linkedin": "16 feb",
    "google_business": "23 mar"
   },
-  "vistas_ayer": 2218,
-  "vistas_total": 20613,
-  "vistas_ayer_pct": -23,
+  "vistas_ayer": 1532,
+  "vistas_total": 22215,
+  "vistas_ayer_pct": -31,
   "alerta": "Metricool llegó a su límite: Facebook, Threads, Pinterest y Google Business no salen aunque estén programados"
  },
  "objetivos": [
@@ -38,7 +38,7 @@
   {
    "id": "viral",
    "texto": "Un video con 1.000.000 de vistas",
-   "actual": 4019,
+   "actual": 4023,
    "meta": 1000000,
    "unidad": "vistas"
   },
@@ -67,7 +67,7 @@
    "drive": "https://drive.google.com/file/d/17LwbBGpK9NlmS-vcOK2BcZxYQYpZRiik/view",
    "primera_publicacion": "10 dic",
    "estado": "Publicado",
-   "vistas_ig": 179
+   "vistas_ig": 181
   },
   {
    "num": "2",
@@ -78,7 +78,7 @@
    "drive": "https://drive.google.com/file/d/1sAfxGxFX4QtLvJKoNzsonTF78En6yAK9/view",
    "primera_publicacion": "11 dic",
    "estado": "Publicado",
-   "vistas_ig": 1353
+   "vistas_ig": 1355
   },
   {
    "num": "3",
@@ -89,7 +89,7 @@
    "drive": "https://drive.google.com/file/d/1ot9jfnM1qA86L013dO1y1Ky5ch7IGJn4/view",
    "primera_publicacion": "11 dic",
    "estado": "Publicado",
-   "vistas_ig": 1321
+   "vistas_ig": 1324
   },
   {
    "num": "4",
@@ -100,7 +100,7 @@
    "drive": "https://drive.google.com/file/d/1biNiwUYTSTop8bQUo881QPF2WixCS99m/view",
    "primera_publicacion": "12 dic (YT/TikTok/FB) · IG se recupera dom 13 4:20",
    "estado": "Publicado",
-   "vistas_ig": 1304
+   "vistas_ig": 1306
   },
   {
    "num": "5",
@@ -111,7 +111,7 @@
    "drive": "https://drive.google.com/file/d/1-fQV9gj2xVOu5QnWes8gdDNrc2t_LEij/view",
    "primera_publicacion": "12 dic",
    "estado": "Publicado",
-   "vistas_ig": 152
+   "vistas_ig": 154
   },
   {
    "num": "6",
@@ -122,7 +122,7 @@
    "drive": "https://drive.google.com/file/d/1yk-C5rxgS_hYdlhcRI0ew4kyDXuiRH9Q/view",
    "primera_publicacion": "13 dic",
    "estado": "Publicado",
-   "vistas_ig": 344
+   "vistas_ig": 346
   },
   {
    "num": "7",
@@ -133,7 +133,7 @@
    "drive": "https://drive.google.com/file/d/1qrb3W-mij21J8P6AQVlrYmUCKUeHDn0_/view",
    "primera_publicacion": "13 dic",
    "estado": "Publicado",
-   "vistas_ig": 1266
+   "vistas_ig": 1269
   },
   {
    "num": "8",
@@ -144,7 +144,7 @@
    "drive": "https://drive.google.com/file/d/1fN7xfe6IO_haEC_wE0Sha0UAOjbAR09N/view",
    "primera_publicacion": "14 dic",
    "estado": "Publicado",
-   "vistas_ig": 161
+   "vistas_ig": 163
   },
   {
    "num": "9",
@@ -155,7 +155,7 @@
    "drive": "https://drive.google.com/file/d/1ez0TfaNHNbuRsEtQBnr3eUXVhUkoGgw0/view",
    "primera_publicacion": "14 dic",
    "estado": "Publicado",
-   "vistas_ig": 131
+   "vistas_ig": 133
   },
   {
    "num": "10",
@@ -166,7 +166,7 @@
    "drive": "https://drive.google.com/file/d/1LJ4ag84b69hYJtAAVHHhsQdaap923TO_/view",
    "primera_publicacion": "15 dic",
    "estado": "Publicado",
-   "vistas_ig": 140
+   "vistas_ig": 143
   },
   {
    "num": "11",
@@ -177,7 +177,7 @@
    "drive": "https://drive.google.com/file/d/1iakDZ6JLk9tFEjF0SDHg43T3xaa3qf9k/view",
    "primera_publicacion": "15 dic",
    "estado": "Publicado",
-   "vistas_ig": 85
+   "vistas_ig": 112
   },
   {
    "num": "12",
@@ -198,8 +198,8 @@
    "voz": "Valeria",
    "drive": "https://drive.google.com/file/d/1482H39XTIVbD5tCyWP7ZH-rPry3BLv56/view",
    "primera_publicacion": "16 dic",
-   "estado": "Programado",
-   "vistas_ig": null
+   "estado": "Publicado",
+   "vistas_ig": 207
   },
   {
    "num": "14",
@@ -398,6 +398,13 @@
   }
  ],
  "bitacora": [
+  {
+   "fecha": "2026-12-17T07:23:21-05:00",
+   "quien": "analista",
+   "hecho": "Resumen diario ampliado enviado. Ayer: ≈1.530 vistas (−31 %): Facebook, TikTok, Threads y Pinterest no publicaron por el límite de Metricool. Instagram y YouTube juntas subieron 4 %.",
+   "mejora": "Maratón al día con el #30 y el #31. Windsor también puede publicar en Facebook, Threads y Pinterest si se conectan.",
+   "ventaja": 17
+  },
   {
    "fecha": "2026-12-17T04:53:01-05:00",
    "quien": "programador",
@@ -932,6 +939,12 @@
   }
  },
  "sugerencias": [
+  {
+   "de": "analista",
+   "fecha": "2026-12-17",
+   "texto": "Windsor, que ya publica Instagram y YouTube, también permite publicar Reels en Facebook, posts en Threads y pines en Pinterest. Esas 3 redes están bloqueadas por el límite de Metricool y ayer eso costó toda la caída (−31 %); Instagram y YouTube juntas subieron 4 %. Falta conectar las cuentas y confirmar que el plan de Windsor permita más.",
+   "pregunta": "¿Conectas Facebook y Pinterest en Windsor, o subes el plan de Metricool?"
+  },
   {
    "de": "verificador",
    "fecha": "2026-12-17",

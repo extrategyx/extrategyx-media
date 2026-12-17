@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-17T04:46:07-05:00",
+ "actualizado": "2026-12-17T04:53:01-05:00",
  "empresa": "Extrategyx",
  "meta": {
   "texto": "30 días de contenido programado por adelantado",
-  "dias_ventaja": 16,
+  "dias_ventaja": 17,
   "objetivo": 30
  },
  "departamentos": [
@@ -33,8 +33,8 @@
      "nombre": "Animador",
      "rol": "Anima el video (menos de 40 s) y aplica la lista de mejoras",
      "horario": "2:22 y 4:44",
-     "estado": "trabajando",
-     "tarea": "Anima el #031: crispetas del cine"
+     "estado": "en espera",
+     "tarea": ""
     },
     {
      "id": "programador",
@@ -124,6 +124,11 @@
   }
  ],
  "actividad": [
+  {
+   "hora": "2026-12-17T04:53:01-05:00",
+   "agente": "programador",
+   "texto": "#031 «¿Por qué las crispetas del cine son tan caras?» (33,3 s, voz Sandra = prueba A/B) programado: IG/TikTok dom 3 ene, FB lun 4, YT mié 6, pin dom 10 ene. Ventaja: 17 días."
+  },
   {
    "hora": "2026-12-17T04:46:07-05:00",
    "agente": "animador",
@@ -268,11 +273,6 @@
    "hora": "2026-12-14T02:40:00-05:00",
    "agente": "programador",
    "texto": "Video #20 (tarjeta vs efectivo) programado: IG/TikTok 23 dic, FB 24 dic, YouTube 26 dic, pin 30 dic"
-  },
-  {
-   "hora": "2026-12-14T02:30:00-05:00",
-   "agente": "animador",
-   "texto": "Pulpi Pixel animó el #20: martillo de subasta con sacudida de cámara y dolorímetro (33,5 s)"
   }
  ]
 }

@@ -270,6 +270,13 @@ Objetivo: que se vea completo de principio a fin y den ganas de repetirlo.
 - Aprendizajes: (1) la puntuación va DENTRO de los asteriscos (`*clientes!*`): por fuera queda separada de la palabra; (2) `at(palabra, escena, n)` ahora busca cualquier palabra hablada y su repetición; (3) `Iso` es rápido (~0,1 s por fotograma): video completo en 45 s; (4) globos sobre muñequitos: z ≥ 1,4 para no tapar la cara; (5) en transiciones de "varios → uno", el objeto final debe empezar antes de que desaparezcan los otros (si no, hay un instante vacío).
 - Programado: IG y TikTok sáb 2 ene 18:18, FB dom 3 ene 18:18, YouTube mar 5 ene 12:12, pin sáb 9 ene 20:20.
 
+### 031 – ¿Por qué las crispetas del cine son tan caras? (17 dic)
+- Curiosidad · Psicología de precios, tras el #30 de servicio; opción B de la votación del #30. **Voz Sandra** (`rEVYTKPqwSMhytFPayIb`, latina neutra) = variable A/B de este video (prueba del 30 % del pool; con ella ya se probaron las 6 voces). 268 créditos, 35,0 s → atempo 1.08 → **33,3 s**. Guion de ~95 palabras (pasado del tope de 85); gancho de 9 palabras, completo en 2,7 s. Cierre con dos opciones: "¿Tú las compras, o las entras escondidas?".
+- Fuente: Stanford Graduate School of Business (2009), "Why Does Movie Popcorn Cost So Much?", sobre el estudio de Gil (UC Santa Cruz) y Hartmann (Stanford) en una cadena de cines en España: comida ≈ 20 % de los ingresos brutos y ≈ 40 % de la ganancia; la boleta se comparte con la distribuidora y la comida es 100 % del cine. "Tu boleta podría costar más" es una deducción de esa lógica, no una cifra (aclarado en YouTube). No hay dato equivalente verificado para Colombia.
+- Mejora visual vs #30: **crispetas con relieve** (`kernel()` en `video31.py`: luz calculada por píxel) que saltan hacia la cámara con desenfoque (`erupt()`); **balde cilíndrico 3D que gira** (`bucket()`); boleta que da vueltas y se rasga (`ticket()`, `halves()`); cine y distribuidora 3D (`cine3d()`, `distri3d()`); chorros de monedas (`stream()`); tubos que se llenan grano a grano (`jar()`); balancín precio/boleta; bolso con ojos. Inicio y final = mismo balde (loop).
+- Aprendizajes: (1) nuevo modo **`python3 videoN.py look planN.json salida.jpg escena:segundo …`** para mirar fotogramas sueltos en segundos (copiarlo en los siguientes); (2) etiquetas que aparecen con `pop()` necesitan un mínimo (`max(.3, …)`) o se ven como un punto; (3) el objeto del precio va en el centro del balde, no en el borde; (4) renderizar todo toma ~45 s.
+- Programado: IG y TikTok dom 3 ene 18:18, FB lun 4 ene 18:18, YouTube mié 6 ene 12:12, pin dom 10 ene 20:20. Ojo: TikTok, Facebook y pin dependen de que Metricool vuelva a publicar.
+
 ## Resultados A/B
 | Fecha | Video | Variable | Valor | Retención 3 s | Vistas 48 h | Comentarios | Conclusión |
 |---|---|---|---|---|---|---|---|
@@ -283,3 +290,4 @@ Objetivo: que se vea completo de principio a fin y den ganas de repetirlo.
 | 16 dic | #28 | Velocidad de voz | 1.12 (voz Nathalia = control) | — | — | — | Pendiente: comparar retención y % visto vs #22, #24 y #26 (misma voz, 1.0–1.04) |
 | 16 dic | #29 | Voz | Elisa María (pool colombiano; prueba 30 %) | — | — | — | Pendiente: comparar con Nathalia (#22, #24, #26), Sofía (#23), Marcela (#25) y Lina (#27) |
 | 17 dic | #30 | Gancho | Afirmación provocadora en vez de pregunta (voz Nathalia = control) | — | — | — | Pendiente: comparar retención 3 s vs #24, #26 y #28 (misma voz, con pregunta) |
+| 17 dic | #31 | Voz | Sandra (pool; prueba 30 %) | — | — | — | Pendiente: comparar con Nathalia (#22, #24, #26), Sofía (#23), Marcela (#25), Lina (#27) y Elisa María (#29) |

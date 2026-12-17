@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-17T04:29:45-05:00",
+ "actualizado": "2026-12-17T04:53:01-05:00",
  "resumen": {
-  "videos_listos": 30,
-  "dias_ventaja": 16,
-  "programado_hasta": "sáb 2 ene",
+  "videos_listos": 31,
+  "dias_ventaja": 17,
+  "programado_hasta": "dom 3 ene",
   "objetivo_dias": 30,
-  "creditos_elevenlabs_restantes": 15898,
+  "creditos_elevenlabs_restantes": 15630,
   "creditos_elevenlabs_mes": 40000,
   "mejor_video": {
    "num": "4",
@@ -13,11 +13,11 @@
   },
   "canales_activos": 11,
   "cobertura": {
-   "instagram": "2 ene",
-   "tiktok": "2 ene",
-   "facebook": "3 ene",
-   "youtube": "5 ene",
-   "pinterest": "9 ene",
+   "instagram": "3 ene",
+   "tiktok": "3 ene",
+   "facebook": "4 ene",
+   "youtube": "6 ene",
+   "pinterest": "10 ene",
    "threads": "3 feb",
    "linkedin": "16 feb",
    "google_business": "23 mar"
@@ -31,7 +31,7 @@
   {
    "id": "ventaja",
    "texto": "30 días de contenido programado por adelantado",
-   "actual": 16,
+   "actual": 17,
    "meta": 30,
    "unidad": "días"
   },
@@ -385,9 +385,26 @@
    "drive": "https://drive.google.com/file/d/146ub351o9T10JGpoZI4OJ1a8XfSzKyZd/view",
    "primera_publicacion": "2 ene",
    "estado": "Programado"
+  },
+  {
+   "num": "31",
+   "titulo": "¿Por qué las crispetas del cine son tan caras?",
+   "serie": "Curiosidad",
+   "duracion_s": 33.3,
+   "voz": "Sandra",
+   "drive": "https://drive.google.com/file/d/116oeY2i4BUqwg-gIKZ_7DH6Qd3uo8YSL/view",
+   "primera_publicacion": "3 ene",
+   "estado": "Programado"
   }
  ],
  "bitacora": [
+  {
+   "fecha": "2026-12-17T04:53:01-05:00",
+   "quien": "programador",
+   "hecho": "Turno 4:44: video #31 «¿Por qué las crispetas del cine son tan caras?» (psicología de precios, 33,3 s, voz Sandra = prueba A/B, 268 créditos, 1 sola toma). Programado: IG y TikTok dom 3 ene 18:18, FB lun 4 ene 18:18, YouTube mié 6 ene 12:12, pin dom 10 ene 20:20. TikTok, Facebook y pin dependen de que Metricool vuelva a publicar.",
+   "mejora": "Crispetas con relieve que saltan hacia la cámara, balde 3D que gira, boleta que se rasga y tubos que se llenan grano a grano.",
+   "ventaja": 17
+  },
   {
    "fecha": "2026-12-17T04:29:45-05:00",
    "quien": "verificador",
@@ -786,6 +803,10 @@
   }
  },
  "cambios": [
+  {
+   "fecha": "2026-12-17T04:53:01-05:00",
+   "texto": "Prueba A/B en el #31: voz Sandra. Con ella ya se probaron las 6 voces del grupo."
+  },
   {
    "fecha": "2026-12-17T04:29:45-05:00",
    "texto": "Mientras Metricool esté en su límite, TikTok sale por Buffer y Google Business por Windsor (PROCESO.md)."

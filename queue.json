@@ -516,6 +516,30 @@
         "Shorts"
       ],
       "tiktok_caption": "¡Deja de sorprender a tus clientes! 🎁 Vuelven por otra cosa… ¿Cuántas veces te ha tocado repetir la cédula? Comenta 🐾 y te respondo #servicioalcliente #emprendedores #negocios #marketing #colombia #ventas #parati"
+    },
+    "031": {
+      "file": "princesa-031-por-que-crispetas-cine-caras.mp4",
+      "ig_caption": "Las crispetas del cine no son caras por el maíz… 🍿🐶\n\nSon caras por tu boleta.\n\n🎟️ La plata de la boleta, el cine la reparte con la distribuidora de la película.\n🍿 La de la comida se la queda toda.\n\n🔬 Investigadores de Stanford y de la Universidad de California estudiaron una cadena de cines en España:\n▫️ La comida era cerca del 20 % de las ventas\n▫️ …y alrededor del 40 % de la ganancia\n\nPor eso el cine prefiere una boleta más barata, que llene la sala, y ganar con el antojo.\n\n💡 En tu negocio: baja el precio de lo que atrae y gana con el antojo de al lado (el café y la torta ☕🍰)\n\n📌 Guárdalo para tu próxima lista de precios\n📤 Envíaselo a quien siempre va contigo a cine\n\n👇 ¿Tú las compras o las entras escondidas? Comenta 🐾 y Princesa te responde\n\n#cine #crispetas #marketing #emprendimiento #colombia #Extrategyx",
+      "ig_comment": "¿Qué analiza Princesa en el próximo? 🐶\nA) ¿Por qué Rappi es naranja? 🧡\nB) ¿Cuánto cobrar por tu producto? 💰\n¡Vota aquí abajo! 👇",
+      "yt_title": "¿Por qué las crispetas del cine son tan caras? #Shorts",
+      "yt_description": "¿Por qué las crispetas del cine son tan caras? Porque la plata de la boleta se reparte con la distribuidora de la película, pero la de la comida se la queda toda el cine.\n\nRicard Gil (Universidad de California, Santa Cruz) y Wesley Hartmann (Stanford) estudiaron los datos de una cadena de cines en España: la comida era cerca del 20 % de los ingresos brutos y alrededor del 40 % de la ganancia. Según los autores, cobrar más por la comida permite mantener más baja la boleta y atraer a más gente. Que con crispetas baratas la boleta podría costar más es una deducción de esa lógica, no una cifra medida, y los porcentajes son de esa cadena, no de los cines de Colombia.\n\nQué hacer en tu negocio: baja el precio de lo que atrae (el café) y gana con el antojo de al lado (la torta).\n\nFuente: Stanford Graduate School of Business, \"Why Does Movie Popcorn Cost So Much?\" (2009), sobre el estudio de Gil y Hartmann.\n\nTambién conocidas como palomitas, pochoclos, canchita o cotufas.\n\n👉 Suscríbete: Princesa, CEO de Extrategyx 🐶, explica un secreto de marketing en menos de 1 minuto.\n🌐 Páginas web, IA y marketing para negocios: extrategyx.com\n\n#cine #marketing #emprendedores",
+      "yt_tags": [
+        "por qué las crispetas del cine son tan caras",
+        "por qué las palomitas del cine son tan caras",
+        "crispetas de cine",
+        "palomitas de cine",
+        "por qué la comida del cine es tan cara",
+        "precio de las crispetas",
+        "cómo ganan dinero los cines",
+        "negocio del cine",
+        "psicología de precios",
+        "estrategia de precios",
+        "venta cruzada",
+        "marketing para negocios",
+        "Extrategyx",
+        "Shorts"
+      ],
+      "tiktok_caption": "Las crispetas del cine no son caras por el maíz… 🍿 ¿Tú las compras o las entras escondidas? Comenta 🐾 y te respondo #cine #crispetas #palomitas #negocios #marketing #colombia #parati"
     }
   },
   "schedule": [
@@ -820,6 +844,18 @@
       "slot": "mediodia",
       "ig": null,
       "youtube": "030"
+    },
+    {
+      "date": "2027-01-03",
+      "slot": "noche",
+      "ig": "031",
+      "youtube": null
+    },
+    {
+      "date": "2027-01-06",
+      "slot": "mediodia",
+      "ig": null,
+      "youtube": "031"
     }
   ],
   "horarios": {

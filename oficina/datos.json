@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T07:23:21-05:00",
+ "actualizado": "2026-12-17T08:01:22-05:00",
  "resumen": {
   "videos_listos": 31,
   "dias_ventaja": 17,
@@ -14,9 +14,9 @@
   "canales_activos": 11,
   "cobertura": {
    "instagram": "3 ene",
-   "tiktok": "3 ene",
+   "tiktok": "26 dic",
    "facebook": "4 ene",
-   "youtube": "6 ene",
+   "youtube": "3 ene",
    "pinterest": "10 ene",
    "threads": "3 feb",
    "linkedin": "16 feb",
@@ -25,7 +25,7 @@
   "vistas_ayer": 1532,
   "vistas_total": 22215,
   "vistas_ayer_pct": -31,
-  "alerta": "Metricool llegó a su límite: Facebook, Threads, Pinterest y Google Business no salen aunque estén programados"
+  "alerta": "TikTok y YouTube ya no dependen de Metricool. Facebook, Threads y Pinterest siguen bloqueados hasta conectar Windsor, pagar Metricool o el 1 ene. La prueba gratis de Windsor termina hacia el 9 ene"
  },
  "objetivos": [
   {
@@ -399,6 +399,13 @@
  ],
  "bitacora": [
   {
+   "fecha": "2026-12-17T08:01:22-05:00",
+   "quien": "verificador",
+   "hecho": "Por pedido de Santiago: TikTok (#15 a #23), la recopilación del domingo y 3 Shorts pasaron a Buffer, que no tiene tope mensual. YouTube alcanza a Instagram el 19 dic y desde el 20 dic todas las redes llevan el mismo video cada día.",
+   "mejora": "TikTok tiene 10 días asegurados. El cupo gratis de Buffer es de 10 por canal, no 10 en total.",
+   "ventaja": 17
+  },
+  {
    "fecha": "2026-12-17T07:23:21-05:00",
    "quien": "analista",
    "hecho": "Resumen diario ampliado enviado. Ayer: ≈1.530 vistas (−31 %): Facebook, TikTok, Threads y Pinterest no publicaron por el límite de Metricool. Instagram y YouTube juntas subieron 4 %.",
@@ -646,7 +653,7 @@
  ],
  "tareas": [
   {
-   "titulo": "URGENTE: Metricool llegó a su límite. Subir el plan o decidir qué red tiene prioridad, y confirmar cuándo se reinicia el cupo",
+   "titulo": "Conectar Facebook en Windsor (2 min) y, antes del 5 ene, elegir la vía definitiva: se recomienda Metricool Starter",
    "responsable": "Santiago",
    "estado": "pendiente"
   },
@@ -810,6 +817,10 @@
   }
  },
  "cambios": [
+  {
+   "fecha": "2026-12-17T08:01:22-05:00",
+   "texto": "Regla nueva: todas las redes llevan el mismo video el mismo día; lo atrasado se recupera a las 12:12 sin correr el calendario."
+  },
   {
    "fecha": "2026-12-17T04:53:01-05:00",
    "texto": "Prueba A/B en el #31: voz Sandra. Con ella ya se probaron las 6 voces del grupo."

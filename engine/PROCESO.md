@@ -62,14 +62,14 @@ python3 make_sfx.py planN.json outN/sfx.wav
 ## 4. Publicar y programar
 1. `videos/princesa-0NN-slug.mp4` en el repo (raw URL = `https://raw.githubusercontent.com/extrategyx/extrategyx-media/main/videos/...`).
 2. `queue.json`: entrada en `videos` (file, ig_caption, ig_comment, yt_title = la búsqueda exacta, yt_description que empieza con la respuesta + CTA + extrategyx.com + 3 hashtags, yt_tags, tiktok_caption) y reemplaza "013/pendiente" en `schedule`. Las tareas de 12:12 y 18:18 publican Instagram (Windsor) y YouTube (Windsor) desde aquí.
-3. Metricool (blogId 8759457, America/Bogota): TikTok (requiere `tiktokData.title`, isAigc true) y Facebook Reel (`facebookData` type REEL + title) en los horarios del calendario (12:12 / 18:18).
+3. Mismo video, mismo día en todas las redes (ver «Regla: todas las redes al mismo ritmo»). TikTok: Buffer 18:18 (`upload_asset` con la URL raw + `create_post` customScheduled, título e isAiGenerated true); si el canal ya tiene 10 en cola, déjalo en `queue.json > derivados` y lo sube el turno 4:20. Facebook Reel 18:18: ver la misma sección. YouTube 12:12 e Instagram 18:18: `schedule` de queue.json.
 4. Drive: copia 720p (`-vf scale=720:-2 -crf 27`, < 7 MB) a la carpeta "Princesa - Videos" `1UO3O8KRO1i2X2nOoL08x5F0ueypBTPZH` (create_file con referencia `sha256:<hex>:<ruta>`, `disableConversionToGoogleType: true`).
 5. Sheets "Princesa - Biblioteca de contenido" `1eKs8FdewpStJ4mac1z7ob3sGt-jcHxD_zFpCn3jROoA`: fila en "Videos" y filas en "Calendario" (URL normal del video en Drive, sin fórmulas HYPERLINK).
 6. Imagen para Google Business/Pinterest `assets/gbp-0NN.jpg` (1080x1350, `linkedin/carousel.py`) y programar el pin a las 20:20 en Metricool (tablero 1139551580655051384).
 7. Actualiza PLAYBOOK (voz usada, duración, aprendizaje) y haz commit + push.
 
 ## Ritmo y meta de ventaja
-- Desde el jue 17 dic: **1 video nuevo por día por red** (calidad > cantidad). Instagram, TikTok y Facebook a las 18:18; YouTube a las 12:12. Los espacios de 12:12 de IG/TikTok/FB quedan libres (no inventar contenido para llenarlos).
+- Desde el jue 17 dic: **1 video nuevo por día por red** (calidad > cantidad). **Desde el 20 dic es el MISMO video ese día en todas**: YouTube a las 12:12; Instagram, TikTok y Facebook a las 18:18. Los espacios de 12:12 de IG/TikTok/FB quedan libres (no inventar contenido para llenarlos).
 - **Días de ventaja** = último día con video programado en Instagram − hoy.
 - Meta: llegar a **30 días** de ventaja lo antes posible (21 días es un hito intermedio). Al llegar a 30, el ritmo baja a 1 video por día para mantenerla.
 - Turno de 2:22: produce 1 video siempre. Turno de 4:44: produce 1 video solo si la ventaja es menor de 30 días; si no, solo revisa y escribe en la bitácora.
@@ -91,16 +91,32 @@ La app de Lovable "El valle de Princesa" lee `oficina/estado.json` (quién traba
 2. **Distribuir**: por cada video que aún no tenga sus derivados, crea y programa (meta: 30 días o más por adelantado en cada red, sin repetir día y hora): pin (imagen 1080x1350 con `linkedin/carousel.py`, 20:20), post de Google Business (mar/vie, lo publica la tarea de 10:10 o Metricool `gmb`), post de Threads (13:13), y cada 2 videos un carrusel de LinkedIn (mar/jue 9:09, Buffer; máximo 10 en cola por el plan gratis). Lleva el control en `queue.json > derivados`.
 3. **Sugerencias**: escribe 1 sugerencia de mejora en `oficina/datos.json > sugerencias` (de: id del agente, texto, pregunta para Santiago) basada en datos reales.
 
-### Límite de Metricool (desde el 16 dic 2026)
-- Metricool responde `You have reached your Metricool account limit.` y no publica (publicó 20 entre el 12 y el 15 dic; parece un tope mensual). Las publicaciones se pueden programar, pero fallan a la hora de salir: "programado" en Metricool NO significa cubierto. Estado en `queue.json > metricool.limite`.
-- Mientras `limite.estado` sea "bloqueado", el turno 4:20:
-  1. **TikTok:** programa el video del día en Buffer a las 18:18 (hay 1 cupo libre cada día: 9 de LinkedIn + 1) y pasa a borrador (`draft: true`) el mismo en Metricool para que no salga doble.
-  2. **Google Business (mar/vie):** publícalo con Windsor `create_local_post` y pasa a borrador el de Metricool.
-  3. **Recopilación R01 (dom 20 dic 11:11):** está en Metricool y fallará; ese domingo hay que subirla por Buffer (`regularVideo`) y dejar el de Metricool en borrador.
-  4. **Facebook, Threads y Pinterest:** no hay otra vía conectada; lo que falle va a `recuperar` con `bloqueado: true`. Prueba UNA sola publicación por turno; si sale, cambia `limite.estado` a "ok" y recupera el resto.
+### Regla: todas las redes al mismo ritmo (Santiago, 17 dic)
+- **No puede haber un día sin publicar** y **todas las redes llevan el mismo video el mismo día**. Si algo falla, se publica tarde, pero se publica: el atrasado va a las 12:12 (uno por día, del más viejo al más nuevo) y el video del día conserva su hora. Nunca se corre ni se salta el calendario de una sola red.
+- Antes de recuperar algo, revisa en la red si ya salió, para no duplicar.
+- Ningún canal puede depender de un cupo que se agota. Vías y topes:
+
+| Red | Vía | Tope |
+|---|---|---|
+| Instagram | Windsor (tarea 18:18) | Prueba gratis de Windsor, ver abajo |
+| YouTube | Windsor (tarea 12:12, 1 subida al día) + Buffer para la 2ª del día | Buffer: 10 en cola por canal |
+| TikTok | Buffer 18:18 | 10 en cola por canal, sin tope mensual |
+| Facebook | Windsor `facebook_organic` create_reel 18:18, si está conectado | 30 al día |
+| LinkedIn | Buffer | 10 en cola por canal |
+| Google Business | Windsor (tarea mar/vie 10:10) | Prueba gratis de Windsor |
+| Threads, Pinterest | Windsor `threads` / `pinterest_organic` si están conectados; si no, Metricool | Metricool gratis: 20 al mes |
+
+- **Metricool gratis publica 20 al mes calendario** (cuentan las publicadas; se reinicia el día 1). Estado en `queue.json > metricool.limite`. Mientras diga "bloqueado", "programado en Metricool" NO significa cubierto. Si Santiago pasa a un plan de pago, se acaba el tope: cambia `limite.estado` a "ok", recupera lo pendiente y alinea Facebook, Threads y pines con el video del día.
+- **OJO, Windsor está en prueba gratis** (en uso desde el 10 dic; dura 30 días). Al terminar baja a 1 sola fuente y se caerían Instagram, YouTube y Google Business. Antes del **5 ene** tiene que estar lista la vía definitiva. YouTube puede pasar completo a Buffer gratis; Instagram necesita Metricool de pago u otra vía. Recuérdalo en cada resumen diario hasta que esté resuelto.
+
+El turno 4:20, cada día:
+1. **Buffer lleno:** deja TikTok con 10 en cola (hoy llega al 26 dic) y pasa a borrador (`draft: true`) el mismo video en Metricool para que no salga doble.
+2. **Facebook:** si `facebook_organic` ya tiene cuenta en Windsor, pasa a borrador TODOS los Reels de Facebook de Metricool (los publica Windsor a las 18:18) y publica a las 12:12 lo atrasado de `recuperar`.
+3. **Google Business:** lo publica la tarea de 10:10 por Windsor; el mismo en Metricool queda en borrador.
+4. **Verificar los próximos 3 días:** cada red debe tener el video del día en una vía que sí publica. Si falta, arréglalo en ese turno.
 
 ## Recopilación semanal horizontal (domingos 11:11, turno 4:20)
-Cada semana, una recopilación para YouTube (video normal, no Short) con 4–5 videos de un mismo tema que no se hayan usado en otra recopilación (nunca el #12). Herramienta: `engine/recopilacion/comp.py` (paneles 1920x1080 con número y título del capítulo, Princesa y extrategyx.com; intro y cierre) + `render.sh` (video vertical centrado 608x1080, audio original: 0 créditos; panel derecho animado `topos.py`: Princesa caza topos-"cliente" con contador de clientes atrapados). Portada 1280x720 propia. Programar en Metricool (youtubeData type "video", category EDUCATION, título de búsqueda, descripción con capítulos 00:00 calculados con ffprobe). Copia 720p (crf 32, < 7 MB) a Drive. Registrar en datos.json (videos con num "R01", "R02"…) y en `queue.json > recopilaciones`. Hecha: R01 psicología de precios (#1, #3, #7, #16, #17) para el dom 20 dic 11:11.
+Cada semana, una recopilación para YouTube (video normal, no Short) con 4–5 videos de un mismo tema que no se hayan usado en otra recopilación (nunca el #12). Herramienta: `engine/recopilacion/comp.py` (paneles 1920x1080 con número y título del capítulo, Princesa y extrategyx.com; intro y cierre) + `render.sh` (video vertical centrado 608x1080, audio original: 0 créditos; panel derecho animado `topos.py`: Princesa caza topos-"cliente" con contador de clientes atrapados). Portada 1280x720 propia. Programar en Buffer (canal YouTube, `regularVideo`, categoryId 27; la portada y los tags se ponen después con Windsor). Antes se usaba Metricool (youtubeData type "video", category EDUCATION, título de búsqueda, descripción con capítulos 00:00 calculados con ffprobe). Copia 720p (crf 32, < 7 MB) a Drive. Registrar en datos.json (videos con num "R01", "R02"…) y en `queue.json > recopilaciones`. Hecha: R01 psicología de precios (#1, #3, #7, #16, #17) para el dom 20 dic 11:11.
 - **Panel derecho = minijuego que cambia cada semana** (para que el ojo tenga algo que seguir): R01 topos-"cliente"; siguientes ideas: Princesa persiguiendo mariposas que llevan monedas, atrapando estrellas de reseñas ⭐ que caen, pescando "leads" en el río, saltando entre nubes de "visitas", armando una torre de bloques de "ventas". Siempre con contador que sube durante todo el video y extrategyx.com. Copia `topos.py` como base.
 - **SEO de YouTube (obligatorio):** título con la palabra clave principal al inicio (≤ 90 caracteres), las 2 primeras líneas de la descripción con la palabra clave y variantes, capítulos 00:00, párrafo para quién sirve (tienda, restaurante, emprendedor), CTA a suscribirse y a extrategyx.com, 3 hashtags, 15–18 tags (palabra clave, variantes, preguntas que la gente busca, nombres de los conceptos, marca), categoría EDUCATION, madeForKids false, portada propia 1280x720.
 - **Hora:** 11:11 por ahora; después el reporte semanal elige la mejor hora según las estadísticas de YouTube.

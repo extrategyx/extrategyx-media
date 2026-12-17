@@ -1,5 +1,5 @@
 {
-  "info": "Cola de publicación de Princesa / Extrategyx. 2 videos principales al día (mediodía y noche, hora de Bogotá). YouTube gratis permite 1 subida al día: cada horario indica qué video sube a YouTube (o null). La publicadora diaria lee este archivo; no se modifica desde las tareas. Si 'ig' es null, ese horario no publica en Instagram (solo YouTube, si lo indica).",
+  "info": "Cola de publicación de Princesa / Extrategyx. 2 videos principales al día (mediodía y noche, hora de Bogotá). YouTube gratis permite 1 subida al día: cada horario indica qué video sube a YouTube (o null). La publicadora diaria lee este archivo; no se modifica desde las tareas. Si 'ig' es null, ese horario no publica en Instagram (solo YouTube, si lo indica). Desde el 20 dic todas las redes llevan el MISMO video cada día: YouTube 12:12; Instagram, TikTok y Facebook 18:18.",
   "base_url": "https://raw.githubusercontent.com/extrategyx/extrategyx-media/main/videos/",
   "videos": {
     "003": {
@@ -612,22 +612,10 @@
       "youtube": null
     },
     {
-      "date": "2026-12-17",
-      "slot": "mediodia",
-      "ig": null,
-      "youtube": "010"
-    },
-    {
       "date": "2026-12-15",
       "slot": "noche",
       "ig": "011",
       "youtube": null
-    },
-    {
-      "date": "2026-12-18",
-      "slot": "mediodia",
-      "ig": null,
-      "youtube": "011"
     },
     {
       "date": "2026-12-16",
@@ -636,10 +624,10 @@
       "youtube": null
     },
     {
-      "date": "2026-12-19",
+      "date": "2026-12-17",
       "slot": "mediodia",
       "ig": null,
-      "youtube": "013"
+      "youtube": "010"
     },
     {
       "date": "2026-12-17",
@@ -648,10 +636,10 @@
       "youtube": null
     },
     {
-      "date": "2026-12-20",
+      "date": "2026-12-18",
       "slot": "mediodia",
       "ig": null,
-      "youtube": "014"
+      "youtube": "013"
     },
     {
       "date": "2026-12-18",
@@ -660,7 +648,7 @@
       "youtube": null
     },
     {
-      "date": "2026-12-21",
+      "date": "2026-12-19",
       "slot": "mediodia",
       "ig": null,
       "youtube": "015"
@@ -672,10 +660,10 @@
       "youtube": null
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-20",
       "slot": "mediodia",
       "ig": null,
-      "youtube": "016"
+      "youtube": "017"
     },
     {
       "date": "2026-12-20",
@@ -684,10 +672,10 @@
       "youtube": null
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-21",
       "slot": "mediodia",
       "ig": null,
-      "youtube": "017"
+      "youtube": "018"
     },
     {
       "date": "2026-12-21",
@@ -696,10 +684,10 @@
       "youtube": null
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-22",
       "slot": "mediodia",
       "ig": null,
-      "youtube": "018"
+      "youtube": "019"
     },
     {
       "date": "2026-12-22",
@@ -708,10 +696,10 @@
       "youtube": null
     },
     {
-      "date": "2026-12-25",
+      "date": "2026-12-23",
       "slot": "mediodia",
       "ig": null,
-      "youtube": "019"
+      "youtube": "020"
     },
     {
       "date": "2026-12-23",
@@ -720,10 +708,10 @@
       "youtube": null
     },
     {
-      "date": "2026-12-26",
+      "date": "2026-12-24",
       "slot": "mediodia",
       "ig": null,
-      "youtube": "020"
+      "youtube": "021"
     },
     {
       "date": "2026-12-24",
@@ -732,10 +720,10 @@
       "youtube": null
     },
     {
-      "date": "2026-12-27",
+      "date": "2026-12-25",
       "slot": "mediodia",
       "ig": null,
-      "youtube": "021"
+      "youtube": "022"
     },
     {
       "date": "2026-12-25",
@@ -744,10 +732,10 @@
       "youtube": null
     },
     {
-      "date": "2026-12-28",
+      "date": "2026-12-26",
       "slot": "mediodia",
       "ig": null,
-      "youtube": "022"
+      "youtube": "023"
     },
     {
       "date": "2026-12-26",
@@ -756,10 +744,10 @@
       "youtube": null
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-27",
       "slot": "mediodia",
       "ig": null,
-      "youtube": "023"
+      "youtube": "024"
     },
     {
       "date": "2026-12-27",
@@ -768,10 +756,10 @@
       "youtube": null
     },
     {
-      "date": "2026-12-30",
+      "date": "2026-12-28",
       "slot": "mediodia",
       "ig": null,
-      "youtube": "024"
+      "youtube": "025"
     },
     {
       "date": "2026-12-28",
@@ -780,10 +768,10 @@
       "youtube": null
     },
     {
-      "date": "2026-12-31",
+      "date": "2026-12-29",
       "slot": "mediodia",
       "ig": null,
-      "youtube": "025"
+      "youtube": "026"
     },
     {
       "date": "2026-12-29",
@@ -792,10 +780,10 @@
       "youtube": null
     },
     {
-      "date": "2027-01-01",
+      "date": "2026-12-30",
       "slot": "mediodia",
       "ig": null,
-      "youtube": "026"
+      "youtube": "027"
     },
     {
       "date": "2026-12-30",
@@ -804,10 +792,10 @@
       "youtube": null
     },
     {
-      "date": "2027-01-02",
+      "date": "2026-12-31",
       "slot": "mediodia",
       "ig": null,
-      "youtube": "027"
+      "youtube": "028"
     },
     {
       "date": "2026-12-31",
@@ -816,10 +804,10 @@
       "youtube": null
     },
     {
-      "date": "2027-01-03",
+      "date": "2027-01-01",
       "slot": "mediodia",
       "ig": null,
-      "youtube": "028"
+      "youtube": "029"
     },
     {
       "date": "2027-01-01",
@@ -828,10 +816,10 @@
       "youtube": null
     },
     {
-      "date": "2027-01-04",
+      "date": "2027-01-02",
       "slot": "mediodia",
       "ig": null,
-      "youtube": "029"
+      "youtube": "030"
     },
     {
       "date": "2027-01-02",
@@ -840,22 +828,16 @@
       "youtube": null
     },
     {
-      "date": "2027-01-05",
+      "date": "2027-01-03",
       "slot": "mediodia",
       "ig": null,
-      "youtube": "030"
+      "youtube": "031"
     },
     {
       "date": "2027-01-03",
       "slot": "noche",
       "ig": "031",
       "youtube": null
-    },
-    {
-      "date": "2027-01-06",
-      "slot": "mediodia",
-      "ig": null,
-      "youtube": "031"
     }
   ],
   "horarios": {
@@ -869,7 +851,7 @@
     "fuente": "Metricool best time (picos 10h,12h,18h) + horas espejo"
   },
   "buffer": {
-    "nota": "TikTok y la 2a subida diaria de YouTube van por Buffer (org 6b1b5605d724b0e458cf8deb). Plan gratis: máx 10 posts programados.",
+    "nota": "TikTok va por Buffer (org 6b1b5605d724b0e458cf8deb), también YouTube cuando hay 2 videos en un día. Plan gratis: máx 10 programados POR CANAL (LinkedIn, TikTok y YouTube tienen cada uno su cupo), sin tope mensual.",
     "tiktok_channel": "6b1b80c35ead0a865d8f2a5b",
     "youtube_channel": "6b1b80515ead0a865d8f2796",
     "programados": [
@@ -984,6 +966,84 @@
         "cuando": "2026-12-17 18:18",
         "id": "6b23aaa4069c0cfe3c7cb755",
         "nota": "pasado de Metricool (quedó en borrador allá, id 472506667) por límite de cuenta"
+      },
+      {
+        "red": "tiktok",
+        "video": "015",
+        "cuando": "2026-12-18 18:18",
+        "id": "6b23dc751628344e26798ee7"
+      },
+      {
+        "red": "tiktok",
+        "video": "016",
+        "cuando": "2026-12-19 18:18",
+        "id": "6b23dcc01e8362c51a42c5ab"
+      },
+      {
+        "red": "tiktok",
+        "video": "017",
+        "cuando": "2026-12-20 18:18",
+        "id": "6b23dcc11e8362c51a42c5ad"
+      },
+      {
+        "red": "tiktok",
+        "video": "018",
+        "cuando": "2026-12-21 18:18",
+        "id": "6b23dcc199e3cdba9a7833b2"
+      },
+      {
+        "red": "tiktok",
+        "video": "019",
+        "cuando": "2026-12-22 18:18",
+        "id": "6b23dcc22e1d1485994a424a"
+      },
+      {
+        "red": "tiktok",
+        "video": "020",
+        "cuando": "2026-12-23 18:18",
+        "id": "6b23dcc21e8362c51a42cadd"
+      },
+      {
+        "red": "tiktok",
+        "video": "021",
+        "cuando": "2026-12-24 18:18",
+        "id": "6b23dcc3e99824726822f3ee"
+      },
+      {
+        "red": "tiktok",
+        "video": "022",
+        "cuando": "2026-12-25 18:18",
+        "id": "6b23dcc3e99824726822f413"
+      },
+      {
+        "red": "tiktok",
+        "video": "023",
+        "cuando": "2026-12-26 18:18",
+        "id": "6b23dcc42e1d1485994a428a"
+      },
+      {
+        "red": "youtube",
+        "video": "011",
+        "cuando": "2026-12-17 18:18",
+        "id": "6b23dcc4e99824726822f41c"
+      },
+      {
+        "red": "youtube",
+        "video": "014",
+        "cuando": "2026-12-18 18:18",
+        "id": "6b23dcc51628344e2679a11a"
+      },
+      {
+        "red": "youtube",
+        "video": "016",
+        "cuando": "2026-12-19 18:18",
+        "id": "6b23dcc51e8362c51a42cdac"
+      },
+      {
+        "red": "youtube",
+        "video": "R01",
+        "cuando": "2026-12-20 11:11",
+        "id": "6b23dcc62e1d1485994a42e2"
       }
     ],
     "linkedin_perfil": "6b1c1cd45ead0a865d9788d8"
@@ -1109,7 +1169,8 @@
         "red": "tiktok",
         "video": "015",
         "cuando": "2026-12-18 18:18",
-        "id": 465737916
+        "id": 472795411,
+        "nota": "BORRADOR: lo publica Buffer"
       },
       {
         "red": "facebook",
@@ -1127,7 +1188,8 @@
         "red": "tiktok",
         "video": "016",
         "cuando": "2026-12-19 18:18",
-        "id": 465741758
+        "id": 472795424,
+        "nota": "BORRADOR: lo publica Buffer"
       },
       {
         "red": "facebook",
@@ -1158,7 +1220,8 @@
         "red": "tiktok",
         "video": "018",
         "cuando": "2026-12-21 18:18",
-        "id": 466055937
+        "id": 472795461,
+        "nota": "BORRADOR: lo publica Buffer"
       },
       {
         "red": "facebook",
@@ -1176,7 +1239,8 @@
         "red": "tiktok",
         "video": "019",
         "cuando": "2026-12-22 18:18",
-        "id": 466732688
+        "id": 472795481,
+        "nota": "BORRADOR: lo publica Buffer"
       },
       {
         "red": "facebook",
@@ -1231,7 +1295,8 @@
         "red": "tiktok",
         "video": "020",
         "cuando": "2026-12-23 18:18",
-        "id": 467207860
+        "id": 472795508,
+        "nota": "BORRADOR: lo publica Buffer"
       },
       {
         "red": "facebook",
@@ -1261,7 +1326,8 @@
         "red": "tiktok",
         "video": "021",
         "cuando": "2026-12-24 18:18",
-        "id": 467374605
+        "id": 472795519,
+        "nota": "BORRADOR: lo publica Buffer"
       },
       {
         "red": "facebook",
@@ -1279,7 +1345,8 @@
         "red": "tiktok",
         "video": "022",
         "cuando": "2026-12-25 18:18",
-        "id": 468210407
+        "id": 472795531,
+        "nota": "BORRADOR: lo publica Buffer"
       },
       {
         "red": "facebook",
@@ -1297,7 +1364,8 @@
         "red": "tiktok",
         "video": "023",
         "cuando": "2026-12-26 18:18",
-        "id": 468221456
+        "id": 472795549,
+        "nota": "BORRADOR: lo publica Buffer"
       },
       {
         "red": "facebook",
@@ -1581,14 +1649,22 @@
         "video": "031",
         "cuando": "2027-01-10 20:20",
         "id": 472537503
+      },
+      {
+        "red": "tiktok",
+        "video": "017",
+        "cuando": "2026-12-20 18:18",
+        "id": 472795441,
+        "nota": "BORRADOR: lo publica Buffer"
       }
     ],
     "limite": {
       "estado": "bloqueado",
       "desde": "2026-12-16",
       "mensaje": "You have reached your Metricool account limit.",
-      "dato": "publicó exactamente 20 entre el 12 y el 15 dic; parece un tope mensual del plan (fecha de reinicio sin confirmar)",
-      "verificado": "2026-12-17T04:29:45-05:00"
+      "dato": "Plan gratis: 20 publicaciones por mes calendario (ayuda de Metricool). Se reinicia el 1 ene 2027. Solo cuentan las publicadas.",
+      "verificado": "2026-12-17T04:29:45-05:00",
+      "reinicia": "2027-01-01"
     }
   },
   "reservados": {
@@ -1608,7 +1684,7 @@
       "debia_salir": "2026-12-16 12:12",
       "metricool_id": 472502612,
       "bloqueado": true,
-      "nota": "bloqueado: límite de cuenta de Metricool (20 publicadas el 12-15 dic). Reintentar solo cuando Metricool vuelva a publicar; no hay otra vía conectada para esta red. Reintentado el 17 dic 4:27: mismo error"
+      "nota": "Sale por Windsor facebook_organic (create_reel) apenas Santiago conecte la página; si no, cuando Metricool vuelva a publicar (1 ene o plan de pago)"
     },
     {
       "red": "facebook",
@@ -1616,7 +1692,7 @@
       "debia_salir": "2026-12-16 18:18",
       "metricool_id": 464207941,
       "bloqueado": true,
-      "nota": "bloqueado: límite de cuenta de Metricool (20 publicadas el 12-15 dic). Reintentar solo cuando Metricool vuelva a publicar; no hay otra vía conectada para esta red"
+      "nota": "Sale por Windsor facebook_organic (create_reel) apenas Santiago conecte la página; si no, cuando Metricool vuelva a publicar (1 ene o plan de pago)"
     },
     {
       "red": "threads",
@@ -1886,8 +1962,9 @@
       ],
       "file": "videos/recopilacion-01-psicologia-precios-v2.mp4",
       "youtube": "2026-12-20 11:11",
-      "metricool_id": 466851111,
-      "drive": "https://drive.google.com/file/d/1S70SSP6ch6qmMPVubZAZb9zqMcCZSrLG/view"
+      "metricool_id": 472795582,
+      "drive": "https://drive.google.com/file/d/1S70SSP6ch6qmMPVubZAZb9zqMcCZSrLG/view",
+      "nota": "BORRADOR en Metricool; la publica Buffer (6b23dcc62e1d1485994a42e2). Después de salir: poner assets/portada-recopilacion-01.jpg con Windsor update_video_thumbnail y los tags con update_video_details"
     }
   ]
 }

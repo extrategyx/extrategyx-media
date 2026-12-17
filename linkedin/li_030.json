@@ -1,0 +1,7 @@
+[
+ {"k": "cover", "tag": "SERVICIO AL CLIENTE", "title": "¿Por qué un cliente *no* *vuelve*?", "sub": "A veces no es el precio: es el esfuerzo que le pides."},
+ {"k": "big", "title": "Primero: responde *rápido*", "body": "En un estudio con empresas de EE. UU., responder en la primera hora dio mucha más posibilidad de una buena conversación que hacerlo una hora después.", "stat": "casi 7 veces", "statlab": "más posibilidad de conversar", "src": "Harvard Business Review (2011)"},
+ {"k": "big", "title": "Después: ponla *fácil*", "body": "De los clientes que resolvieron su problema con poco esfuerzo, casi todos dijeron que pensaban volver a comprar.", "stat": "94 %", "statlab": "pensaba volver a comprar", "src": "Harvard Business Review (2010)"},
+ {"k": "steps", "title": "Hazlo esta semana", "steps": [["Responde en una hora", "Con saludo automático y respuestas rápidas."], ["Muestra el precio", "Que nadie tenga que escribir para saberlo."], ["No repitas preguntas", "Pide cada dato una sola vez."]]},
+ {"k": "cta", "title": "¿Qué tan *fácil* es comprarte?", "body": "En Extrategyx te ayudamos a quitar pasos con tu web, tu WhatsApp y la IA.", "btn": "extrategyx.com", "swipe": false}
+]

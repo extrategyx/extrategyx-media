@@ -941,6 +941,13 @@
         "video": "027",
         "cuando": "2027-02-16 09:09",
         "id": "6b225856434bb1a6001932d5"
+      },
+      {
+        "red": "tiktok",
+        "video": "014",
+        "cuando": "2026-12-17 18:18",
+        "id": "6b23aaa4069c0cfe3c7cb755",
+        "nota": "pasado de Metricool (quedó en borrador allá, id 472506667) por límite de cuenta"
       }
     ],
     "linkedin_perfil": "6b1c1cd45ead0a865d9788d8"
@@ -1047,7 +1054,8 @@
         "red": "tiktok",
         "video": "014",
         "cuando": "2026-12-17 18:18",
-        "id": 465727161
+        "id": 472506667,
+        "nota": "BORRADOR: lo publica Buffer"
       },
       {
         "red": "facebook",
@@ -1495,8 +1503,39 @@
         "video": "030",
         "cuando": "2027-01-09 20:20",
         "id": 472384463
+      },
+      {
+        "red": "threads",
+        "video": "029",
+        "cuando": "2027-02-01 13:13",
+        "id": 472506675
+      },
+      {
+        "red": "threads",
+        "video": "030",
+        "cuando": "2027-02-03 13:13",
+        "id": 472506688
+      },
+      {
+        "red": "gmb",
+        "video": "029",
+        "cuando": "2027-03-19 10:10",
+        "id": 472506716
+      },
+      {
+        "red": "gmb",
+        "video": "030",
+        "cuando": "2027-03-23 10:10",
+        "id": 472506737
       }
-    ]
+    ],
+    "limite": {
+      "estado": "bloqueado",
+      "desde": "2026-12-16",
+      "mensaje": "You have reached your Metricool account limit.",
+      "dato": "publicó exactamente 20 entre el 12 y el 15 dic; parece un tope mensual del plan (fecha de reinicio sin confirmar)",
+      "verificado": "2026-12-17T04:29:45-05:00"
+    }
   },
   "reservados": {
     "012": {
@@ -1508,7 +1547,48 @@
       "fecha_tentativa": "2027-03-01"
     }
   },
-  "recuperar": [],
+  "recuperar": [
+    {
+      "red": "facebook",
+      "video": "009",
+      "debia_salir": "2026-12-16 12:12",
+      "metricool_id": 472502612,
+      "bloqueado": true,
+      "nota": "bloqueado: límite de cuenta de Metricool (20 publicadas el 12-15 dic). Reintentar solo cuando Metricool vuelva a publicar; no hay otra vía conectada para esta red. Reintentado el 17 dic 4:27: mismo error"
+    },
+    {
+      "red": "facebook",
+      "video": "010",
+      "debia_salir": "2026-12-16 18:18",
+      "metricool_id": 464207941,
+      "bloqueado": true,
+      "nota": "bloqueado: límite de cuenta de Metricool (20 publicadas el 12-15 dic). Reintentar solo cuando Metricool vuelva a publicar; no hay otra vía conectada para esta red"
+    },
+    {
+      "red": "threads",
+      "video": "009",
+      "debia_salir": "2026-12-16 09:09",
+      "metricool_id": 470621653,
+      "bloqueado": true,
+      "nota": "bloqueado: límite de cuenta de Metricool (20 publicadas el 12-15 dic). Reintentar solo cuando Metricool vuelva a publicar; no hay otra vía conectada para esta red"
+    },
+    {
+      "red": "threads",
+      "video": "007",
+      "debia_salir": "2026-12-16 13:13",
+      "metricool_id": 464175480,
+      "bloqueado": true,
+      "nota": "bloqueado: límite de cuenta de Metricool (20 publicadas el 12-15 dic). Reintentar solo cuando Metricool vuelva a publicar; no hay otra vía conectada para esta red"
+    },
+    {
+      "red": "pinterest",
+      "video": "002",
+      "debia_salir": "2026-12-16 20:20",
+      "metricool_id": 464202297,
+      "bloqueado": true,
+      "nota": "bloqueado: límite de cuenta de Metricool (20 publicadas el 12-15 dic). Reintentar solo cuando Metricool vuelva a publicar; no hay otra vía conectada para esta red"
+    }
+  ],
   "recuperados": [
     {
       "fecha": "2026-12-13",
@@ -1533,6 +1613,18 @@
       "red": "youtube",
       "video": "005",
       "como": "Metricool YouTube Short 16:50 (id 466746070); no salió el dom 13 a las 12:12 por Windsor"
+    },
+    {
+      "fecha": "2026-12-17",
+      "red": "tiktok",
+      "video": "011",
+      "como": "Buffer 04:25 (https://tiktok.com/@extrategyx/video/7720201264562556167); falló en Metricool el 16 dic 12:12 por límite de cuenta"
+    },
+    {
+      "fecha": "2026-12-17",
+      "red": "tiktok",
+      "video": "013",
+      "como": "Buffer 04:25 (https://tiktok.com/@extrategyx/video/7720201307226721556); falló en Metricool el 16 dic 18:18 por límite de cuenta"
     }
   ],
   "derivados": {
@@ -1698,33 +1790,34 @@
         "pin": "2027-01-07",
         "threads": "2027-01-29",
         "gbp": "2027-03-16",
-        "linkedin": "pendiente: par con el siguiente de servicio"
+        "linkedin": "par con 030"
       },
       "029": {
         "pin": "2027-01-08",
-        "threads": null,
-        "gbp": null,
-        "linkedin": null
+        "threads": "2027-02-01",
+        "gbp": "2027-03-19",
+        "linkedin": "pendiente: par con el siguiente de curiosidad"
       },
       "030": {
         "pin": "2027-01-09",
-        "threads": null,
-        "gbp": null,
-        "linkedin": null
+        "threads": "2027-02-03",
+        "gbp": "2027-03-23",
+        "linkedin": "listo en linkedin/LinkedIn-030.pdf (par con 028); falta cupo en Buffer"
       }
     },
     "cobertura": {
-      "instagram": "2027-01-01",
-      "tiktok": "2027-01-01",
-      "facebook": "2027-01-02",
-      "youtube": "2027-01-04",
-      "pinterest": "2027-01-08",
-      "threads": "2027-01-29",
+      "instagram": "2027-01-02",
+      "tiktok": "2027-01-02",
+      "facebook": "2027-01-03",
+      "youtube": "2027-01-05",
+      "pinterest": "2027-01-09",
+      "threads": "2027-02-03",
       "linkedin": "2027-02-16",
-      "google_business": "2027-03-16",
-      "actualizado": "2026-12-16T04:53:59-05:00"
+      "google_business": "2027-03-23",
+      "ojo": "tiktok, facebook, pinterest, threads y google_business están en Metricool y NO salen mientras dure el límite (TikTok solo está asegurado el 17 dic, por Buffer)",
+      "actualizado": "2026-12-17T04:29:45-05:00"
     },
-    "buffer_en_cola": 9
+    "buffer_en_cola": 10
   },
   "recopilaciones": [
     {

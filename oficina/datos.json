@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T02:30:57-05:00",
+ "actualizado": "2026-12-17T04:29:45-05:00",
  "resumen": {
   "videos_listos": 30,
   "dias_ventaja": 16,
@@ -18,13 +18,14 @@
    "facebook": "3 ene",
    "youtube": "5 ene",
    "pinterest": "9 ene",
-   "threads": "29 ene",
+   "threads": "3 feb",
    "linkedin": "16 feb",
-   "google_business": "16 mar"
+   "google_business": "23 mar"
   },
   "vistas_ayer": 2218,
   "vistas_total": 20613,
-  "vistas_ayer_pct": -23
+  "vistas_ayer_pct": -23,
+  "alerta": "Metricool llegó a su límite: Facebook, Threads, Pinterest y Google Business no salen aunque estén programados"
  },
  "objetivos": [
   {
@@ -388,6 +389,13 @@
  ],
  "bitacora": [
   {
+   "fecha": "2026-12-17T04:29:45-05:00",
+   "quien": "verificador",
+   "hecho": "Turno 4:20: el 16 dic fallaron 7 publicaciones porque Metricool llegó a su límite de cuenta (publicó 20 entre el 12 y el 15 dic). Recuperados TikTok #011 y #013 por Buffer; el TikTok #014 de hoy 18:18 pasó a Buffer. Siguen sin salir Facebook #009 y #010, Threads #007 y #009 y el pin #002: se reintentó uno y Metricool lo rechazó. Instagram y YouTube salieron bien. Programados Threads #029 y #030 (1 y 3 feb) y Google Business #029 y #030 (19 y 23 mar); carrusel de LinkedIn #028+#030 listo, sin cupo en Buffer.",
+   "mejora": "TikTok ya no depende de Metricool. PROCESO.md explica qué hacer mientras dure el límite.",
+   "ventaja": 16
+  },
+  {
    "fecha": "2026-12-17T02:30:57-05:00",
    "quien": "programador",
    "hecho": "Turno 2:22: video #30 «¿Cómo hacer que un cliente vuelva a comprar?» (serie clientes, 31,8 s, voz Nathalia, 249 créditos, 1 sola toma). Programado: IG y TikTok sáb 2 ene 18:18, FB dom 3 ene 18:18, YouTube mar 5 ene 12:12, pin sáb 9 ene 20:20.",
@@ -614,6 +622,11 @@
  ],
  "tareas": [
   {
+   "titulo": "URGENTE: Metricool llegó a su límite. Subir el plan o decidir qué red tiene prioridad, y confirmar cuándo se reinicia el cupo",
+   "responsable": "Santiago",
+   "estado": "pendiente"
+  },
+  {
    "titulo": "Revisar si el video de viajes de Ucrania debe seguir en el canal de YouTube xtrategyx (salió hoy 00:21 por Buffer)",
    "responsable": "Santiago",
    "estado": "pendiente"
@@ -774,6 +787,10 @@
  },
  "cambios": [
   {
+   "fecha": "2026-12-17T04:29:45-05:00",
+   "texto": "Mientras Metricool esté en su límite, TikTok sale por Buffer y Google Business por Windsor (PROCESO.md)."
+  },
+  {
    "fecha": "2026-12-17T02:30:57-05:00",
    "texto": "Prueba A/B en el #30: gancho con afirmación («¡Deja de sorprender a tus clientes!») en vez de pregunta."
   },
@@ -894,6 +911,12 @@
   }
  },
  "sugerencias": [
+  {
+   "de": "verificador",
+   "fecha": "2026-12-17",
+   "texto": "Metricool publicó 20 entradas en 4 días y se bloqueó. El plan actual programa unas 4 o 5 al día por ahí (Facebook, TikTok, Threads, Pinterest y Google Business), así que el cupo se acaba en menos de una semana de cada ciclo. TikTok y Google Business pueden salir por Buffer y Windsor; Facebook, Threads y Pinterest no tienen otra vía conectada.",
+   "pregunta": "¿Subes el plan de Metricool, o seguimos gratis y le damos el cupo primero a Facebook?"
+  },
   {
    "de": "analista",
    "fecha": "2026-12-16",
